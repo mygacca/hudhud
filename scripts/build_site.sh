@@ -15,4 +15,7 @@ for f in "$REPO"/courses/*/*.hudhud.json; do
   extra+=(--extra "$f")
 done
 [ ${#extra[@]} -gt 0 ] || { echo "❌ no course files in courses/"; exit 1; }
-node "$REPO/engine/tools/build.js" --site "$OUT" --packs "$REPO/engine/packs-none" --no-samples "${extra[@]}"
+# accounts (engine 3.5): site/cloud.json = {"apiKey": "...", "projectId": "..."} from the Firebase console; absent = no accounts
+cloud=()
+[ -f "$REPO/site/cloud.json" ] && cloud=(--cloud "$REPO/site/cloud.json")
+node "$REPO/engine/tools/build.js" --site "$OUT" --packs "$REPO/engine/packs-none" --no-samples "${extra[@]}" "${cloud[@]}"

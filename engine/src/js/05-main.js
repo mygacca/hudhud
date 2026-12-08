@@ -23,6 +23,7 @@ function guardScreen() {
   if (state.screen === 'guide' && !(COURSE_BY_ID[state.courseId] && findUnit(COURSE_BY_ID[state.courseId], state.guideUnit))) state.screen = 'path';
   if (state.screen === 'path' && !COURSE_BY_ID[state.courseId]) state.screen = 'subjects';
   if (state.screen === 'done' && !state.lastDone) state.screen = 'subjects';
+  if (state.screen === 'login' && !(state.login && cloudOn())) state.screen = store.profiles.length ? 'profiles' : 'welcome';
   if (state.screen === 'form' && !state.form) state.screen = store.profiles.length ? 'profiles' : 'welcome';
   if (state.screen === 'gate' && !state.gate) state.screen = 'profiles';
   if (state.screen === 'parent' && !state.parent) state.screen = 'profiles';
@@ -34,6 +35,7 @@ function guardScreen() {
 function screenHtml() {
   switch (state.screen) {
     case 'loading': return scrLoading();
+    case 'login': return scrLogin();
     case 'welcome': return scrWelcome();
     case 'profiles': return scrProfiles();
     case 'form': return scrForm();
@@ -153,11 +155,13 @@ function saveForm() {
       p.gender = f.gender;
       p.grade = f.grade;
       p.more = (f.more || []).slice();
+      p.off = (f.off || []).slice();
       p.avatar = f.avatar;
       normalizeProfile(p);
     }
   } else {
-    var np = normalizeProfile({ id: newId(), name: name, gender: f.gender, grade: f.grade, more: (f.more || []).slice(), avatar: f.avatar, createdAt: dayKey() });
+    var np = normalizeProfile({ id: newId(), name: name, gender: f.gender, grade: f.grade, more: (f.more || []).slice(), off: (f.off || []).slice(), avatar: f.avatar, createdAt: dayKey() });
+    if (f.acct) { np.acct = f.acct; store.activeId = np.id; }
     store.profiles.push(np);
     if (state.formBack !== 'parent' || !activeProfile()) {
       store.activeId = np.id;
@@ -311,6 +315,37 @@ function handle(act, t) {
       Sound.play('pick');
       break;
     }
+    case 'form-course': {
+      var nm2 = document.getElementById('f-name');
+      if (nm2) state.form.name = nm2.value;
+      var cv = t.getAttribute('data-v');
+      var of = state.form.off || [];
+      state.form.off = of.indexOf(cv) === -1 ? of.concat([cv]) : of.filter(function (x) { return x !== cv; });
+      Sound.play('pick');
+      break;
+    }
+    case 'login-open':
+      if (!cloudOn()) return;
+      state.loginBack = state.screen;
+      state.login = newLogin(t.getAttribute('data-mode'));
+      state.screen = 'login';
+      state.focusNext = 'l-email';
+      break;
+    case 'login-cancel':
+      state.login = null;
+      state.screen = state.loginBack && state.loginBack !== 'login' ? state.loginBack : (store.profiles.length ? 'profiles' : 'welcome');
+      break;
+    case 'login-mode':
+      if (state.login && !state.login.busy) {
+        var le = document.getElementById('l-email');
+        if (le) state.login.email = le.value;
+        state.login.mode = state.login.mode === 'up' ? 'in' : 'up';
+        state.login.err = '';
+        state.login.pw = '';
+      }
+      break;
+    case 'login-submit': loginSubmit(); return;
+    case 'logout': logout(id); return;
     case 'my-grades':
       if (!p) return;
       state.formBack = state.screen;
@@ -543,6 +578,8 @@ function onInput(e) {
     state.form.name = t.value;
     var b = appEl.querySelector('[data-act="save-profile"]');
     if (b) b.disabled = !formValid(state.form);
+  } else if ((t.id === 'l-email' || t.id === 'l-pw') && state.login) {
+    state.login[t.id === 'l-email' ? 'email' : 'pw'] = t.value;
   } else if (t.id === 'gate-in' && state.gate) {
     state.gate.val = t.value;
   } else if (t.id === 'code-in' && state.parent) {
@@ -598,6 +635,7 @@ function onKey(e) {
   var tag = t.tagName;
   if (e.key === 'Enter' && t.id === 'f-name') { e.preventDefault(); saveForm(); return; }
   if (e.key === 'Enter' && t.id === 'gate-in') { e.preventDefault(); submitGate(); return; }
+  if (e.key === 'Enter' && (t.id === 'l-email' || t.id === 'l-pw')) { e.preventDefault(); loginSubmit(); return; }
   if (tag === 'INPUT' || tag === 'TEXTAREA') return;
   if (state.modal) {
     if (e.key === 'Escape') { state.modal = null; render(); }
@@ -627,6 +665,7 @@ function onKey(e) {
 /* ---------- التشغيل ---------- */
 function init() {
   appEl = document.getElementById('app');
+  cloudInit();
   loadStore();
   appEl.addEventListener('click', onClick);
   appEl.addEventListener('input', onInput);
@@ -658,6 +697,11 @@ function start2() {
     if (state.screen === 'lesson' || state.screen === 'me') render();
   };
   render();
+  /* 3.5: تقدّم الحسابات من السحابة يُدمج بعد أن تظهر اللعبة، فلا ينتظره الطفل */
+  if (cloudOn()) cloudPullAll(function (changed) {
+    if (!changed || state.screen === 'lesson' || state.screen === 'loading') return;
+    siteRefresh();
+  });
 }
 
 /* واجهة للاختبار الآلي فقط: لا تستخدمها الواجهة نفسها */

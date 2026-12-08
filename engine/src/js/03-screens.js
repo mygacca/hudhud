@@ -117,8 +117,14 @@ function scrWelcome() {
   return '<main class="screen"><div class="center-col welcome">' + hoopoe(150, 'happy') +
     '<h1 class="h1">أهلًا بك في هُدهود!</h1>' +
     '<p class="sub">دروس المنهاج المدرسي على شكل لعبة: درب ونجوم وملصقات. ' + (SITE ? 'أنشئ ملفك واختر صفّك لتبدأ.' : 'لنبدأ بإضافة أول طفل.') + '</p>' +
-    '<div style="width:100%;max-width:360px;margin-top:16px"><button type="button" class="btn" data-act="add-profile" data-k="add">' +
-    ico('plus', 24) + '<span>إضافة طفل</span></button></div></div></main>';
+    (cloudOn()
+      ? '<div style="width:100%;max-width:360px;margin-top:16px;display:flex;flex-direction:column;gap:12px">' +
+        '<button type="button" class="btn" data-act="login-open" data-mode="up" data-k="signup">' + ico('plus', 24) + '<span>إنشاء حساب</span></button>' +
+        '<button type="button" class="btn ghost" data-act="login-open" data-mode="in" data-k="signin">' + ico('person', 24) + '<span>تسجيل الدخول</span></button>' +
+        '<button type="button" class="link-btn" style="align-self:center" data-act="add-profile" data-k="add">اللعب بلا حساب (على هذا الجهاز فقط)</button></div>'
+      : '<div style="width:100%;max-width:360px;margin-top:16px"><button type="button" class="btn" data-act="add-profile" data-k="add">' +
+        ico('plus', 24) + '<span>إضافة طفل</span></button></div>') +
+    '</div></main>';
 }
 
 /* ---------- نسخة الموقع: تنزيل المواد ---------- */
@@ -136,10 +142,14 @@ function scrLoading() {
 function scrProfiles() {
   var cards = store.profiles.map(function (p) {
     return '<button type="button" class="pcard" data-act="pick-profile" data-id="' + esc(p.id) + '" data-k="pp-' + esc(p.id) + '">' +
-      avatarBadge(p.avatar) + '<span class="nm">' + esc(p.name) + '</span><span class="gr">' + gradesText(p) + '</span></button>';
+      avatarBadge(p.avatar) + '<span class="nm">' + esc(p.name) + '</span><span class="gr">' + gradesText(p) + '</span>' +
+      (p.acct ? '<span class="gr" dir="ltr" style="font-size:13px;opacity:.8">' + esc(p.acct.email) + '</span>' : '') + '</button>';
   }).join('');
   cards += '<button type="button" class="pcard add" data-act="add-profile" data-k="add"><span class="plus-ring">' + ico('plus', 30) +
     '</span><span class="nm" style="font-size:19px">إضافة طفل</span></button>';
+  /* 3.5: أكثر من حساب على الجهاز معًا، كل منها بتقدّمه */
+  if (cloudOn()) cards += '<button type="button" class="pcard add" data-act="login-open" data-mode="in" data-k="signin"><span class="plus-ring">' + ico('person', 30) +
+    '</span><span class="nm" style="font-size:19px">دخول بحساب</span></button>';
   return '<main class="screen"><div class="center-col pad" style="padding-top:26px">' + hoopoe(118, 'idle') +
     '<h1 class="h1 read" style="margin-top:6px">مَنْ سَيَتَعَلَّمُ الْيَوْمَ؟</h1>' +
     '<div class="pgrid">' + cards + '</div>' +
@@ -149,8 +159,8 @@ function scrProfiles() {
 
 /* ---------- نموذج الطفل (إضافة / تعديل) ---------- */
 function newForm(p) {
-  return p ? { id: p.id, name: p.name, gender: p.gender, grade: p.grade, more: (p.more || []).slice(), avatar: p.avatar }
-    : { id: null, name: '', gender: '', grade: 0, more: [], avatar: 'cat' };
+  return p ? { id: p.id, name: p.name, gender: p.gender, grade: p.grade, more: (p.more || []).slice(), off: (p.off || []).slice(), avatar: p.avatar }
+    : { id: null, name: '', gender: '', grade: 0, more: [], off: [], avatar: 'cat' };
 }
 function formValid(f) {
   return !!(f && String(f.name).trim() && (f.gender === 'm' || f.gender === 'f') && f.grade >= 1 && f.grade <= 6);
@@ -169,6 +179,15 @@ function scrForm() {
     var on = (f.more || []).indexOf(gg) !== -1;
     return '<button type="button" data-act="form-more" data-v="' + gg + '" data-k="fm-' + gg + '" aria-pressed="' + (on ? 'true' : 'false') + '">' + GRADE_NAMES[gg] + '</button>';
   }).join('');
+  /* 3.5: مواد الصفوف المختارة، يُبقي الطفل منها ما يريد */
+  var fgs = f.grade ? [f.grade].concat(f.more || []) : [];
+  var pool = (SITE ? CATALOG : COURSES).filter(function (c) { return fgs.indexOf(c.grade) !== -1 && !c.sample; })
+    .slice().sort(function (a, b) { return (fgs.indexOf(a.grade) - fgs.indexOf(b.grade)) || (SUBJECT_KEYS.indexOf(a.subject) - SUBJECT_KEYS.indexOf(b.subject)); });
+  var picks = pool.map(function (c) {
+    var on = (f.off || []).indexOf(c.id) === -1;
+    return '<button type="button" data-act="form-course" data-v="' + esc(c.id) + '" data-k="fc-' + esc(c.id) + '" aria-pressed="' + (on ? 'true' : 'false') + '">' +
+      H(c.title) + (fgs.length > 1 ? ' <small>(' + GRADE_NAMES[c.grade] + ')</small>' : '') + '</button>';
+  }).join('');
   var availNote = SITE && avail.length
     ? '<p class="sub" style="font-size:14px;margin-top:6px">فيها مواد الآن: ' + gradesText({ grade: avail[0], more: avail.slice(1) }) + '.</p>' : '';
   var avs = AVATAR_KEYS.map(function (k) {
@@ -183,6 +202,9 @@ function scrForm() {
     seg('gender', 'm', 'ولد', f.gender === 'm') + seg('gender', 'f', 'بنت', f.gender === 'f') + '</div></div>' +
     '<div class="field"><span class="lbl" id="l-gr">الصف</span><div class="seg" role="group" aria-labelledby="l-gr">' + grades + '</div>' + availNote + '</div>' +
     (more && f.grade ? '<div class="field"><span class="lbl" id="l-more">صفوف أخرى أيضًا (اختياري)</span><div class="seg wrap" role="group" aria-labelledby="l-more">' + more + '</div></div>' : '') +
+    (picks ? '<div class="field"><span class="lbl" id="l-cs">المواد</span><div class="seg wrap" role="group" aria-labelledby="l-cs">' + picks + '</div>' +
+      '<p class="sub" style="font-size:14px;margin-top:6px">' + esc(T('المادة غير المختارة لا تظهر ولا تُنزَّل. [[يمكنك|يمكنكِ]] تغيير ذلك متى [[شئت|شئتِ]] من «أنا».')) + '</p></div>' : '') +
+    (f.acct ? '<p class="sub" dir="auto" style="font-size:15px">الحساب: <bdi dir="ltr">' + esc(f.acct.email) + '</bdi></p>' : '') +
     '<div class="field"><span class="lbl" id="l-a">الشخصية</span><div class="seg avatars" role="group" aria-labelledby="l-a">' + avs + '</div></div>' +
     '<p class="sub" style="font-size:15px">تخاطب اللعبة الطفل بصيغته (أحسنتَ أو أحسنتِ)، وتعرض مواد صفّه وما اختاره من صفوف أخرى.</p>' +
     '<button type="button" class="btn" data-act="save-profile" data-k="save"' + (formValid(f) ? '' : ' disabled') + '>حفظ</button>' +
@@ -205,8 +227,8 @@ function scrSubjects() {
   }
   if (SITE && !list.length && !SITE_ERR) {
     notice += '<div class="notice" role="status" style="margin:12px 16px 0;display:flex;flex-direction:column;gap:10px;align-items:flex-start">' +
-      '<span>' + esc(T('لا توجد مواد ل' + gradesText(p) + ' بعد. [[يمكنك|يمكنكِ]] اختيار صف آخر من «صفوفي».')) + '</span>' +
-      '<button type="button" class="btn ghost small" data-act="my-grades" data-k="my-grades-empty">صفوفي</button></div>';
+      '<span>' + esc(T('لا توجد مواد ل' + gradesText(p) + ' بعد. [[يمكنك|يمكنكِ]] اختيار صف آخر أو مواد أخرى من «صفوفي وموادي».')) + '</span>' +
+      '<button type="button" class="btn ghost small" data-act="my-grades" data-k="my-grades-empty">صفوفي وموادي</button></div>';
   }
   var grid = function (g, soon) {
   var tiles = '';
@@ -455,7 +477,9 @@ function scrMe() {
     sw('toggle-autoread', p.autoRead, 'قراءة الأسئلة بصوت', voiceNote) +
     sw('toggle-sound', store.sound, 'المؤثرات الصوتية', '') + '</div>' +
     '<div class="center-col" style="padding:18px 16px 26px;gap:4px">' +
-    '<button type="button" class="link-btn" data-act="my-grades" data-k="my-grades">' + ico('book', 22) + '<span>صفوفي</span></button>' +
+    '<button type="button" class="link-btn" data-act="my-grades" data-k="my-grades">' + ico('book', 22) + '<span>صفوفي وموادي</span></button>' +
+    (p.acct ? '<p class="sub" style="font-size:14px;margin:8px 0 0">الحساب: <bdi dir="ltr">' + esc(p.acct.email) + '</bdi></p>' +
+      '<button type="button" class="link-btn" data-act="logout" data-id="' + esc(p.id) + '" data-k="logout">' + ico('back', 22) + '<span>تسجيل الخروج</span></button>' : '') +
     '<button type="button" class="link-btn" data-act="switch-profile" data-k="switch">' + ico('swap', 22) + '<span>تبديل الطفل</span></button>' +
     '<button type="button" class="link-btn" data-act="parent" data-k="parent">' + ico('lock', 22) + '<span>لوحة وليّ الأمر</span></button></div>' +
     '</main>' + navHtml('me');
@@ -481,7 +505,12 @@ function scrGate() {
 
 /* ---------- لوحة وليّ الأمر ---------- */
 function makeCode() {
-  var json = JSON.stringify({ v: 1, app: 'hudhud', profiles: store.profiles });
+  /* بلا بيانات الحساب: رمز النقل لا يحمل رمز الدخول؛ الحساب يُدخل إليه بالبريد على الجهاز الآخر */
+  var json = JSON.stringify({ v: 1, app: 'hudhud', profiles: store.profiles.map(function (p) {
+    var o = {};
+    Object.keys(p).forEach(function (k) { if (k !== 'acct') o[k] = p[k]; });
+    return o;
+  }) });
   var b64;
   try {
     var bytes = new TextEncoder().encode(json);
@@ -523,7 +552,7 @@ function scrParent() {
     return '<div class="card kid-card" style="margin:0 16px 14px;padding:14px">' +
       '<div style="display:flex;align-items:center;gap:12px">' + avatarBadge(p.avatar, 'sm', 42) +
       '<div style="flex:1"><div class="rl" style="font-size:19px;font-weight:800">' + esc(p.name) + '</div><div class="rs">' + gradesText(p) +
-      '، ' + num(p.stars) + ' نجمة</div></div>' +
+      '، ' + num(p.stars) + ' نجمة</div>' + (p.acct ? '<div class="rs" dir="ltr" style="text-align:right">' + esc(p.acct.email) + '</div>' : '') + '</div>' +
       '<button type="button" class="btn ghost small" data-act="edit-profile" data-id="' + esc(p.id) + '" data-k="edit-' + esc(p.id) + '">تعديل</button></div>' +
       '<div style="margin-top:10px">' + (prog || '<div class="rs">لا توجد مواد لصفّه بعد.</div>') + '</div>' +
       '<div class="row" style="border-bottom:none"><div><div class="rl" id="lb-u-' + esc(p.id) + '">فتح كل الدروس</div>' +
