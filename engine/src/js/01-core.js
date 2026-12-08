@@ -2,7 +2,7 @@
    هُدهود — النواة: الثوابت، أدوات النص، الحفظ، المناهج، الصوت
    ============================================================ */
 
-var APP_VERSION = '3.4.0';
+var APP_VERSION = '3.5.0';
 /* نطاق التخزين: نسخة المعاينة تُبنى بـ data-hudhud-ns فلا تختلط بيانات أطفالها ولا موادها باللعبة الحقيقية */
 var NS = (document.documentElement.getAttribute('data-hudhud-ns') || '').replace(/[^a-z0-9-]/gi, '');
 var STORE_KEY = NS ? 'hudhud-' + NS + ':v1' : 'hudhud:v1';
@@ -186,6 +186,10 @@ function normalizeProfile(p) {
   if (typeof p.autoRead !== 'boolean') p.autoRead = p.grade <= 2;
   if (typeof p.unlockAll !== 'boolean') p.unlockAll = false;
   if (typeof p.support !== 'boolean') p.support = false;
+  /* المواد التي أخفاها الطفل من صفوفه (3.5): لا تظهر ولا تُنزَّل */
+  p.off = (Array.isArray(p.off) ? p.off : []).filter(function (id, i, a) { return typeof id === 'string' && id && a.indexOf(id) === i; });
+  /* حساب (3.5، 04b-cloud.js): {uid, email, rt} */
+  if (p.acct && !(typeof p.acct === 'object' && p.acct.uid && p.acct.rt)) delete p.acct;
   return p;
 }
 function loadStore() {
@@ -206,6 +210,10 @@ function loadStore() {
   store = defaultStore();
 }
 function saveStore() {
+  saveStoreLocal();
+  cloudAfterSave();
+}
+function saveStoreLocal() {
   if (memOnly) return;
   try {
     window.localStorage.setItem(STORE_KEY, JSON.stringify(store));
@@ -441,7 +449,8 @@ function profileGrades(p) {
 }
 function coursesFor(p) {
   var gs = profileGrades(p);
-  return COURSES.filter(function (c) { return gs.indexOf(c.grade) !== -1 || c.sample; });
+  var off = p.off || [];
+  return COURSES.filter(function (c) { return (gs.indexOf(c.grade) !== -1 || c.sample) && off.indexOf(c.id) === -1; });
 }
 function gradesText(p) {
   return 'الصف ' + profileGrades(p).map(function (g) { return GRADE_NAMES[g]; }).join(' و');
@@ -484,10 +493,11 @@ function siteLoadCatalog(cb) {
 }
 /* المواد التي يحتاجها أطفال هذا الجهاز ولم تُنزَّل بعد (أو تغيّر ملفها) */
 function siteNeeded() {
-  var gs = [];
-  store.profiles.forEach(function (p) { profileGrades(p).forEach(function (g) { if (gs.indexOf(g) === -1) gs.push(g); }); });
   return CATALOG.filter(function (c) {
-    return gs.indexOf(c.grade) !== -1 && !(SITE_PACKS[c.id] && SITE_PACKS[c.id]._file === c.file);
+    var wanted = store.profiles.some(function (p) {
+      return profileGrades(p).indexOf(c.grade) !== -1 && (p.off || []).indexOf(c.id) === -1;
+    });
+    return wanted && !(SITE_PACKS[c.id] && SITE_PACKS[c.id]._file === c.file);
   });
 }
 function siteEnsure(cb) {

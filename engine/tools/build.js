@@ -2,7 +2,8 @@
 /**
  * يبني لعبة هُدهود كملف HTML واحد مستقل:
  *   node tools/build.js [--packs <مجلد>] [--out <ملف>] [--no-samples] [--web-fonts] [--extra <ملف.json> ...] [--ns <اسم>] [--title <عنوان>]
- *   node tools/build.js --site <مجلد> --no-samples --extra <ملف.json> ...
+ *   node tools/build.js --site <مجلد> --no-samples --extra <ملف.json> ... [--cloud <ملف.json>]
+ * - --cloud (3.5) يضع إعداد الحسابات {apiKey, projectId} في الصفحة: دخول بالبريد، والتقدّم في Firebase. بلا إعداد لا حسابات
  * - --site (3.4) يبني نسخة الموقع في المجلد: index.html بلا مواد مضمّنة، وملف لكل مادة courses/<id>.<بصمة>.json،
  *   وفهرسها courses/index.json، وعامل الخدمة sw.js. المحرّك يُنزّل منها مواد صفوف الأطفال فقط، ولا إضافة مواد من اللوحة
  * - --ns يعزل تخزين النسخة (مثل preview) فلا تختلط بيانات أطفالها وموادها باللعبة الحقيقية على الجهاز نفسه
@@ -34,6 +35,7 @@ const extra = [];
 let ns = '';
 let title = '';
 let siteDir = '';
+let cloudFile = '';
 for (let i = 0; i < args.length; i++) {
   if (args[i] === '--packs') packsDir = path.resolve(args[++i]);
   else if (args[i] === '--out') out = path.resolve(args[++i]);
@@ -43,6 +45,7 @@ for (let i = 0; i < args.length; i++) {
   else if (args[i] === '--ns') ns = String(args[++i] || '').replace(/[^a-z0-9-]/gi, '');
   else if (args[i] === '--title') title = String(args[++i] || '');
   else if (args[i] === '--site') siteDir = path.resolve(args[++i]);
+  else if (args[i] === '--cloud') cloudFile = path.resolve(args[++i]);
   else { console.error('خيار غير معروف: ' + args[i]); process.exit(1); }
 }
 
@@ -133,6 +136,16 @@ if (siteDir) {
   const build = crypto.createHash('sha256').update(html + JSON.stringify(index)).digest('hex').slice(0, 12);
   fs.writeFileSync(path.join(siteDir, 'sw.js'), read('src/sw.js').replace('__BUILD__', build));
   fs.writeFileSync(path.join(siteDir, '.nojekyll'), '');
+}
+if (cloudFile) {
+  let cfg;
+  try { cfg = JSON.parse(fs.readFileSync(cloudFile, 'utf8')); } catch (e) { console.error('❌ إعداد الحسابات ليس JSON صالحًا: ' + cloudFile); process.exit(1); }
+  if (!cfg || typeof cfg.apiKey !== 'string' || !cfg.apiKey || typeof cfg.projectId !== 'string' || !cfg.projectId) {
+    console.error('❌ إعداد الحسابات يحتاج apiKey وprojectId: ' + cloudFile);
+    process.exit(1);
+  }
+  const pub = { apiKey: cfg.apiKey, projectId: cfg.projectId };
+  html = html.replace('</head>', () => '<script type="application/json" id="hudhud-cloud">' + JSON.stringify(pub).replace(/</g, '\\u003c') + '</script>\n</head>');
 }
 fs.mkdirSync(path.dirname(out), { recursive: true });
 if (ns) html = html.replace(/<html\b/, '<html data-hudhud-ns="' + ns + '"');

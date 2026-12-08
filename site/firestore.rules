@@ -1,0 +1,9 @@
+rules_version = '2';
+// هُدهود 3.5: كل حساب يقرأ ويكتب مستنده وحده (users/<uid>)، ولا شيء غيره.
+service cloud.firestore {
+  match /databases/{database}/documents {
+    match /users/{uid} {
+      allow read, write: if request.auth != null && request.auth.uid == uid;
+    }
+  }
+}
