@@ -1,0 +1,148 @@
+# english-g5s · u17 Sports Equipment
+
+@gloss
+thing | شَيْءٌ | -
+plays | تَلْعَبُ | -
+boxes | يُلَاكِمُ | -
+winners | الْفَائِزُونَ | -
+get | يَحْصُلُ عَلَى | -
+wear | أَلْبَسُ | -
+hats | قُبَّعَاتٌ | -
+whose | لِمَنْ | -
+think | أَظُنُّ | -
+match | مُبَارَاةٌ | -
+too | أَيْضًا | -
+boxing | الْمُلَاكَمَةُ | -
+these | هَذِهِ (لِلْجَمْعِ) | -
+volleyball | الْكُرَةُ الطَّائِرَةُ | -
+other | الْآخَرُ | -
+walked | مَشَى | -
+quietly | بِهُدُوءٍ | -
+court | الْمَلْعَبُ | -
+cheered | شَجَّعَ | -
+loudly | بِصَوْتٍ عَالٍ | -
+active | نَشِيطٌ | -
+ran | رَكَضَ | -
+quickly | بِسُرْعَةٍ | -
+tired | مُتْعَبُونَ | -
+slowly | بِبُطْءٍ | -
+badly | بِشَكْلٍ سَيِّئٍ | -
+at the end | فِي النِّهَايَةِ | -
+won | فَازَ | -
+smiled | ابْتَسَمَ | -
+happily | بِسَعَادَةٍ | -
+while | بَيْنَمَا | -
+went home | ذَهَبَ إِلَى الْبَيْتِ | -
+sadly | بِحُزْنٍ | -
+old man | الرَّجُلُ الْعَجُوزُ | -
+walks | يَمْشِي | -
+
+@dict
+Which thing is it? => أَيُّ شَيْءٍ هُوَ؟
+She plays badminton with a ___. => تَلْعَبُ الرِّيشَةَ الطَّائِرَةَ بِـ ___.
+She plays badminton with a racket. => تَلْعَبُ الرِّيشَةَ الطَّائِرَةَ بِمِضْرَبٍ.
+He boxes with ___. => يُلَاكِمُ بِـ ___.
+He boxes with gloves. => يُلَاكِمُ بِالْقُفَّازَاتِ.
+The winners get a ___. => يَحْصُلُ الْفَائِزُونَ عَلَى ___.
+The winners get a trophy. => يَحْصُلُ الْفَائِزُونَ عَلَى كَأْسٍ.
+I wear two ___. => أَلْبَسُ ___ اثْنَتَيْنِ.
+I wear two hats. => أَلْبَسُ قُبَّعَتَيْنِ.
+Leen, is this racket ___? No, I play baseball. => لِين، هَلْ هَذَا الْمِضْرَبُ ___؟ لَا، أَنَا أَلْعَبُ الْبِيسْبُول.
+Leen, is this racket yours? No, I play baseball. => لِين، هَلْ هَذَا الْمِضْرَبُ لَكِ؟ لَا، أَنَا أَلْعَبُ الْبِيسْبُول.
+No, I play baseball. This bat is ___. => لَا، أَنَا أَلْعَبُ الْبِيسْبُول. هَذَا الْمِضْرَبُ ___.
+No, I play baseball. This bat is mine. => لَا، أَنَا أَلْعَبُ الْبِيسْبُول. هَذَا الْمِضْرَبُ لِي.
+So, this is Hala's racket. This racket is ___. => إِذَنْ هَذَا مِضْرَبُ هَالَة. هَذَا الْمِضْرَبُ ___.
+So, this is Hala's racket. This racket is hers. => إِذَنْ هَذَا مِضْرَبُ هَالَة. هَذَا الْمِضْرَبُ لَهَا.
+Omar: Whose trainers are these? Yazan: I think Hamza has a match. They are ___. => عُمَر: لِمَنْ هَذَا الْحِذَاءُ الرِّيَاضِيُّ؟ يَزَن: أَظُنُّ أَنَّ عِنْدَ حَمْزَة مُبَارَاةً. إِنَّهُ ___.
+They are his. => إِنَّهَا لَهُ.
+Omar: Are these Hamza's gloves too? Yazan: No, they are ___. I do boxing. => عُمَر: هَلْ هَذِهِ الْقُفَّازَاتُ لِحَمْزَة أَيْضًا؟ يَزَن: لَا، إِنَّهَا ___. أَنَا أُمَارِسُ الْمُلَاكَمَةَ.
+No, they are mine. I do boxing. => لَا، إِنَّهَا لِي. أَنَا أُمَارِسُ الْمُلَاكَمَةَ.
+Whose trainers are these? => لِمَنْ هَذَا الْحِذَاءُ الرِّيَاضِيُّ؟
+Whose trophy is this? => لِمَنْ هَذِهِ الْكَأْسُ؟
+It is theirs. => إِنَّهَا لَهُمْ.
+These gloves are yours. => هَذِهِ الْقُفَّازَاتُ [[لَكَ|لَكِ]].
+This whistle is his. => هَذِهِ الصَّفَّارَةُ لَهُ.
+It's not our ball. It's ___. => لَيْسَتْ كُرَتَنَا. إِنَّهَا ___.
+It's not our ball. It's theirs. => لَيْسَتْ كُرَتَنَا. إِنَّهَا لَهُمْ.
+___ trainers are red and black. => حِذَاءُ ___ الرِّيَاضِيُّ أَحْمَرُ وَأَسْوَدُ.
+My trainers are red and black. => حِذَائِي الرِّيَاضِيُّ أَحْمَرُ وَأَسْوَدُ.
+Is this ___ racket? Yes, it is. => هَلْ هَذَا مِضْرَبُ ___؟ نَعَمْ.
+Is this your racket? Yes, it is. => هَلْ هَذَا [[مِضْرَبُكَ|مِضْرَبُكِ]]؟ نَعَمْ.
+Leen plays baseball. I think this bat is ___. => لِين تَلْعَبُ الْبِيسْبُول. أَظُنُّ أَنَّ هَذَا الْمِضْرَبَ ___.
+Leen plays baseball. I think this bat is hers. => لِين تَلْعَبُ الْبِيسْبُول. أَظُنُّ أَنَّ هَذَا الْمِضْرَبَ لَهَا.
+Are these gloves his? => هَلْ هَذِهِ الْقُفَّازَاتُ لَهُ؟
+The trophy is ours. => الْكَأْسُ لَنَا.
+Whose bat is this? => لِمَنْ هَذَا الْمِضْرَبُ؟
+It is hers. => إِنَّهُ لَهَا.
+This bat is mine too. => هَذَا الْمِضْرَبُ لِي أَيْضًا.
+Is this your racket? => هَلْ هَذَا [[مِضْرَبُكَ|مِضْرَبُكِ]]؟
+It's not our ball. => لَيْسَتْ كُرَتَنَا.
+Yesterday, I went to a volleyball match. My friend Salwa was in the red team. The other team was in blue. => أَمْسِ ذَهَبْتُ إِلَى مُبَارَاةِ كُرَةٍ طَائِرَةٍ. كَانَتْ صَدِيقَتِي سَلْوَى فِي الْفَرِيقِ الْأَحْمَرِ، وَكَانَ الْفَرِيقُ الْآخَرُ بِاللَّوْنِ الْأَزْرَقِ.
+The teams walked quietly to the court. => مَشَى الْفَرِيقَانِ بِهُدُوءٍ إِلَى الْمَلْعَبِ.
+Then when the match started, I cheered for my friend's team loudly. => ثُمَّ عِنْدَمَا بَدَأَتِ الْمُبَارَاةُ شَجَّعْتُ فَرِيقَ صَدِيقَتِي بِصَوْتٍ عَالٍ.
+Her team was so active. They ran quickly and they played very well. => كَانَ فَرِيقُهَا نَشِيطًا جِدًّا، رَكَضُوا بِسُرْعَةٍ وَلَعِبُوا جَيِّدًا جِدًّا.
+The other team players were tired. They ran slowly and they played badly. => كَانَ لَاعِبُو الْفَرِيقِ الْآخَرِ مُتْعَبِينَ، رَكَضُوا بِبُطْءٍ وَلَعِبُوا بِشَكْلٍ سَيِّئٍ.
+At the end, Salwa's team won so they smiled happily, while the blue team went home sadly. => فِي النِّهَايَةِ فَازَ فَرِيقُ سَلْوَى فَابْتَسَمُوا بِسَعَادَةٍ، بَيْنَمَا عَادَ الْفَرِيقُ الْأَزْرَقُ إِلَى الْبَيْتِ حَزِينًا.
+He cheered for the team loudly. => شَجَّعَ الْفَرِيقَ بِصَوْتٍ عَالٍ.
+My friend Salwa was in the red team. => كَانَتْ صَدِيقَتِي سَلْوَى فِي الْفَرِيقِ الْأَحْمَرِ.
+The other team was in blue. => كَانَ الْفَرِيقُ الْآخَرُ بِاللَّوْنِ الْأَزْرَقِ.
+Her team was so active. => كَانَ فَرِيقُهَا نَشِيطًا جِدًّا.
+They ran quickly and they played very well. => رَكَضُوا بِسُرْعَةٍ وَلَعِبُوا جَيِّدًا جِدًّا.
+The red team played well. => لَعِبَ الْفَرِيقُ الْأَحْمَرُ جَيِّدًا.
+The other team players were tired. => كَانَ لَاعِبُو الْفَرِيقِ الْآخَرِ مُتْعَبِينَ.
+They ran slowly and they played badly. => رَكَضُوا بِبُطْءٍ وَلَعِبُوا بِشَكْلٍ سَيِّئٍ.
+The blue team ran slowly. => رَكَضَ الْفَرِيقُ الْأَزْرَقُ بِبُطْءٍ.
+The winners smiled happily. => ابْتَسَمَ الْفَائِزُونَ بِسَعَادَةٍ.
+Yesterday I went to a volleyball match. => أَمْسِ ذَهَبْتُ إِلَى مُبَارَاةِ كُرَةٍ طَائِرَةٍ.
+Salwa's team was in blue. => كَانَ فَرِيقُ سَلْوَى بِاللَّوْنِ الْأَزْرَقِ.
+Salwa's team was in red. The other team was in blue. => كَانَ فَرِيقُ سَلْوَى بِالْأَحْمَرِ، وَالْفَرِيقُ الْآخَرُ بِالْأَزْرَقِ.
+The red team players were tired. => كَانَ لَاعِبُو الْفَرِيقِ الْأَحْمَرِ مُتْعَبِينَ.
+The red team was active. The other team players were tired. => كَانَ الْفَرِيقُ الْأَحْمَرُ نَشِيطًا، وَلَاعِبُو الْفَرِيقِ الْآخَرِ مُتْعَبِينَ.
+The blue team went home happily. => عَادَ الْفَرِيقُ الْأَزْرَقُ إِلَى الْبَيْتِ سَعِيدًا.
+The blue team went home sadly. => عَادَ الْفَرِيقُ الْأَزْرَقُ إِلَى الْبَيْتِ حَزِينًا.
+The red team was ___. => كَانَ الْفَرِيقُ الْأَحْمَرُ ___.
+The red team was good. => كَانَ الْفَرِيقُ الْأَحْمَرُ جَيِّدًا.
+The blue team ran ___. => رَكَضَ الْفَرِيقُ الْأَزْرَقُ ___.
+I cheered for the team ___. => شَجَّعْتُ الْفَرِيقَ ___.
+I cheered for the team loudly. => شَجَّعْتُ الْفَرِيقَ بِصَوْتٍ عَالٍ.
+The winners were ___. => كَانَ الْفَائِزُونَ ___.
+The winners were happy. => كَانَ الْفَائِزُونَ سُعَدَاءَ.
+They smiled ___. => ابْتَسَمُوا ___.
+They smiled happily. => ابْتَسَمُوا بِسَعَادَةٍ.
+The old man walks ___. => يَمْشِي الرَّجُلُ الْعَجُوزُ ___.
+The old man walks slowly. => يَمْشِي الرَّجُلُ الْعَجُوزُ بِبُطْءٍ.
+The team played well in the match. => لَعِبَ الْفَرِيقُ جَيِّدًا فِي الْمُبَارَاةِ.
+iz => -
+s => -
+z => -
+
+@lesson u17l2
+@tell t3 u17lt/k1
+text: لِنَسْأَلَ «لِمَنْ هَذَا الشَّيْءُ؟» نَقُولُ Whose. وَفِي الْجَوَابِ نَقُولُ كَلِمَةً تَعْنِي «لِي» أَوْ «لَكَ» أَوْ «لَهُ» أَوْ «لَهَا» أَوْ «لَنَا» أَوْ «لَهُمْ»، وَلَا نَذْكُرُ الشَّيْءَ بَعْدَهَا.
++eg: Whose trophy is this? => لِمَنْ هَذِهِ الْكَأْسُ؟
++eg: It is theirs. => إِنَّهَا لَهُمْ.
+
+@lesson u17l3
+@tell t4 u17lt/k2
+text: كَلِمَاتُ الْمِلْكِيَّةِ نَوْعَانِ: my وَ your وَ his وَ her وَ our وَ their نَضَعُهَا قَبْلَ اسْمٍ، مِثْلُ my ball «كُرَتِي». وَ mine وَ yours وَ his وَ hers وَ ours وَ theirs تَأْتِي وَحْدَهَا بِلَا اسْمٍ بَعْدَهَا، مِثْلُ It is mine «إِنَّهَا لِي».
++eg: Whose bat is this? => لِمَنْ هَذَا الْمِضْرَبُ؟
++eg: The trophy is **ours**. => الْكَأْسُ لَنَا.
++eg: It's not **our** ball. => لَيْسَتْ كُرَتَنَا.
+
+@lesson u17l5
+@tell t6
+text: الصِّفَةُ تَصِفُ الشَّيْءَ أَوِ الشَّخْصَ، مِثْلُ happy «سَعِيدٌ». وَالظَّرْفُ يَصِفُ كَيْفَ نَفْعَلُ الْفِعْلَ، وَأَكْثَرُهُ نُضِيفُ فِيهِ ly إِلَى الصِّفَةِ، مِثْلُ happily «بِسَعَادَةٍ». وَيَشِذُّ: good تَصِيرُ well، وَ fast تَبْقَى كَمَا هِيَ.
+set: quiet => quietly ← بِهُدُوءٍ
+set: loud => loudly ← بِصَوْتٍ عَالٍ
+set: happy => happily ← بِسَعَادَةٍ
+set: sad => sadly ← بِحُزْنٍ
+set: slow => slowly ← بِبُطْءٍ
+set: bad => badly ← بِشَكْلٍ سَيِّئٍ
+set: fast => fast ← بِسُرْعَةٍ
+set: good => well ← جَيِّدًا
+@q q46
+i: مَعْنَاهَا: «رَكَضَ الْفَرِيقُ ___». [[اخْتَرْ|اخْتَارِي]]: quickly = بِسُرْعَةٍ، slowly = بِبُطْءٍ
+@q q47
+i: مَعْنَاهَا: «لَعِبَ الْفَرِيقُ ___». [[اخْتَرْ|اخْتَارِي]]: well = جَيِّدًا، badly = بِشَكْلٍ سَيِّئٍ
+@q q48
+i: مَعْنَاهَا: «ابْتَسَمَ الْفَائِزُونَ ___». [[اخْتَرْ|اخْتَارِي]]: happily = بِسَعَادَةٍ، loudly = بِصَوْتٍ عَالٍ

@@ -1,0 +1,119 @@
+# english-g5s · u23 Travel
+
+@gloss
+holiday | الْإِجَازَةُ | -
+will | سَوْفَ | -
+won't | لَنْ | -
+travel/travelling | يُسَافِرُ، السَّفَرُ | -
+visit | يَزُورُ | -
+there | هُنَاكَ | -
+lunch | الْغَدَاءُ | -
+tomorrow afternoon | غَدًا بَعْدَ الظُّهْرِ | -
+some friends | بَعْضُ الْأَصْدِقَاءِ | -
+information | مَعْلُومَاتٌ | -
+places | أَمَاكِنُ | -
+have fun | يَسْتَمْتِعُ | -
+means | يَعْنِي | -
+famous | مَشْهُورَانِ | -
+travellers | الرَّحَّالَةُ، الْمُسَافِرُونَ | -
+write | يَكْتُبُ | -
+called | اسْمُهُ | -
+TV show | بَرْنَامَجٌ تِلْفَازِيٌّ | -
+won tickets | رَبِحَ تَذَاكِرَ | -
+get | يَأْخُذُ | -
+today | الْيَوْمَ | -
+find | يَجِدُ | -
+hotel | الْفُنْدُقُ | -
+rest | يَسْتَرِيحُ | -
+stay | يَبْقَى | -
+a few days | بِضْعَةُ أَيَّامٍ | -
+spend | يَقْضِي | -
+whole week | الْأُسْبُوعُ كُلُّهُ | -
+start | يَبْدَأُ | -
+website | مَوْقِعٌ إِلِكْتُرُونِيٌّ | -
+tourists | السُّيَّاحُ | -
+very soon | قَرِيبًا جِدًّا | -
+around the world | حَوْلَ الْعَالَمِ | -
+money | الْمَالُ | -
+title | الْعُنْوَانُ | -
+meet | يُقَابِلُ | -
+nice day | يَوْمٌ جَمِيلٌ | -
+meeting | اجْتِمَاعٌ | -
+this Sunday | يَوْمَ الْأَحَدِ هَذَا | -
+think | أَظُنُّ | -
+band | الْفِرْقَةُ | -
+this year | هَذِهِ السَّنَةَ | -
+new job | وَظِيفَةٌ جَدِيدَةٌ | -
+
+@dict
+They were on a TV show yesterday and won tickets to Australia. => كَانَا أَمْسِ فِي بَرْنَامَجٍ تِلْفَازِيٍّ، وَرَبِحَا تَذَاكِرَ سَفَرٍ إِلَى أُسْتُرَالْيَا.
+The travellers will visit The Opera House and many interesting places. => سَيَزُورُ الرَّحَّالَانِ دَارَ الْأُوبِرَا وَأَمَاكِنَ كَثِيرَةً مُمْتِعَةً.
+The Opera House is in ... => دَارُ الْأُوبِرَا فِي …
+Australia => أُسْتُرَالْيَا
+Where will you go on holiday => إِلَى أَيْنَ [[سَتَذْهَبُ|سَتَذْهَبِينَ]] فِي الْإِجَازَةِ؟
+Where will you go on holiday? => إِلَى أَيْنَ [[سَتَذْهَبُ|سَتَذْهَبِينَ]] فِي الْإِجَازَةِ؟
+I will travel to France. => سَأُسَافِرُ إِلَى فَرَنْسَا.
+What will you do there? => مَاذَا [[سَتَفْعَلُ|سَتَفْعَلِينَ]] هُنَاكَ؟
+Well! I will visit the Eiffel Tower. => حَسَنًا! سَأَزُورُ بُرْجَ إِيفِل.
+I will visit the Eiffel Tower. => سَأَزُورُ بُرْجَ إِيفِل.
+I eat ___ for lunch. => آكُلُ ___ عَلَى الْغَدَاءِ.
+I eat chicken for lunch. => آكُلُ الدَّجَاجَ عَلَى الْغَدَاءِ.
+Rayan and Maria are famous travellers. They like travelling so much. => رَيَّان وَمَارِيَا رَحَّالَانِ مَشْهُورَانِ، يُحِبَّانِ السَّفَرَ كَثِيرًا.
+They are going to write a travel guidebook called "Across the world". => سَيَكْتُبَانِ دَلِيلًا سِيَاحِيًّا اسْمُهُ «حَوْلَ الْعَالَمِ».
+They were on a TV show yesterday and won tickets to Australia. They are going to get the tickets today. => كَانَا أَمْسِ فِي بَرْنَامَجٍ تِلْفَازِيٍّ، وَرَبِحَا تَذَاكِرَ سَفَرٍ إِلَى أُسْتُرَالْيَا، وَسَيَأْخُذَانِ التَّذَاكِرَ الْيَوْمَ.
+Tomorrow, they will fly to Sydney and they will find a good hotel where they will eat and rest. => غَدًا سَيُسَافِرَانِ بِالطَّائِرَةِ إِلَى سِيدْنِي، وَسَيَجِدَانِ فُنْدُقًا جَيِّدًا يَأْكُلَانِ فِيهِ وَيَسْتَرِيحَانِ.
+They will stay for a few days but they won't spend the whole week there. => سَيَبْقَيَانِ بِضْعَةَ أَيَّامٍ، لَكِنَّهُمَا لَنْ يَقْضِيَا الْأُسْبُوعَ كُلَّهُ هُنَاكَ.
+The travellers will visit The Opera House and many interesting places. Rayan and Maria are going to start a website for tourists very soon. => سَيَزُورُ الرَّحَّالَانِ دَارَ الْأُوبِرَا وَأَمَاكِنَ كَثِيرَةً مُمْتِعَةً. وَسَيَبْدَأُ رَيَّان وَمَارِيَا قَرِيبًا جِدًّا مَوْقِعًا إِلِكْتُرُونِيًّا لِلسُّيَّاحِ.
+What will you do tomorrow afternoon => مَاذَا [[سَتَفْعَلُ|سَتَفْعَلِينَ]] غَدًا بَعْدَ الظُّهْرِ؟
+I will visit some friends. => سَأَزُورُ بَعْضَ الْأَصْدِقَاءِ.
+A ___ is a book with information about places for tourists. => الـ ___ كِتَابٌ فِيهِ مَعْلُومَاتٌ عَنِ الْأَمَاكِنِ لِلسُّيَّاحِ.
+travel guidebook => الدَّلِيلُ السِّيَاحِيُّ
+A ___ visits a place to have fun. => الـ ___ يَزُورُ مَكَانًا لِيَسْتَمْتِعَ.
+A tourist visits a place to have fun. => السَّائِحُ يَزُورُ مَكَانًا لِيَسْتَمْتِعَ.
+To ___ to a place means to go there by plane. => أَنْ ___ إِلَى مَكَانٍ يَعْنِي أَنْ تَذْهَبَ إِلَيْهِ بِالطَّائِرَةِ.
+To fly to a place means to go there by plane. => أَنْ تَطِيرَ إِلَى مَكَانٍ يَعْنِي أَنْ تَذْهَبَ إِلَيْهِ بِالطَّائِرَةِ.
+Rayan and Maria are famous travellers. => رَيَّان وَمَارِيَا رَحَّالَانِ مَشْهُورَانِ.
+They like travelling so much. => يُحِبَّانِ السَّفَرَ كَثِيرًا.
+People know Rayan and Maria because they ... => يَعْرِفُ النَّاسُ رَيَّان وَمَارِيَا لِأَنَّهُمَا …
+travel around the world => يُسَافِرَانِ حَوْلَ الْعَالَمِ
+"Across the world" is the title of their ... => «حَوْلَ الْعَالَمِ» عُنْوَانُ …
+They will stay for a few days ... => سَيَبْقَيَانِ بِضْعَةَ أَيَّامٍ …
+in a hotel => فِي فُنْدُقٍ
+Tomorrow, they will fly to Sydney They will stay for a few days but they won't spend the whole week there. => غَدًا سَيُسَافِرَانِ بِالطَّائِرَةِ إِلَى سِيدْنِي … سَيَبْقَيَانِ بِضْعَةَ أَيَّامٍ، لَكِنَّهُمَا لَنْ يَقْضِيَا الْأُسْبُوعَ كُلَّهُ هُنَاكَ.
+They will stay in Sydney for a week. => سَيَبْقَيَانِ فِي سِيدْنِي أُسْبُوعًا.
+They won't spend the whole week there. => لَنْ يَقْضِيَا الْأُسْبُوعَ كُلَّهُ هُنَاكَ.
+They won tickets to Australia. => رَبِحَا تَذَاكِرَ سَفَرٍ إِلَى أُسْتُرَالْيَا.
+The travellers will visit The Opera House in Australia. => سَيَزُورُ الرَّحَّالَانِ دَارَ الْأُوبِرَا فِي أُسْتُرَالْيَا.
+They were on a TV show yesterday Rayan and Maria are going to start a website for tourists very soon. => كَانَا أَمْسِ فِي بَرْنَامَجٍ تِلْفَازِيٍّ … وَسَيَبْدَأُ رَيَّان وَمَارِيَا قَرِيبًا جِدًّا مَوْقِعًا إِلِكْتُرُونِيًّا لِلسُّيَّاحِ.
+Rayan and Maria will start a new TV show. => سَيَبْدَأُ رَيَّان وَمَارِيَا بَرْنَامَجًا تِلْفَازِيًّا جَدِيدًا.
+They are going to start a website for tourists. => سَيَبْدَآنِ مَوْقِعًا إِلِكْتُرُونِيًّا لِلسُّيَّاحِ.
+They were on a TV show yesterday. => كَانَا أَمْسِ فِي بَرْنَامَجٍ تِلْفَازِيٍّ.
+The travellers will visit many interesting places => سَيَزُورُ الرَّحَّالَانِ أَمَاكِنَ كَثِيرَةً مُمْتِعَةً.
+Ok! I ___ Jim at the airport on Tuesday. => حَسَنًا! ___ جِيم فِي الْمَطَارِ يَوْمَ الثُّلَاثَاءِ.
+will meet => سَأُقَابِلُ
+It will be a nice day tomorrow. => سَيَكُونُ الْغَدُ يَوْمًا جَمِيلًا.
+We won't have a meeting this Sunday. => لَنْ يَكُونَ عِنْدَنَا اجْتِمَاعٌ يَوْمَ الْأَحَدِ هَذَا.
+I think the band will visit Damascus this year. => أَظُنُّ أَنَّ الْفِرْقَةَ سَتَزُورُ دِمَشْقَ هَذِهِ السَّنَةَ.
+When will you start your new job => مَتَى [[سَتَبْدَأُ|سَتَبْدَئِينَ]] [[وَظِيفَتَكَ|وَظِيفَتَكِ]] الْجَدِيدَةَ؟
+Tomorrow, they will fly to Sydney. => غَدًا سَيُسَافِرَانِ بِالطَّائِرَةِ إِلَى سِيدْنِي.
+What will you do tomorrow => مَاذَا [[سَتَفْعَلُ|سَتَفْعَلِينَ]] غَدًا؟
+They will stay for a few days. => سَيَبْقَيَانِ بِضْعَةَ أَيَّامٍ.
+ch = تش => -
+ch = ك => -
+
+@lesson u23l2
+@tell t6 u23lt/k2
+text: لِنَسْأَلَ عَنْ خُطَّةِ الْغَدِ نَقُولُ: What will you do؟ أَيْ «مَاذَا [[سَتَفْعَلُ|سَتَفْعَلِينَ]]؟». وَنُجِيبُ بِـ I will ثُمَّ الْفِعْلِ كَمَا هُوَ، مِثْلُ I will visit «سَأَزُورُ».
+
+@lesson u23l3
+@tell t5 u23lt/k1
+text: will تَعْنِي «سَوْفَ»، وَنَسْتَعْمِلُهَا لِلْمُسْتَقْبَلِ. وَ won't تَعْنِي «لَنْ». وَبَعْدَهُمَا يَبْقَى الْفِعْلُ كَمَا هُوَ، بِلَا زِيَادَةٍ. وَفِي السُّؤَالِ نَضَعُ will قَبْلَ الْفَاعِلِ.
++eg: They **won't** spend the whole week there. => لَنْ يَقْضِيَا الْأُسْبُوعَ كُلَّهُ هُنَاكَ.
+@q q29
+i: مَعْنَاهَا: «سَأُسَافِرُ إِلَى ___». [[اخْتَرِ|اخْتَارِي]] الْبَلَدَ: France = فَرَنْسَا، Italy = إِيطَالْيَا، Australia = أُسْتُرَالْيَا
+@q q30
+i: مَعْنَاهَا: «سَأَبْقَى ___». [[اخْتَرْ|اخْتَارِي]]: a week = أُسْبُوعًا، a few days = بِضْعَةَ أَيَّامٍ
+@q q31
+i: مَعْنَاهَا: «سَأَذْهَبُ مَعَ ___». [[اخْتَرْ|اخْتَارِي]]: family = أُسْرَتِي، friends = أَصْدِقَائِي
+@q q32
+i: مَعْنَاهَا: «سَأَزُورُ ___». [[اخْتَرْ|اخْتَارِي]]: the Eiffel Tower = بُرْجَ إِيفِل، the Opera House = دَارَ الْأُوبِرَا

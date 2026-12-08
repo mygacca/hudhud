@@ -1,0 +1,72 @@
+# english-g5s · u24 Revision 4
+
+@gloss
+a week ago | قَبْلَ أُسْبُوعٍ | -
+parties | حَفَلَاتٌ | -
+often | غَالِبًا | -
+summer | الصَّيْفُ | -
+little boy | الْوَلَدُ الصَّغِيرُ | -
+cry | يَبْكِي | -
+last night | اللَّيْلَةَ الْمَاضِيَةَ | -
+by car | بِالسَّيَّارَةِ | -
+exercises | تَمَارِينُ | -
+stars | النُّجُومُ | -
+carrots | الْجَزَرُ | -
+fridge | الثَّلَّاجَةُ | -
+sunny | مُشْمِسٌ | -
+picnic | نُزْهَةٌ | -
+feels ill | يَشْعُرُ بِالْمَرَضِ | -
+hurry | نُسْرِعُ | -
+abroad | إِلَى الْخَارِجِ | -
+post office | مَكْتَبُ الْبَرِيدِ | -
+stamps | الطَّوَابِعُ | -
+dictionary | قَامُوسٌ | -
+check up | يَبْحَثُ عَنْ | -
+met | قَابَلْتُ | -
+street | الشَّارِعُ | -
+carrying | تَحْمِلُ | -
+answer | الْجَوَابُ | -
+study hard | أَدْرُسُ بِجِدٍّ | -
+final match | الْمُبَارَاةُ النِّهَائِيَّةُ | -
+aunt | الْعَمَّةُ، الْخَالَةُ | -
+
+@dict
+They ___ to the Festival of Colours a week ago. => ___ إِلَى مِهْرَجَانِ الْأَلْوَانِ قَبْلَ أُسْبُوعٍ.
+went => ذَهَبُوا
+We always have big parties. => دَائِمًا نُقِيمُ حَفَلَاتٍ كَبِيرَةً.
+Where do they often go in the summer? => إِلَى أَيْنَ يَذْهَبُونَ غَالِبًا فِي الصَّيْفِ؟
+Why did the little boy cry last night? => لِمَاذَا بَكَى الْوَلَدُ الصَّغِيرُ اللَّيْلَةَ الْمَاضِيَةَ؟
+He often eats dinner at six o'clock. => غَالِبًا يَتَنَاوَلُ الْعَشَاءَ فِي السَّاعَةِ السَّادِسَةِ.
+Helen went to work by car yesterday. => ذَهَبَتْ هِيلِين إِلَى الْعَمَلِ بِالسَّيَّارَةِ أَمْسِ.
+They usually ___ many exercises. => عَادَةً ___ تَمَارِينَ كَثِيرَةً.
+do => يُؤَدُّونَ
+I sometimes ___ big stars in the sky at night. => أَحْيَانًا ___ نُجُومًا كَبِيرَةً فِي السَّمَاءِ لَيْلًا.
+see => أَرَى
+There isn't any rice in the fridge. => لَا يُوجَدُ أَرُزٌّ فِي الثَّلَّاجَةِ.
+How many carrots are there in the fridge? => كَمْ جَزَرَةً فِي الثَّلَّاجَةِ؟
+How ___ milk is there in the fridge? => كَمْ ___ الْحَلِيبِ فِي الثَّلَّاجَةِ؟
+much => مِقْدَارُ
+There are some eggs in the fridge. => يُوجَدُ بَعْضُ الْبَيْضِ فِي الثَّلَّاجَةِ.
+There isn't any cheese in the fridge. => لَا يُوجَدُ جُبْنٌ فِي الثَّلَّاجَةِ.
+There aren't any sweets in the fridge. => لَا تُوجَدُ حَلْوَى فِي الثَّلَّاجَةِ.
+It's sunny. I ___ go on a picnic. => الْجَوُّ مُشْمِسٌ. ___ أَذْهَبُ فِي نُزْهَةٍ.
+will => سَوْفَ
+Jim feels ill. He won't come to work today. => جِيم يَشْعُرُ بِالْمَرَضِ، لَنْ يَأْتِيَ إِلَى الْعَمَلِ الْيَوْمَ.
+The train won't wait. Let's hurry. => الْقِطَارُ لَنْ يَنْتَظِرَ. هَيَّا نُسْرِعْ.
+I think he will travel abroad to learn English. => أَظُنُّ أَنَّهُ سَيُسَافِرُ إِلَى الْخَارِجِ لِيَتَعَلَّمَ الْإِنْكِلِيزِيَّةَ.
+One day I met ___ in the street. => فِي أَحَدِ الْأَيَّامِ قَابَلْتُ ___ فِي الشَّارِعِ.
+someone => شَخْصًا مَا
+The woman was carrying ___ in her hand. => كَانَتِ الْمَرْأَةُ تَحْمِلُ ___ فِي يَدِهَا.
+something => شَيْئًا مَا
+Have you got anything to eat? => هَلْ عِنْدَكَ شَيْءٌ يُؤْكَلُ؟
+Does anyone know the answer? => هَلْ يَعْرِفُ أَحَدٌ الْجَوَابَ؟
+I always study hard to ___ the exams. => دَائِمًا أَدْرُسُ بِجِدٍّ لِكَيْ ___ فِي الِامْتِحَانَاتِ.
+pass => أَنْجَحَ
+He played well in the last final match. => لَعِبَ جَيِّدًا فِي الْمُبَارَاةِ النِّهَائِيَّةِ الْأَخِيرَةِ.
+Salma and Maha ___ their aunt tomorrow. => سَلْمَى وَمَهَا ___ عَمَّتَهُمَا غَدًا.
+are visiting => سَتَزُورَانِ
+Fayez didn't come last week. => لَمْ يَأْتِ فَايِز الْأُسْبُوعَ الْمَاضِيَ.
+
+@lesson u24l2
+@q q17
+i: الْمَعَانِي: «ذَهَبْتُ إِلَى مَكْتَبِ الْبَرِيدِ» · «سَأَخْرُجُ الْآنَ» · «اشْتَرَيْتُ قَامُوسًا» · «اتَّصَلْتُ بِزَيْن»

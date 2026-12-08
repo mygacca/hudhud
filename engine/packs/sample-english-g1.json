@@ -1,0 +1,78 @@
+{
+  "format": 1,
+  "id": "sample-english-g1",
+  "subject": "english",
+  "grade": 1,
+  "sample": true,
+  "title": "الإنجليزية",
+  "source": "درس تجريبي لعرض أنواع التمارين، يُحذف عند إضافة المنهاج الحقيقي",
+  "units": [
+    {
+      "id": "u1",
+      "title": "Animals",
+      "guide": [
+        "cat = قِطَّةٌ، fish = سَمَكَةٌ، bird = عُصْفُورٌ، camel = جَمَلٌ",
+        "A bird can fly. (الْعُصْفُورُ يَطِيرُ.)"
+      ],
+      "lessons": [
+        {
+          "id": "u1l1",
+          "title": "My animals",
+          "exercises": [
+            {
+              "id": "n1",
+              "type": "picture_choice",
+              "say": "fish",
+              "lang": "en",
+              "hideLabels": true,
+              "options": [
+                { "pic": "fish", "label": "fish" },
+                { "pic": "cat", "label": "cat" },
+                { "pic": "bird", "label": "bird" },
+                { "pic": "camel", "label": "camel" }
+              ],
+              "answer": 0
+            },
+            {
+              "id": "n2",
+              "type": "matching",
+              "pairs": [
+                ["قِطَّةٌ", "cat"],
+                ["سَمَكَةٌ", "fish"],
+                ["عُصْفُورٌ", "bird"]
+              ],
+              "pics": ["cat", "fish", "bird"]
+            },
+            {
+              "id": "n3",
+              "type": "listen_choice",
+              "say": "camel",
+              "lang": "en",
+              "options": ["camel", "cat", "bird"],
+              "answer": 0
+            },
+            {
+              "id": "n4",
+              "type": "fill_blank",
+              "sentence": "A ___ can fly.",
+              "options": ["bird", "fish", "cat"],
+              "answer": "bird",
+              "explain": "الْعُصْفُورُ يَطِيرُ، أَمَّا السَّمَكَةُ فَتَسْبَحُ."
+            },
+            {
+              "id": "n5",
+              "type": "order",
+              "items": ["I", "have", "a", "cat."]
+            },
+            {
+              "id": "n6",
+              "type": "true_false",
+              "statement": "A fish lives in water.",
+              "answer": true
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

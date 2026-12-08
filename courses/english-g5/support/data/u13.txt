@@ -1,0 +1,158 @@
+# english-g5s · u13 Nature
+
+@gloss
+see | أَرَى | -
+sky | السَّمَاءُ | -
+gives | تُعْطِي | -
+light | الضَّوْءُ | -
+heat | الْحَرَارَةُ | -
+air | الْهَوَاءُ | -
+gases | الْغَازَاتُ | -
+water | الْمَاءُ، يَسْقِي | -
+necessary | ضَرُورِيٌّ | -
+life | الْحَيَاةُ | -
+most | مُعْظَمُ | -
+covers | يُغَطِّي | -
+large part | جُزْءٌ كَبِيرٌ | -
+surface | السَّطْحُ | -
+fire | النَّارُ | -
+weekend | عُطْلَةُ الْأُسْبُوعِ | -
+picnic | نُزْهَةٌ | -
+enjoy | يَسْتَمْتِعُ بِـ | -
+nature | الطَّبِيعَةُ | -
+great | رَائِعٌ | -
+who | مَنْ | -
+with | مَعَ | -
+run after | يَرْكُضُ وَرَاءَ | -
+butterflies | الْفَرَاشَاتُ | -
+really | حَقًّا | -
+would you like | هَلْ [[تُحِبُّ|تُحِبِّينَ]] | -
+biology | الْأَحْيَاءُ (الْعُلُومُ) | -
+started | بَدَأَ | -
+lesson | الدَّرْسُ | -
+natural | الطَّبِيعِيَّةُ | -
+consists of | تَتَكَوَّنُ مِنْ | -
+mainly | بِشَكْلٍ رَئِيسِيٍّ | -
+includes | تَشْمَلُ | -
+everything | كُلُّ شَيْءٍ | -
+around us | حَوْلَنَا | -
+birds | الطُّيُورُ | -
+provides | تُعْطِي، تُوَفِّرُ | -
+breathe | نَتَنَفَّسُ | -
+must | يَجِبُ | -
+mustn't | يُمْنَعُ، لَا يَجُوزُ | -
+keep | يُحَافِظُ عَلَى | -
+clean | نَظِيفٌ | -
+rubbish | الْقُمَامَةُ | -
+bins/bin | سِلَالُ الْمُهْمَلَاتِ | -
+ground | الْأَرْضُ | -
+plant | يَزْرَعُ | -
+cut down | يَقْطَعُ | -
+safe | آمِنَةٌ | -
+throw | يَرْمِي | -
+grow | يَنْمُو | -
+protect | يَحْمِي | -
+dirty | وَسِخٌ | -
+ugly | قَبِيحٌ | -
+
+@dict
+I see a ___. => أَرَى ___.
+I see a volcano. => أَرَى بُرْكَانًا.
+I see a ___ in the sky. => أَرَى ___ فِي السَّمَاءِ.
+I see a cloud in the sky. => أَرَى سَحَابَةً فِي السَّمَاءِ.
+The Sun gives light and heat. => تُعْطِي الشَّمْسُ الضَّوْءَ وَالْحَرَارَةَ.
+I have ___ books. => عِنْدِي ___ كُتُبٍ.
+I have three books. => عِنْدِي ثَلَاثَةُ كُتُبٍ.
+Sami => سَامِي
+Fayez => فَايِز
+Sami: What do you do at the weekend? => سَامِي: مَاذَا تَفْعَلُ فِي عُطْلَةِ الْأُسْبُوعِ؟
+Fayez: I go on a picnic to enjoy nature. => فَايِز: أَذْهَبُ فِي نُزْهَةٍ لِأَسْتَمْتِعَ بِالطَّبِيعَةِ.
+Sami: Oh great! Who do you go with? => سَامِي: رَائِعٌ! مَعَ مَنْ تَذْهَبُ؟
+Fayez: I go with my family. => فَايِز: أَذْهَبُ مَعَ أُسْرَتِي.
+Sami: What do you usually do? => سَامِي: مَاذَا تَفْعَلُونَ عَادَةً؟
+Fayez: We usually see plants and animals. We run after butterflies. => فَايِز: نَرَى عَادَةً نَبَاتَاتٍ وَحَيَوَانَاتٍ، وَنَرْكُضُ وَرَاءَ الْفَرَاشَاتِ.
+Sami: I really like nature. => سَامِي: أَنَا أُحِبُّ الطَّبِيعَةَ حَقًّا.
+Fayez: Would you like to go with us? => فَايِز: هَلْ تُحِبُّ أَنْ تَذْهَبَ مَعَنَا؟
+Sami: Yes, thank you. => سَامِي: نَعَمْ، شُكْرًا لَكَ.
+Air has many gases. => فِي الْهَوَاءِ غَازَاتٌ كَثِيرَةٌ.
+Water isn't necessary for the life of most animals and plants. => الْمَاءُ لَيْسَ ضَرُورِيًّا لِحَيَاةِ مُعْظَمِ الْحَيَوَانَاتِ وَالنَّبَاتَاتِ.
+Water is necessary for the life of most animals and plants. => الْمَاءُ ضَرُورِيٌّ لِحَيَاةِ مُعْظَمِ الْحَيَوَانَاتِ وَالنَّبَاتَاتِ.
+Water covers a large part of the Earth's surface. => يُغَطِّي الْمَاءُ جُزْءًا كَبِيرًا مِنْ سَطْحِ الْأَرْضِ.
+Fire gives only heat. => النَّارُ تُعْطِي الْحَرَارَةَ فَقَطْ.
+Fire gives light and heat. => تُعْطِي النَّارُ الضَّوْءَ وَالْحَرَارَةَ.
+What do you do at the weekend? => مَاذَا [[تَفْعَلُ|تَفْعَلِينَ]] فِي عُطْلَةِ الْأُسْبُوعِ؟
+I go on a picnic to enjoy nature. => أَذْهَبُ فِي نُزْهَةٍ لِأَسْتَمْتِعَ بِالطَّبِيعَةِ.
+Oh great! Who do you go with? => رَائِعٌ! مَعَ مَنْ [[تَذْهَبُ|تَذْهَبِينَ]]؟
+I go with my family. => أَذْهَبُ مَعَ أُسْرَتِي.
+What do you usually do? => مَاذَا تَفْعَلُونَ عَادَةً؟
+We usually see plants and animals. => نَرَى عَادَةً نَبَاتَاتٍ وَحَيَوَانَاتٍ.
+Would you like to go with us? => هَلْ [[تُحِبُّ|تُحِبِّينَ]] أَنْ [[تَذْهَبَ|تَذْهَبِي]] مَعَنَا؟
+Yes, thank you. => نَعَمْ، شُكْرًا لَكَ.
+Oh great! => رَائِعٌ!
+Who do you go with? => مَعَ مَنْ [[تَذْهَبُ|تَذْهَبِينَ]]؟
+Who does Fayez go with? => مَعَ مَنْ يَذْهَبُ فَايِز؟
+his family => أُسْرَتُهُ
+What is the environment? By this question, our biology teacher started the lesson. => «مَا الْبِيئَةُ؟» بِهَذَا السُّؤَالِ بَدَأَ مُعَلِّمُ الْعُلُومِ الدَّرْسَ.
+The natural environment consists mainly of air, water, and plants. => تَتَكَوَّنُ الْبِيئَةُ الطَّبِيعِيَّةُ بِشَكْلٍ رَئِيسِيٍّ مِنَ الْهَوَاءِ وَالْمَاءِ وَالنَّبَاتَاتِ.
+It includes everything we see around us like trees, plants, flowers, animals and birds. => وَتَشْمَلُ كُلَّ مَا نَرَاهُ حَوْلَنَا، مِثْلَ الْأَشْجَارِ وَالنَّبَاتَاتِ وَالْأَزْهَارِ وَالْحَيَوَانَاتِ وَالطُّيُورِ.
+The environment provides us with the air we breathe, the water we drink, and the food we eat. => تُعْطِينَا الْبِيئَةُ الْهَوَاءَ الَّذِي نَتَنَفَّسُهُ، وَالْمَاءَ الَّذِي نَشْرَبُهُ، وَالطَّعَامَ الَّذِي نَأْكُلُهُ.
+We are a part of it, so we must keep it clean. We must put the rubbish in the bins not on the ground. => نَحْنُ جُزْءٌ مِنْهَا، لِذَلِكَ يَجِبُ أَنْ نُحَافِظَ عَلَى نَظَافَتِهَا. يَجِبُ أَنْ نَضَعَ الْقُمَامَةَ فِي سِلَالِ الْمُهْمَلَاتِ، لَا عَلَى الْأَرْضِ.
+We must plant trees and water them. We mustn't cut the trees down to keep our wonderful nature safe. => يَجِبُ أَنْ نَزْرَعَ الْأَشْجَارَ وَنَسْقِيَهَا. وَلَا يَجُوزُ أَنْ نَقْطَعَ الْأَشْجَارَ، لِتَبْقَى طَبِيعَتُنَا الرَّائِعَةُ آمِنَةً.
+The environment consists of ... we see around us. => تَتَكَوَّنُ الْبِيئَةُ مِنْ … نَرَاهُ حَوْلَنَا.
+everything => كُلِّ شَيْءٍ
+The environment provides us with the air that we ... => تُعْطِينَا الْبِيئَةُ الْهَوَاءَ الَّذِي …
+breathe => نَتَنَفَّسُهُ
+We are a part of it, so we must keep it clean. => نَحْنُ جُزْءٌ مِنْهَا، لِذَلِكَ يَجِبُ أَنْ نُحَافِظَ عَلَى نَظَافَتِهَا.
+We must keep water ... => يَجِبُ أَنْ نُحَافِظَ عَلَى الْمَاءِ …
+clean => نَظِيفًا
+We mustn't cut the trees down to keep our wonderful nature safe. => لَا يَجُوزُ أَنْ نَقْطَعَ الْأَشْجَارَ، لِتَبْقَى طَبِيعَتُنَا الرَّائِعَةُ آمِنَةً.
+The word "wonderful" means: => كَلِمَةُ wonderful مَعْنَاهَا:
+great => رَائِعٌ
+What is the environment? => مَا الْبِيئَةُ؟
+By this question, our biology teacher started the lesson. => بِهَذَا السُّؤَالِ بَدَأَ مُعَلِّمُ الْعُلُومِ الدَّرْسَ.
+The environment consists of ___, water and plants. => تَتَكَوَّنُ الْبِيئَةُ مِنَ ___ وَالْمَاءِ وَالنَّبَاتَاتِ.
+The environment consists of air, water and plants. => تَتَكَوَّنُ الْبِيئَةُ مِنَ الْهَوَاءِ وَالْمَاءِ وَالنَّبَاتَاتِ.
+We are a ___ of this environment. => نَحْنُ ___ مِنْ هَذِهِ الْبِيئَةِ.
+We are a part of this environment. => نَحْنُ جُزْءٌ مِنْ هَذِهِ الْبِيئَةِ.
+We must put the rubbish in the bins not on the ground. => يَجِبُ أَنْ نَضَعَ الْقُمَامَةَ فِي سِلَالِ الْمُهْمَلَاتِ، لَا عَلَى الْأَرْضِ.
+We mustn't throw ___ on the ground. => لَا يَجُوزُ أَنْ نَرْمِيَ ___ عَلَى الْأَرْضِ.
+We mustn't throw rubbish on the ground. => لَا يَجُوزُ أَنْ نَرْمِيَ الْقُمَامَةَ عَلَى الْأَرْضِ.
+We must plant trees and water them. => يَجِبُ أَنْ نَزْرَعَ الْأَشْجَارَ وَنَسْقِيَهَا.
+We must ___ plants every day. => يَجِبُ أَنْ ___ النَّبَاتَاتِ كُلَّ يَوْمٍ.
+We must water plants every day. => يَجِبُ أَنْ نَسْقِيَ النَّبَاتَاتِ كُلَّ يَوْمٍ.
+We must put the rubbish in the bins. => يَجِبُ أَنْ نَضَعَ الْقُمَامَةَ فِي سِلَالِ الْمُهْمَلَاتِ.
+It includes everything we see around us. => وَتَشْمَلُ كُلَّ مَا نَرَاهُ حَوْلَنَا.
+We are a part of it => نَحْنُ جُزْءٌ مِنْهَا.
+Put the ___ in the bin. => [[ضَعِ|ضَعِي]] ___ فِي سَلَّةِ الْمُهْمَلَاتِ.
+Put the rubbish in the bin. => [[ضَعِ|ضَعِي]] الْقُمَامَةَ فِي سَلَّةِ الْمُهْمَلَاتِ.
+We ___ keep our nature clean. => ___ أَنْ نُحَافِظَ عَلَى نَظَافَةِ طَبِيعَتِنَا.
+We must keep our nature clean. => يَجِبُ أَنْ نُحَافِظَ عَلَى نَظَافَةِ طَبِيعَتِنَا.
+We ___ cut down trees. => ___ أَنْ نَقْطَعَ الْأَشْجَارَ.
+We mustn't cut down trees. => لَا يَجُوزُ أَنْ نَقْطَعَ الْأَشْجَارَ.
+We must plant trees. => يَجِبُ أَنْ نَزْرَعَ الْأَشْجَارَ.
+I must water plants => يَجِبُ أَنْ أَسْقِيَ النَّبَاتَاتِ.
+I must water plants. => يَجِبُ أَنْ أَسْقِيَ النَّبَاتَاتِ.
+What do plants need to grow? => مَاذَا تَحْتَاجُ النَّبَاتَاتُ لِتَنْمُوَ؟
+Plants need air and water. => تَحْتَاجُ النَّبَاتَاتُ إِلَى الْهَوَاءِ وَالْمَاءِ.
+Why should we protect trees? => لِمَاذَا يَنْبَغِي أَنْ نَحْمِيَ الْأَشْجَارَ؟
+To keep our nature safe. => لِتَبْقَى طَبِيعَتُنَا آمِنَةً.
+ذ => -
+ث => -
+
+@lesson u13l2
+@tell t5
+text: لِنَسْأَلَ عَمَّا يَفْعَلُهُ صَدِيقُنَا نَقُولُ What do you do؟ أَيْ «مَاذَا تَفْعَلُ؟». وَنَسْأَلُ عَنِ الرَّفِيقِ بِـ Who … with؟ أَيْ «مَعَ مَنْ؟». وَلِنَدْعُوَهُ نَقُولُ Would you like to…؟ أَيْ «هَلْ تُحِبُّ أَنْ…؟».
++eg: Who do you go with? => مَعَ مَنْ [[تَذْهَبُ|تَذْهَبِينَ]]؟
++eg: Would you like to go with us? => هَلْ [[تُحِبُّ|تُحِبِّينَ]] أَنْ [[تَذْهَبَ|تَذْهَبِي]] مَعَنَا؟
+
+@lesson u13l4
+@tell t7 u13lt/k1
+text: must تَعْنِي «يَجِبُ»، وَنَقُولُهَا لِشَيْءٍ وَاجِبٍ. وَ mustn't تَعْنِي «لَا يَجُوزُ»، وَنَقُولُهَا لِشَيْءٍ مَمْنُوعٍ. وَبَعْدَهُمَا الْفِعْلُ كَمَا هُوَ، وَلَا نُضِيفُ s إِلَى must أَبَدًا.
++eg: We **must** keep our nature clean. => يَجِبُ أَنْ نُحَافِظَ عَلَى نَظَافَةِ طَبِيعَتِنَا.
++eg: We **mustn't** throw rubbish on the ground. => لَا يَجُوزُ أَنْ نَرْمِيَ الْقُمَامَةَ عَلَى الْأَرْضِ.
+@q q41
+i: مَعْنَاهَا: «يَجِبُ أَنْ ___». [[اخْتَرْ|اخْتَارِي]]: plant trees = نَزْرَعَ الْأَشْجَارَ، keep our nature clean = نُحَافِظَ عَلَى نَظَافَةِ طَبِيعَتِنَا
+@q q42
+i: مَعْنَاهَا: «يَجِبُ أَنْ ___». [[اخْتَرْ|اخْتَارِي]]: water plants = أَسْقِيَ النَّبَاتَاتِ، plant trees = أَزْرَعَ الْأَشْجَارَ
+@q q43
+i: مَعْنَاهَا: «لَا يَجُوزُ أَنْ ___». [[اخْتَرْ|اخْتَارِي]]: cut down trees = نَقْطَعَ الْأَشْجَارَ، throw rubbish on the ground = نَرْمِيَ الْقُمَامَةَ عَلَى الْأَرْضِ

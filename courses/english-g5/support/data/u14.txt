@@ -1,0 +1,114 @@
+# english-g5s · u14 Jobs
+
+@gloss
+job | الْوَظِيفَةُ، الْمِهْنَةُ | -
+work/works | يَعْمَلُ | -
+cuts hair | يَقُصُّ الشَّعْرَ | -
+grows/growing | يَزْرَعُ | -
+fruits | الْفَوَاكِهُ | -
+looks at | يَنْظُرُ إِلَى، يَفْحَصُ | -
+teeth/tooth | الْأَسْنَانُ، السِّنُّ | -
+likes doing | يُحِبُّ أَنْ يَفْعَلَ | -
+visiting/visit/visited | زِيَارَةٌ، يَزُورُ | -
+last week | الْأُسْبُوعَ الْمَاضِيَ | -
+toothache | أَلَمُ الْأَسْنَانِ | -
+phoned | اتَّصَلَتْ بِالْهَاتِفِ | -
+made an appointment | أَخَذَتْ مَوْعِدًا | -
+frightened | خَائِفٌ | -
+kind | لَطِيفٌ | -
+gentle | رَقِيقٌ | -
+unkind | غَيْرُ لَطِيفٍ | -
+cavity | تَسَوُّسٌ | -
+treated | عَالَجَ | -
+filled | حَشَا، مَلَأَ | -
+cement | حَشْوَةٌ (إِسْمَنْتٌ) | -
+on his way home | فِي طَرِيقِهِ إِلَى الْبَيْتِ | -
+pain had gone | ذَهَبَ الْأَلَمُ | -
+scissors | مِقَصٌّ | -
+comb | مُشْطٌ | -
+beautiful | جَمِيلٌ | -
+uniform | زِيٌّ خَاصٌّ | -
+take care of | يَعْتَنِي بِـ | -
+sick animals | الْحَيَوَانَاتُ الْمَرِيضَةُ | -
+helmet | خُوذَةٌ | -
+truck | شَاحِنَةٌ | -
+put out the fire | يُطْفِئُ النَّارَ | -
+on holiday | فِي عُطْلَةٍ | -
+summer | الصَّيْفُ | -
+because | لِأَنَّ | -
+by bus | بِالْحَافِلَةِ | -
+weekend | عُطْلَةُ الْأُسْبُوعِ | -
+
+@dict
+He cuts hair. He is a ___. => يَقُصُّ الشَّعْرَ. هُوَ ___.
+He cuts hair. He is a barber. => يَقُصُّ الشَّعْرَ. هُوَ حَلَّاقٌ.
+The doctor works in a ___. => يَعْمَلُ الطَّبِيبُ فِي ___.
+The doctor works in a clinic. => يَعْمَلُ الطَّبِيبُ فِي عِيَادَةٍ.
+He grows fruits. He is a ___. => يَزْرَعُ الْفَوَاكِهَ. هُوَ ___.
+He grows fruits. He is a farmer. => يَزْرَعُ الْفَوَاكِهَ. هُوَ مُزَارِعٌ.
+The ___ looks at my teeth. => ___ يَفْحَصُ أَسْنَانِي.
+The dentist looks at my teeth. => طَبِيبُ الْأَسْنَانِ يَفْحَصُ أَسْنَانِي.
+Which job is it? => أَيُّ وَظِيفَةٍ هِيَ؟
+The cat is ___. => الْقِطَّةُ ___.
+The cat is small. => الْقِطَّةُ صَغِيرَةٌ.
+Sami doesn't like visiting the dentist. => سَامِي لَا يُحِبُّ زِيَارَةَ طَبِيبِ الْأَسْنَانِ.
+But last week he had a bad toothache, so his mum phoned the dentist and made an appointment. => لَكِنَّهُ أَحَسَّ الْأُسْبُوعَ الْمَاضِيَ بِأَلَمٍ شَدِيدٍ فِي أَسْنَانِهِ، فَاتَّصَلَتْ أُمُّهُ بِطَبِيبِ الْأَسْنَانِ وَأَخَذَتْ مَوْعِدًا.
+He was frightened but the dentist was kind and gentle. => كَانَ خَائِفًا، لَكِنَّ الطَّبِيبَ كَانَ لَطِيفًا وَرَقِيقًا.
+He said that there was a cavity in one of his teeth. => قَالَ إِنَّ فِي إِحْدَى أَسْنَانِهِ تَسَوُّسًا.
+He treated the tooth and filled it with white cement. => عَالَجَ السِّنَّ وَحَشَاهَا بِحَشْوَةٍ بَيْضَاءَ.
+On his way home, Sami was happy because the pain had gone. => فِي طَرِيقِهِ إِلَى الْبَيْتِ كَانَ سَامِي سَعِيدًا لِأَنَّ الْأَلَمَ ذَهَبَ.
+What is his job? => مَا وَظِيفَتُهُ؟
+He is a farmer. => هُوَ مُزَارِعٌ.
+Where does he work? => أَيْنَ يَعْمَلُ؟
+He works on a farm. => يَعْمَلُ فِي مَزْرَعَةٍ.
+What does he like doing? => مَاذَا يُحِبُّ أَنْ يَفْعَلَ؟
+He likes growing fruits. => يُحِبُّ زِرَاعَةَ الْفَوَاكِهِ.
+Who did Sami visit? => مَنْ زَارَ سَامِي؟
+He visited the dentist. => زَارَ طَبِيبَ الْأَسْنَانِ.
+Why did he visit the dentist? => لِمَاذَا زَارَ طَبِيبَ الْأَسْنَانِ؟
+Because he had a toothache. => لِأَنَّهُ كَانَ يَتَأَلَّمُ مِنْ أَسْنَانِهِ.
+What did the dentist do? => مَاذَا فَعَلَ طَبِيبُ الْأَسْنَانِ؟
+He filled the tooth with white cement. => حَشَا السِّنَّ بِحَشْوَةٍ بَيْضَاءَ.
+The dentist was unkind to Sami. => كَانَ الطَّبِيبُ غَيْرَ لَطِيفٍ مَعَ سَامِي.
+The dentist was kind and gentle. => كَانَ الطَّبِيبُ لَطِيفًا وَرَقِيقًا.
+Sami was happy because the pain had gone. => كَانَ سَامِي سَعِيدًا لِأَنَّ الْأَلَمَ ذَهَبَ.
+I work in a salon. I have a pair of scissors and a comb. I make people look beautiful. What is my job? => أَعْمَلُ فِي صَالُونٍ، وَعِنْدِي مِقَصٌّ وَمُشْطٌ، وَأَجْعَلُ النَّاسَ يَبْدُونَ جَمِيلِينَ. مَا وَظِيفَتِي؟
+barber => حَلَّاقٌ
+I wear a white uniform and take care of sick animals. I treat them in my clinic. What is my job? => أَلْبَسُ زِيًّا أَبْيَضَ، وَأَعْتَنِي بِالْحَيَوَانَاتِ الْمَرِيضَةِ، وَأُعَالِجُهَا فِي عِيَادَتِي. مَا وَظِيفَتِي؟
+vet => طَبِيبٌ بَيْطَرِيٌّ
+I wear a uniform and a large helmet. I ride a large truck and use water to put out the fire. What is my job? => أَلْبَسُ زِيًّا خَاصًّا وَخُوذَةً كَبِيرَةً، وَأَرْكَبُ شَاحِنَةً كَبِيرَةً، وَأَسْتَعْمِلُ الْمَاءَ لِأُطْفِئَ النَّارَ. مَا وَظِيفَتِي؟
+fireman => رَجُلُ الْإِطْفَاءِ
+___ is her job? - She is an engineer. => ___ وَظِيفَتُهَا؟ - هِيَ مُهَنْدِسَةٌ.
+What is her job? - She is an engineer. => مَا وَظِيفَتُهَا؟ - هِيَ مُهَنْدِسَةٌ.
+___ does she work? - She works in an office. => ___ تَعْمَلُ؟ - تَعْمَلُ فِي مَكْتَبٍ.
+Where does she work? - She works in an office. => أَيْنَ تَعْمَلُ؟ - تَعْمَلُ فِي مَكْتَبٍ.
+___ does she go on holiday? - She goes on holiday in summer. => ___ تَذْهَبُ فِي عُطْلَةٍ؟ - تَذْهَبُ فِي عُطْلَةٍ فِي الصَّيْفِ.
+When does she go on holiday? - She goes on holiday in summer. => مَتَى تَذْهَبُ فِي عُطْلَةٍ؟ - تَذْهَبُ فِي عُطْلَةٍ فِي الصَّيْفِ.
+___ is she happy? - Because she likes her job. => ___ هِيَ سَعِيدَةٌ؟ - لِأَنَّهَا تُحِبُّ وَظِيفَتَهَا.
+Why is she happy? - Because she likes her job. => لِمَاذَا هِيَ سَعِيدَةٌ؟ - لِأَنَّهَا تُحِبُّ وَظِيفَتَهَا.
+___ does she go to work? - She goes to work by bus. => ___ تَذْهَبُ إِلَى الْعَمَلِ؟ - تَذْهَبُ إِلَى الْعَمَلِ بِالْحَافِلَةِ.
+How does she go to work? - She goes to work by bus. => كَيْفَ تَذْهَبُ إِلَى الْعَمَلِ؟ - تَذْهَبُ إِلَى الْعَمَلِ بِالْحَافِلَةِ.
+___ is her friend? - Her friend is Sally. => ___ صَدِيقَتُهَا؟ - صَدِيقَتُهَا سَالِي.
+Who is her friend? - Her friend is Sally. => مَنْ صَدِيقَتُهَا؟ - صَدِيقَتُهَا سَالِي.
+Where does she work? => أَيْنَ تَعْمَلُ؟
+Why is she happy? => لِمَاذَا هِيَ سَعِيدَةٌ؟
+She goes to work by bus => تَذْهَبُ إِلَى الْعَمَلِ بِالْحَافِلَةِ.
+Hani works in a clinic. => هَانِي يَعْمَلُ فِي عِيَادَةٍ.
+Farmers work on farms. => الْمُزَارِعُونَ يَعْمَلُونَ فِي الْمَزَارِعِ.
+Teachers don't go to school ___ the weekend. => لَا يَذْهَبُ الْمُعَلِّمُونَ إِلَى الْمَدْرَسَةِ ___ عُطْلَةِ الْأُسْبُوعِ.
+Teachers don't go to school at the weekend. => لَا يَذْهَبُ الْمُعَلِّمُونَ إِلَى الْمَدْرَسَةِ فِي عُطْلَةِ الْأُسْبُوعِ.
+
+@lesson u14l2
+@tell t6 u14lt/k2
+text: لِلسُّؤَالِ عَنِ الْوَظِيفَةِ نَقُولُ What is his job؟ أَيْ «مَا وَظِيفَتُهُ؟». وَعَنْ مَكَانِ الْعَمَلِ نَقُولُ Where does he work؟ أَيْ «أَيْنَ يَعْمَلُ؟». وَمَعَ he وَ she نُضِيفُ s إِلَى الْفِعْلِ فِي الْجَوَابِ.
++eg: What is his job? => مَا وَظِيفَتُهُ؟
++eg: He works on a farm. => يَعْمَلُ فِي مَزْرَعَةٍ.
+
+@lesson u14l3
+@tell t8 u14lt/k1
+set: Where => أَيْنَ؟ سُؤَالٌ عَنِ الْمَكَانِ
+set: When => مَتَى؟ سُؤَالٌ عَنِ الزَّمَنِ
+set: What => مَا، مَاذَا؟ سُؤَالٌ عَنِ الشَّيْءِ أَوِ الْفِعْلِ
+set: Who => مَنْ؟ سُؤَالٌ عَنِ الشَّخْصِ
+set: How => كَيْفَ؟ سُؤَالٌ عَنِ الطَّرِيقَةِ
+set: Why => لِمَاذَا؟ سُؤَالٌ عَنِ السَّبَبِ

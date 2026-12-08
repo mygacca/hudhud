@@ -1,0 +1,124 @@
+# english-g5s · u11 Technology
+
+@gloss
+gadget | جِهَازٌ | -
+read | يَقْرَأُ | -
+turn on | يُشَغِّلُ | -
+open | يَفْتَحُ | -
+webpage | صَفْحَةُ الْإِنْتِرْنِتِ | -
+type | يَكْتُبُ (عَلَى لَوْحَةِ الْمَفَاتِيحِ) | -
+email address | عُنْوَانُ الْبَرِيدِ الْإِلِكْتُرُونِيِّ | -
+space | الْمَكَانُ الْفَارِغُ | -
+click | يَنْقُرُ | -
+subject | الْمَوْضُوعُ | -
+message | الرِّسَالَةُ | -
+check | يَتَحَقَّقُ مِنْ | -
+spelling | التَّهْجِئَةُ | -
+send | يُرْسِلُ | -
+how often | كَمْ مَرَّةً | -
+use | يَسْتَعْمِلُ | -
+a day | فِي الْيَوْمِ | -
+maths | الرِّيَاضِيَّاتُ، الْحِسَابُ | -
+store | يُخَزِّنُ | -
+information | الْمَعْلُومَاتُ | -
+size of a room | بِحَجْمِ غُرْفَةٍ | -
+so big | كَبِيرَةٌ جِدًّا | -
+early | الْأُولَى، الْقَدِيمَةُ | -
+simple | بَسِيطٌ | -
+calculator | آلَةٌ حَاسِبَةٌ | -
+smaller | أَصْغَرُ | -
+cheaper | أَرْخَصُ | -
+all over the world | فِي كُلِّ أَنْحَاءِ الْعَالَمِ | -
+look for | يَبْحَثُ عَنْ | -
+share | يُشَارِكُ | -
+websites | الْمَوَاقِعُ الْإِلِكْتُرُونِيَّةُ | -
+smart phones | الْهَوَاتِفُ الذَّكِيَّةُ | -
+surf the Net | يَتَصَفَّحُ الْإِنْتِرْنِتَ | -
+only | الْوَحِيدَةُ | -
+way | طَرِيقَةٌ | -
+files | الْمِلَفَّاتُ | -
+download | يُنَزِّلُ (مِنَ الْإِنْتِرْنِتِ) | -
+connect | يَتَّصِلُ | -
+icon | الْأَيْقُونَةُ | -
+quickly | بِسُرْعَةٍ | -
+keep | يَحْتَفِظُ بِـ | -
+save | يَحْفَظُ | -
+print | يَطْبَعُ | -
+leave | يَتْرُكُ | -
+for a long time | وَقْتًا طَوِيلًا | -
+
+@dict
+Which gadget is it? => أَيُّ جِهَازٍ هُوَ؟
+I read on my ___. => أَقْرَأُ عَلَى ___.
+I read on my tablet. => أَقْرَأُ عَلَى جِهَازِي اللَّوْحِيِّ.
+First, turn on the computer. => أَوَّلًا، [[شَغِّلِ|شَغِّلِي]] الْحَاسُوبَ.
+Second, open the webpage. => ثَانِيًا، [[افْتَحْ|افْتَحِي]] صَفْحَةَ الْإِنْتِرْنِتِ.
+Next, type your friend's email address in the space. => بَعْدَ ذَلِكَ، [[اكْتُبْ|اكْتُبِي]] عُنْوَانَ الْبَرِيدِ الْإِلِكْتُرُونِيِّ [[لِصَدِيقِكَ|لِصَدِيقِكِ]] فِي الْمَكَانِ الْفَارِغِ.
+Then, click on subject and write what the email is about. => ثُمَّ [[انْقُرْ|انْقُرِي]] عَلَى «الْمَوْضُوعِ» [[وَاكْتُبْ|وَاكْتُبِي]] مَوْضُوعَ الرِّسَالَةِ.
+After that, type your email message. => بَعْدَهَا [[اكْتُبْ|اكْتُبِي]] نَصَّ رِسَالَتِكَ.
+Now, check your spelling. => الْآنَ [[تَحَقَّقْ|تَحَقَّقِي]] مِنَ التَّهْجِئَةِ.
+Finally, click on send. => أَخِيرًا، [[انْقُرْ|انْقُرِي]] عَلَى «إِرْسَالٍ».
+Now check your spelling. => الْآنَ [[تَحَقَّقْ|تَحَقَّقِي]] مِنَ التَّهْجِئَةِ.
+Finally click on send. => أَخِيرًا، [[انْقُرْ|انْقُرِي]] عَلَى «إِرْسَالٍ».
+I have a ___. => عِنْدِي ___.
+I have a ring. => عِنْدِي خَاتَمٌ.
+Computers can do maths, store information or play music. You can use a computer to write or play games. => تَسْتَطِيعُ الْحَوَاسِيبُ أَنْ تَقُومَ بِالْحِسَابِ، وَأَنْ تُخَزِّنَ الْمَعْلُومَاتِ، وَأَنْ تُشَغِّلَ الْمُوسِيقَا. وَتَسْتَطِيعُ أَنْ تَسْتَعْمِلَ الْحَاسُوبَ لِلْكِتَابَةِ أَوْ لِلَّعِبِ.
+The first computers were very big. They were the size of a room! => كَانَتِ الْحَوَاسِيبُ الْأُولَى كَبِيرَةً جِدًّا، بِحَجْمِ غُرْفَةٍ!
+They were so big that people didn't have them at home. => كَانَتْ كَبِيرَةً جِدًّا، فَلَمْ يَكُنْ عِنْدَ النَّاسِ حَوَاسِيبُ فِي بُيُوتِهِمْ.
+Early computers could also only do simple maths, like a calculator. => وَكَانَتِ الْحَوَاسِيبُ الْأُولَى تَقُومُ فَقَطْ بِحِسَابٍ بَسِيطٍ، مِثْلَ الْآلَةِ الْحَاسِبَةِ.
+Today computers are smaller and cheaper. People all over the world can look for and share information on websites. => الْيَوْمَ صَارَتِ الْحَوَاسِيبُ أَصْغَرَ وَأَرْخَصَ. وَيَسْتَطِيعُ النَّاسُ فِي كُلِّ أَنْحَاءِ الْعَالَمِ أَنْ يَبْحَثُوا عَنِ الْمَعْلُومَاتِ وَيَتَشَارَكُوهَا عَلَى الْمَوَاقِعِ الْإِلِكْتُرُونِيَّةِ.
+Today, people can use smart phones to play games, email and go on the Internet. => وَالْيَوْمَ يَسْتَطِيعُ النَّاسُ أَنْ يَسْتَعْمِلُوا الْهَوَاتِفَ الذَّكِيَّةَ لِلَّعِبِ وَلِإِرْسَالِ الْبَرِيدِ وَلِدُخُولِ الْإِنْتِرْنِتِ.
+How often do you use your computer? => كَمْ مَرَّةً [[تَسْتَعْمِلُ|تَسْتَعْمِلِينَ]] [[حَاسُوبَكَ|حَاسُوبَكِ]]؟
+I use it two hours a day. => أَسْتَعْمِلُهُ سَاعَتَيْنِ فِي الْيَوْمِ.
+What do you use it for? => لِمَاذَا [[تَسْتَعْمِلُهُ|تَسْتَعْمِلِينَهُ]]؟
+I play games and I sometimes do my homework. => أَلْعَبُ أَلْعَابًا، وَأَحْيَانًا أَكْتُبُ وَظِيفَتِي.
+I sometimes do my homework. => أَحْيَانًا أَكْتُبُ وَظِيفَتِي.
+Computers can do maths, store information or play music. => تَسْتَطِيعُ الْحَوَاسِيبُ أَنْ تَقُومَ بِالْحِسَابِ، وَأَنْ تُخَزِّنَ الْمَعْلُومَاتِ، وَأَنْ تُشَغِّلَ الْمُوسِيقَا.
+You can use a computer to write or play games. => تَسْتَطِيعُ أَنْ تَسْتَعْمِلَ الْحَاسُوبَ لِلْكِتَابَةِ أَوْ لِلَّعِبِ.
+Computers can do ... => تَسْتَطِيعُ الْحَوَاسِيبُ أَنْ تَفْعَلَ …
+many things => أَشْيَاءَ كَثِيرَةً
+They were the size of a room! => كَانَتْ بِحَجْمِ غُرْفَةٍ!
+In the past, people ... computers at home. => فِي الْمَاضِي … النَّاسُ حَوَاسِيبَ فِي بُيُوتِهِمْ.
+didn't have => لَمْ يَكُنْ عِنْدَهُمْ
+The first computers were very big. => كَانَتِ الْحَوَاسِيبُ الْأُولَى كَبِيرَةً جِدًّا.
+Today computers are smaller and cheaper. => الْيَوْمَ صَارَتِ الْحَوَاسِيبُ أَصْغَرَ وَأَرْخَصَ.
+Today, computers are ... in the past. => الْيَوْمَ صَارَتِ الْحَوَاسِيبُ … فِي الْمَاضِي.
+smaller than => أَصْغَرَ مِمَّا كَانَتْ
+Early computers were small. => كَانَتِ الْحَوَاسِيبُ الْأُولَى صَغِيرَةً.
+People couldn't have computers at home because they were very big. => لَمْ يَسْتَطِعِ النَّاسُ أَنْ يَضَعُوا الْحَوَاسِيبَ فِي بُيُوتِهِمْ لِأَنَّهَا كَانَتْ كَبِيرَةً جِدًّا.
+People all over the world can look for and share information on websites. => يَسْتَطِيعُ النَّاسُ فِي كُلِّ أَنْحَاءِ الْعَالَمِ أَنْ يَبْحَثُوا عَنِ الْمَعْلُومَاتِ وَيَتَشَارَكُوهَا عَلَى الْمَوَاقِعِ الْإِلِكْتُرُونِيَّةِ.
+We use the Internet to share information. => نَسْتَعْمِلُ الْإِنْتِرْنِتَ لِنَتَشَارَكَ الْمَعْلُومَاتِ.
+Computers are not the only way to surf the Net. => الْحَوَاسِيبُ لَيْسَتِ الطَّرِيقَةَ الْوَحِيدَةَ لِتَصَفُّحِ الْإِنْتِرْنِتِ.
+You can use a computer to write. => تَسْتَطِيعُ أَنْ تَسْتَعْمِلَ الْحَاسُوبَ لِلْكِتَابَةِ.
+I play games on my ___. => أَلْعَبُ عَلَى ___.
+I play games on my computer. => أَلْعَبُ عَلَى حَاسُوبِي.
+___ the computer on. => ___ الْحَاسُوبَ.
+Turn the computer on. => [[شَغِّلِ|شَغِّلِي]] الْحَاسُوبَ.
+Don't ___ games for a long time. => لَا ___ أَلْعَابًا وَقْتًا طَوِيلًا.
+Don't play games for a long time. => لَا [[تَلْعَبْ|تَلْعَبِي]] أَلْعَابًا وَقْتًا طَوِيلًا.
+___ the files you need. => ___ الْمِلَفَّاتِ الَّتِي [[تَحْتَاجُهَا|تَحْتَاجِينَهَا]].
+Download the files you need. => [[نَزِّلِ|نَزِّلِي]] الْمِلَفَّاتِ الَّتِي [[تَحْتَاجُهَا|تَحْتَاجِينَهَا]].
+___ to the Internet. => ___ بِالْإِنْتِرْنِتِ.
+Connect to the Internet. => [[اتَّصِلْ|اتَّصِلِي]] بِالْإِنْتِرْنِتِ.
+___ the email. => ___ الرِّسَالَةَ.
+Send the email. => [[أَرْسِلِ|أَرْسِلِي]] الرِّسَالَةَ.
+Turn on the computer. => [[شَغِّلِ|شَغِّلِي]] الْحَاسُوبَ.
+Click on the icon. => [[انْقُرْ|انْقُرِي]] عَلَى الْأَيْقُونَةِ.
+Don't write quickly. => لَا [[تَكْتُبْ|تَكْتُبِي]] بِسُرْعَةٍ.
+Don't leave the file. => لَا [[تَتْرُكِ|تَتْرُكِي]] الْمِلَفَّ.
+I want to keep the file on my computer. What should Tia do? => «أُرِيدُ أَنْ أَحْتَفِظَ بِالْمِلَفِّ عَلَى حَاسُوبِي». مَاذَا يَنْبَغِي أَنْ تَفْعَلَ تِيَا؟
+Save the file. => احْفَظِي الْمِلَفَّ.
+ng => -
+nk => -
+
+@lesson u11l2
+@tell t4 u11lt/k2
+text: How often تَعْنِي «كَمْ مَرَّةً؟»، وَنَسْأَلُ بِهَا عَنْ عَدَدِ مَرَّاتِ اسْتِعْمَالِ الشَّيْءِ. وَ What … for تَعْنِي «لِمَاذَا؟»، وَنَسْأَلُ بِهَا عَنْ سَبَبِ الِاسْتِعْمَالِ.
++eg: How often do you use your computer? => كَمْ مَرَّةً [[تَسْتَعْمِلُ|تَسْتَعْمِلِينَ]] [[حَاسُوبَكَ|حَاسُوبَكِ]]؟
++eg: What do you use it for? => لِمَاذَا [[تَسْتَعْمِلُهُ|تَسْتَعْمِلِينَهُ]]؟
+
+@lesson u11l3
+@tell t6 u11lt/k1
+text: لِنَطْلُبَ مِنْ أَحَدٍ أَنْ يَفْعَلَ شَيْئًا نَبْدَأُ الْجُمْلَةَ بِالْفِعْلِ مُبَاشَرَةً، مِثْلُ Send the email، أَيْ «[[أَرْسِلِ|أَرْسِلِي]] الرِّسَالَةَ». وَلِنَطْلُبَ أَلَّا يَفْعَلَهُ نَبْدَأُ بِـ Don't، أَيْ «لَا».
++eg: Turn on the computer. => [[شَغِّلِ|شَغِّلِي]] الْحَاسُوبَ.
++eg: Don't write quickly. => لَا [[تَكْتُبْ|تَكْتُبِي]] بِسُرْعَةٍ.

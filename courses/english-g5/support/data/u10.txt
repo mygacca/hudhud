@@ -1,0 +1,115 @@
+# english-g5s · u10 Music
+
+@gloss
+instrument | آلَةٌ مُوسِيقِيَّةٌ | -
+play | يَعْزِفُ | -
+going to | سَوْفَ (خُطَّةٌ) | -
+concert | حَفْلَةٌ مُوسِيقِيَّةٌ | -
+guitar | الْغِيتَارُ | -
+fat | سَمِينَةٌ | -
+sat | جَلَسَتْ | -
+mat | الْحَصِيرَةُ | -
+band | فِرْقَةٌ | -
+called | اسْمُهَا | -
+next week | الْأُسْبُوعَ الْقَادِمَ | -
+theatre | الْمَسْرَحُ | -
+excited | مُتَحَمِّسُونَ | -
+sing/singing | يُغَنِّي، الْغِنَاءُ | -
+voice | صَوْتٌ | -
+good at | مَاهِرٌ فِي | -
+wrote | كَتَبَ | -
+song | الْأُغْنِيَةُ | -
+composed | لَحَّنَ | -
+quite like/quite likes | يُحِبُّ نَوْعًا مَا | -
+drums | الطُّبُولُ | -
+talented | مَوْهُوبُونَ | -
+sure | مُتَأَكِّدٌ | -
+have fun | نَسْتَمْتِعُ | -
+audience | الْجُمْهُورُ | -
+cheer | يَهْتِفُ | -
+clap | يُصَفِّقُ | -
+happen | يَحْدُثُ | -
+singer | الْمُغَنِّي | -
+interested | مُهْتَمٌّ | -
+learn | يَتَعَلَّمُ | -
+celebrate | يَحْتَفِلُ | -
+end of the school year | نِهَايَةُ الْعَامِ الدِّرَاسِيِّ | -
+practise | يَتَمَرَّنُ عَلَى | -
+make a cake | يَصْنَعُ كَعْكَةً | -
+party | حَفْلَةٌ | -
+tonight | اللَّيْلَةَ | -
+tomorrow | غَدًا | -
+yesterday | أَمْسِ | -
+last week | الْأُسْبُوعَ الْمَاضِيَ | -
+
+@dict
+Which instrument is it? => أَيُّ آلَةٍ مُوسِيقِيَّةٍ هِيَ؟
+I play the ___. => أَعْزِفُ عَلَى ___.
+I play the drum. => أَعْزِفُ عَلَى الطَّبْلَةِ.
+What are you going to do in the concert? => مَاذَا [[سَتَفْعَلُ|سَتَفْعَلِينَ]] فِي الْحَفْلَةِ الْمُوسِيقِيَّةِ؟
+I am going to play the guitar. => سَأَعْزِفُ عَلَى الْغِيتَارِ.
+The fat cat sat on the mat. => جَلَسَتِ الْقِطَّةُ السَّمِينَةُ عَلَى الْحَصِيرَةِ.
+My friends and I are in a band called "MJ". We are going to play music next week, in a concert at the "Smile Theatre". We are excited. => أَنَا وَأَصْدِقَائِي فِي فِرْقَةٍ اسْمُهَا «MJ». سَنَعْزِفُ الْمُوسِيقَا الْأُسْبُوعَ الْقَادِمَ فِي حَفْلَةٍ بِمَسْرَحِ «سْمَايْل». نَحْنُ مُتَحَمِّسُونَ.
+Lily is going to sing. She has a nice voice and she's good at singing. => سَتُغَنِّي لِيلِي. صَوْتُهَا جَمِيلٌ، وَهِيَ مَاهِرَةٌ فِي الْغِنَاءِ.
+Amer wrote the song and Maha composed the music. => كَتَبَ عَامِر الْأُغْنِيَةَ، وَلَحَّنَتْ مَهَا الْمُوسِيقَا.
+I am going to play the guitar. I quite like it. => سَأَعْزِفُ عَلَى الْغِيتَارِ، فَأَنَا أُحِبُّهُ نَوْعًا مَا.
+Dana is going to play the piano and Naya is going to play the drums. They are talented. => سَتَعْزِفُ دَانَا عَلَى الْبِيَانُو، وَسَتَعْزِفُ نَايَا عَلَى الطُّبُولِ. إِنَّهُمَا مَوْهُوبَتَانِ.
+I am sure we will have fun. The audience will cheer and clap for us. => أَنَا مُتَأَكِّدٌ أَنَّنَا سَنَسْتَمْتِعُ. سَيَهْتِفُ الْجُمْهُورُ وَيُصَفِّقُ لَنَا.
+My friends and I are in a band called "MJ". => أَنَا وَأَصْدِقَائِي فِي فِرْقَةٍ اسْمُهَا «MJ».
+We are going to play music next week, in a concert at the "Smile Theatre". => سَنَعْزِفُ الْمُوسِيقَا الْأُسْبُوعَ الْقَادِمَ فِي حَفْلَةٍ بِمَسْرَحِ «سْمَايْل».
+We are excited. => نَحْنُ مُتَحَمِّسُونَ.
+What is going to happen at the theatre? => مَاذَا سَيَحْدُثُ فِي الْمَسْرَحِ؟
+a concert => حَفْلَةٌ مُوسِيقِيَّةٌ
+When are they going to play in the theatre? => مَتَى سَيَعْزِفُونَ فِي الْمَسْرَحِ؟
+next week => الْأُسْبُوعَ الْقَادِمَ
+Lily is going to sing. => سَتُغَنِّي لِيلِي.
+She has a nice voice and she's good at singing. => صَوْتُهَا جَمِيلٌ، وَهِيَ مَاهِرَةٌ فِي الْغِنَاءِ.
+Lily is the ___. => لِيلِي هِيَ ___.
+Lily is the singer. => لِيلِي هِيَ الْمُغَنِّيَةُ.
+What did Maha do? => مَاذَا فَعَلَتْ مَهَا؟
+She composed the music. => لَحَّنَتِ الْمُوسِيقَا.
+My friend is good ... => صَدِيقَتِي مَاهِرَةٌ …
+at singing => فِي الْغِنَاءِ
+I quite like it. => أُحِبُّهُ نَوْعًا مَا.
+She quite likes ... => هِيَ تُحِبُّ نَوْعًا مَا …
+playing the guitar => الْعَزْفَ عَلَى الْغِيتَارِ
+I am interested ... => أَنَا مُهْتَمٌّ …
+in reading music books => بِقِرَاءَةِ كُتُبِ الْمُوسِيقَا
+She has a nice voice. => صَوْتُهَا جَمِيلٌ.
+Naya is going to play the drums => سَتَعْزِفُ نَايَا عَلَى الطُّبُولِ.
+My friend ___ going to learn to play the guitar. => صَدِيقِي سَيَتَعَلَّمُ الْعَزْفَ عَلَى الْغِيتَارِ.
+My friend is going to learn to play the guitar. => صَدِيقِي سَيَتَعَلَّمُ الْعَزْفَ عَلَى الْغِيتَارِ.
+The students ___ going to make a band. => سَيُكَوِّنُ الطُّلَّابُ فِرْقَةً.
+The students are going to make a band. => سَيُكَوِّنُ الطُّلَّابُ فِرْقَةً.
+Our school ___ going to celebrate the end of the school year. => سَتَحْتَفِلُ مَدْرَسَتُنَا بِنِهَايَةِ الْعَامِ الدِّرَاسِيِّ.
+Our school is going to celebrate the end of the school year. => سَتَحْتَفِلُ مَدْرَسَتُنَا بِنِهَايَةِ الْعَامِ الدِّرَاسِيِّ.
+I ___ going to practise the piano. => سَأَتَمَرَّنُ عَلَى الْبِيَانُو.
+I am going to practise the piano. => سَأَتَمَرَّنُ عَلَى الْبِيَانُو.
+She is going to make a cake in the evening. => سَتَصْنَعُ كَعْكَةً فِي الْمَسَاءِ.
+We are going to have a party tonight. => سَنُقِيمُ حَفْلَةً اللَّيْلَةَ.
+She is not going to go to the concert. => لَنْ تَذْهَبَ إِلَى الْحَفْلَةِ الْمُوسِيقِيَّةِ.
+I am going to play the piano tomorrow => سَأَعْزِفُ عَلَى الْبِيَانُو غَدًا.
+She is going to play the guitar. => سَتَعْزِفُ عَلَى الْغِيتَارِ.
+We are going to go to the theatre ... => سَنَذْهَبُ إِلَى الْمَسْرَحِ …
+tomorrow => غَدًا
+She is going to listen to music ... => سَتَسْتَمِعُ إِلَى الْمُوسِيقَا …
+in the evening => فِي الْمَسَاءِ
+I am sure we will have fun. => أَنَا مُتَأَكِّدٌ أَنَّنَا سَنَسْتَمْتِعُ.
+Dana is going to play the piano. => سَتَعْزِفُ دَانَا عَلَى الْبِيَانُو.
+
+@lesson u10l1
+@tell t2 u10lt/k2
+text: لِلسُّؤَالِ عَنْ خُطَّةٍ نَقُولُ: What are you going to do؟ أَيْ «مَاذَا [[سَتَفْعَلُ|سَتَفْعَلِينَ]]؟». وَفِي الْجَوَابِ نَقُولُ: I am going to، أَيْ «سَوْفَ»، ثُمَّ الْفِعْلَ.
++eg: What are you going to do in the concert? => مَاذَا [[سَتَفْعَلُ|سَتَفْعَلِينَ]] فِي الْحَفْلَةِ الْمُوسِيقِيَّةِ؟
+@tell t3
+fixeg: The fat cat sat on the mat. => جَلَسَتِ الْقِطَّةُ السَّمِينَةُ عَلَى الْحَصِيرَةِ.
+@q q8
+i: (ae = الصَّوْتُ الْقَصِيرُ · a: = الصَّوْتُ الطَّوِيلُ)
+
+@lesson u10l3
+@tell t5 u10lt/k1
+text: لِنَتَحَدَّثَ عَنْ خُطَّةٍ قَرِيبَةٍ نَقُولُ: am أَوْ is أَوْ are، ثُمَّ going to، ثُمَّ الْفِعْلَ كَمَا هُوَ. وَالْمَعْنَى «سَوْفَ». وَلِلنَّفْيِ نُضِيفُ not بَعْدَ am أَوْ is أَوْ are مُبَاشَرَةً.
++eg: I **am going to** play the piano tomorrow. => سَأَعْزِفُ عَلَى الْبِيَانُو غَدًا.
++eg: She **is not going to** go to the concert. => لَنْ تَذْهَبَ إِلَى الْحَفْلَةِ الْمُوسِيقِيَّةِ.
+@q q31
+i: مَعْنَاهَا: «سَأُغَنِّي فِي الْحَفْلَةِ ___». [[اخْتَرْ|اخْتَارِي]]: next week = الْأُسْبُوعَ الْقَادِمَ، tomorrow = غَدًا

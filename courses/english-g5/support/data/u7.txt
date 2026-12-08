@@ -1,0 +1,150 @@
+# english-g5s · u7 Healthy Life
+
+@gloss
+healthy | صِحِّيٌّ، بِصِحَّةٍ جَيِّدَةٍ | -
+lifestyle | نَمَطُ الْحَيَاةِ | -
+should | يَنْبَغِي | -
+shouldn't | لَا يَنْبَغِي | -
+coffee | الْقَهْوَةُ | -
+call the doctor | يَتَّصِلُ بِالطَّبِيبِ | -
+difficult | صَعْبٌ | -
+relaxing/relax | الرَّاحَةُ، يَسْتَرِيحُ | -
+stay active | يَبْقَى نَشِيطًا | -
+eat well | يَأْكُلُ جَيِّدًا | -
+sleep | يَنَامُ | -
+about | تَقْرِيبًا | -
+hours | سَاعَاتٌ | -
+how often | كَمْ مَرَّةً | -
+every day | كُلَّ يَوْمٍ | -
+a lot of | كَثِيرٌ مِنَ | -
+vegetables | الْخُضَارُ | -
+too many | كَثِيرٌ جِدًّا مِنَ | -
+sweets | الْحَلْوَى | -
+bad for me | مُضِرٌّ لِي | -
+good for | مُفِيدٌ لِـ | -
+teeth | الْأَسْنَانُ | -
+bones | الْعِظَامُ | -
+strong | قَوِيَّةٌ | -
+belong to | تَنْتَمِي إِلَى | -
+food group | مَجْمُوعَةُ الطَّعَامِ | -
+cheese | الْجُبْنُ | -
+bread | الْخُبْزُ | -
+pasta | الْمَعْكَرُونَةُ | -
+fun | مُمْتِعٌ | -
+energy | الطَّاقَةُ | -
+main | رَئِيسِيَّةٌ | -
+meal | وَجْبَةٌ | -
+wheat | الْقَمْحُ | -
+cereal | الْحُبُوبُ | -
+rice | الْأَرُزُّ | -
+heart | الْقَلْبُ | -
+important | مُهِمٌّ | -
+diet | النِّظَامُ الْغِذَائِيُّ | -
+full of | مَلِيئَةٌ بِـ | -
+vitamins | الْفِيتَامِينَاتُ | -
+fat | الدُّهُونُ | -
+boring | مُمِلٌّ | -
+everyone | كُلُّ شَخْصٍ | -
+lots of water | مَاءٌ كَثِيرٌ | -
+fresh air | الْهَوَاءُ النَّقِيُّ | -
+active | نَشِيطٌ | -
+during the day | خِلَالَ النَّهَارِ | -
+spend a long time | يَقْضِي وَقْتًا طَوِيلًا | -
+good idea | فِكْرَةٌ جَيِّدَةٌ | -
+right | مُحِقٌّ، صَحِيحٌ | -
+stay up late | يَسْهَرُ | -
+walk | يَمْشِي | -
+
+@dict
+To be healthy you should ___ => لِكَيْ [[تَكُونَ|تَكُونِي]] بِصِحَّةٍ جَيِّدَةٍ يَنْبَغِي أَنْ ___
+exercise => تُمَارِسَ الرِّيَاضَةَ
+Healthy eating is easy and fun. => الْأَكْلُ الصِّحِّيُّ سَهْلٌ وَمُمْتِعٌ.
+Living a healthy lifestyle is ___ => الْعَيْشُ بِنَمَطِ حَيَاةٍ صِحِّيٍّ ___
+easy => سَهْلٌ
+Relaxing can help you ___ => الرَّاحَةُ تُسَاعِدُكَ عَلَى أَنْ ___
+improve your health => تُحَسِّنَ صِحَّتَكَ
+I usually sleep about 8 hours. => عَادَةً أَنَامُ ثَمَانِيَ سَاعَاتٍ تَقْرِيبًا.
+How many hours do you sleep every night? => كَمْ سَاعَةً [[تَنَامُ|تَنَامِينَ]] كُلَّ لَيْلَةٍ؟
+I usually ___ about 8 hours. => عَادَةً أَنَامُ ثَمَانِيَ سَاعَاتٍ تَقْرِيبًا.
+I eat a lot of fruit and vegetables. => آكُلُ كَثِيرًا مِنَ الْفَوَاكِهِ وَالْخُضَارِ.
+I exercise every day. => أُمَارِسُ الرِّيَاضَةَ كُلَّ يَوْمٍ.
+How often do you exercise? => كَمْ مَرَّةً [[تُمَارِسُ|تُمَارِسِينَ]] الرِّيَاضَةَ؟
+Which word has the same vowel sound as "more"? => أَيُّ كَلِمَةٍ فِيهَا صَوْتُ الْحَرْفِ نَفْسُهُ الَّذِي فِي more؟
+for => لِـ، مِنْ أَجْلِ
+first => الْأَوَّلُ
+second => الثَّانِي
+Healthy eating is easy and fun. When you eat the right food, you will feel great and have more energy. => الْأَكْلُ الصِّحِّيُّ سَهْلٌ وَمُمْتِعٌ. حِينَ تَأْكُلُ الطَّعَامَ الْمُنَاسِبَ تَشْعُرُ بِأَنَّكَ رَائِعٌ، وَتَصِيرُ عِنْدَكَ طَاقَةٌ أَكْبَرُ.
+There are five main groups of food you need every day. => هُنَاكَ خَمْسُ مَجْمُوعَاتٍ رَئِيسِيَّةٍ مِنَ الطَّعَامِ تَحْتَاجُهَا كُلَّ يَوْمٍ.
+Dairy makes your teeth and bones strong. Meat and fish are good for you. They give you energy to work and play. => الْأَلْبَانُ تَجْعَلُ أَسْنَانَكَ وَعِظَامَكَ قَوِيَّةً. وَاللَّحْمُ وَالسَّمَكُ مُفِيدَانِ لَكَ، فَهُمَا يُعْطِيَانِكَ طَاقَةً لِتَعْمَلَ وَتَلْعَبَ.
+Grains should be in every meal. When you eat wheat, cereal or rice, you will have a healthy heart. => يَنْبَغِي أَنْ تَكُونَ الْحُبُوبُ فِي كُلِّ وَجْبَةٍ. حِينَ تَأْكُلُ الْقَمْحَ أَوْ رَقَائِقَ الْحُبُوبِ أَوِ الْأَرُزَّ يَكُونُ قَلْبُكَ سَلِيمًا.
+Fruit and vegetables are the most important part of a healthy diet. They are full of vitamins. => الْفَوَاكِهُ وَالْخُضَارُ أَهَمُّ جُزْءٍ فِي النِّظَامِ الْغِذَائِيِّ الصِّحِّيِّ، فَهِيَ مَلِيئَةٌ بِالْفِيتَامِينَاتِ.
+You also need fat. Healthy food is delicious. => وَتَحْتَاجُ أَيْضًا إِلَى الدُّهُونِ. الطَّعَامُ الصِّحِّيُّ لَذِيذٌ.
+What is good for your health? => مَا الشَّيْءُ الْمُفِيدُ لِصِحَّتِكَ؟
+Exercise. => الرِّيَاضَةُ.
+Exercise is good for me. => الرِّيَاضَةُ مُفِيدَةٌ لِي.
+Eating too many sweets is bad for me. => أَكْلُ الْكَثِيرِ مِنَ الْحَلْوَى مُضِرٌّ لِي.
+Dairy makes your teeth and bones strong. => الْأَلْبَانُ تَجْعَلُ أَسْنَانَكَ وَعِظَامَكَ قَوِيَّةً.
+Milk and cheese belong to which food group? => إِلَى أَيِّ مَجْمُوعَةِ طَعَامٍ يَنْتَمِي الْحَلِيبُ وَالْجُبْنُ؟
+dairy => الْأَلْبَانُ
+Bread and pasta belong to which food group? => إِلَى أَيِّ مَجْمُوعَةِ طَعَامٍ يَنْتَمِي الْخُبْزُ وَالْمَعْكَرُونَةُ؟
+grains => الْحُبُوبُ
+When you eat the right food, you will feel great and have more energy. => حِينَ تَأْكُلُ الطَّعَامَ الْمُنَاسِبَ تَشْعُرُ بِأَنَّكَ رَائِعٌ، وَتَصِيرُ عِنْدَكَ طَاقَةٌ أَكْبَرُ.
+It is boring to be healthy. => الْحِفَاظُ عَلَى الصِّحَّةِ أَمْرٌ مُمِلٌّ.
+Healthy eating is easy and fun, not boring. => الْأَكْلُ الصِّحِّيُّ سَهْلٌ وَمُمْتِعٌ، وَلَيْسَ مُمِلًّا.
+The right food makes you happy and strong. => الطَّعَامُ الْمُنَاسِبُ يَجْعَلُكَ سَعِيدًا وَقَوِيًّا.
+Meat and fish are good for you. => اللَّحْمُ وَالسَّمَكُ مُفِيدَانِ لَكَ.
+They give you energy to work and play. => يُعْطِيَانِكَ طَاقَةً لِتَعْمَلَ وَتَلْعَبَ.
+Meat and fish give you energy to work and play. => اللَّحْمُ وَالسَّمَكُ يُعْطِيَانِكَ طَاقَةً لِتَعْمَلَ وَتَلْعَبَ.
+Fruit and vegetables are the most important part of a healthy diet. => الْفَوَاكِهُ وَالْخُضَارُ أَهَمُّ جُزْءٍ فِي النِّظَامِ الْغِذَائِيِّ الصِّحِّيِّ.
+They are full of vitamins. => إِنَّهَا مَلِيئَةٌ بِالْفِيتَامِينَاتِ.
+Fruit and vegetables don't have vitamins. => الْفَوَاكِهُ وَالْخُضَارُ لَيْسَ فِيهَا فِيتَامِينَاتٌ.
+Fruit and vegetables are full of vitamins. => الْفَوَاكِهُ وَالْخُضَارُ مَلِيئَةٌ بِالْفِيتَامِينَاتِ.
+The groups of food are ___ => عَدَدُ مَجْمُوعَاتِ الطَّعَامِ ___
+five => خَمْسٌ
+Grains should be in every meal. => يَنْبَغِي أَنْ تَكُونَ الْحُبُوبُ فِي كُلِّ وَجْبَةٍ.
+To have strong teeth and bones you need to eat ___ => لِتَكُونَ أَسْنَانُكَ وَعِظَامُكَ قَوِيَّةً تَحْتَاجُ أَنْ تَأْكُلَ ___
+When you eat wheat, cereal or rice, you will have a healthy heart. => حِينَ تَأْكُلُ الْقَمْحَ أَوْ رَقَائِقَ الْحُبُوبِ أَوِ الْأَرُزَّ يَكُونُ قَلْبُكَ سَلِيمًا.
+Wheat, cereal and rice are ___ => الْقَمْحُ وَرَقَائِقُ الْحُبُوبِ وَالْأَرُزُّ هِيَ ___
+Everyone ___ drink lots of water every day. => كُلُّ شَخْصٍ ___ أَنْ يَشْرَبَ مَاءً كَثِيرًا كُلَّ يَوْمٍ.
+Everyone should drink lots of water every day. => يَنْبَغِي أَنْ يَشْرَبَ كُلُّ شَخْصٍ مَاءً كَثِيرًا كُلَّ يَوْمٍ.
+___ get some fresh air? => لِمَاذَا لَا [[تَخْرُجُ|تَخْرُجِينَ]] لِتَسْتَنْشِقَ هَوَاءً نَقِيًّا؟
+Why don't you get some fresh air? => لِمَاذَا لَا [[تَخْرُجُ|تَخْرُجِينَ]] لِتَسْتَنْشِقَ هَوَاءً نَقِيًّا؟
+You ___ be active during the day. => ___ أَنْ [[تَكُونَ|تَكُونِي]] نَشِيطًا خِلَالَ النَّهَارِ.
+You should be active during the day. => يَنْبَغِي أَنْ [[تَكُونَ نَشِيطًا|تَكُونِي نَشِيطَةً]] خِلَالَ النَّهَارِ.
+You ___ eat many sweets. => ___ أَنْ [[تَأْكُلَ|تَأْكُلِي]] كَثِيرًا مِنَ الْحَلْوَى.
+You shouldn't eat many sweets. => لَا يَنْبَغِي أَنْ [[تَأْكُلَ|تَأْكُلِي]] كَثِيرًا مِنَ الْحَلْوَى.
+You should walk every day. => يَنْبَغِي أَنْ [[تَمْشِيَ|تَمْشِي]] كُلَّ يَوْمٍ.
+You shouldn't spend a long time playing computer games. => لَا يَنْبَغِي أَنْ [[تَقْضِيَ|تَقْضِي]] وَقْتًا طَوِيلًا فِي أَلْعَابِ الْحَاسُوبِ.
+Why don't you walk every day? => لِمَاذَا لَا [[تَمْشِي|تَمْشِينَ]] كُلَّ يَوْمٍ؟
+That's a good idea. => هَذِهِ فِكْرَةٌ جَيِّدَةٌ.
+You should also drink water. => وَيَنْبَغِي أَيْضًا أَنْ [[تَشْرَبَ|تَشْرَبِي]] الْمَاءَ.
+You're right. => [[أَنْتَ مُحِقٌّ|أَنْتِ مُحِقَّةٌ]].
+You also need fat. => وَتَحْتَاجُ أَيْضًا إِلَى الدُّهُونِ.
+You should get enough sleep. => يَنْبَغِي أَنْ [[تَنَامَ|تَنَامِي]] قَدْرًا كَافِيًا.
+Why don't you walk for an hour every day? => لِمَاذَا لَا [[تَمْشِي|تَمْشِينَ]] سَاعَةً كُلَّ يَوْمٍ؟
+
+@lesson u7l1
+@tell t2 u7lt/k1
+text: How many تَعْنِي «كَمْ عَدَدُ؟»، وَ How often تَعْنِي «كَمْ مَرَّةً؟». نَسْأَلُ بِهِمَا عَنْ عَادَاتِنَا الصِّحِّيَّةِ، وَنُجِيبُ بِجُمْلَةٍ تَبْدَأُ بِـ I ثُمَّ الْفِعْلِ.
++eg: How many hours do you sleep every night? => كَمْ سَاعَةً [[تَنَامُ|تَنَامِينَ]] كُلَّ لَيْلَةٍ؟
++eg: I usually sleep about 8 hours. => عَادَةً أَنَامُ ثَمَانِيَ سَاعَاتٍ تَقْرِيبًا.
++eg: How often do you exercise? => كَمْ مَرَّةً [[تُمَارِسُ|تُمَارِسِينَ]] الرِّيَاضَةَ؟
+@q q6
+i: (first = الصَّوْتُ الْأَوَّلُ · second = الصَّوْتُ الثَّانِي)
+
+@lesson u7l2
+@tell t4 u7lt/k2
+text: نَقُولُ is good for me لِشَيْءٍ مُفِيدٍ لَنَا، وَنَقُولُ is bad for me لِشَيْءٍ مُضِرٍّ بِنَا.
++eg: Exercise is **good for me**. => الرِّيَاضَةُ مُفِيدَةٌ لِي.
++eg: Eating too many sweets is **bad for me**. => أَكْلُ الْكَثِيرِ مِنَ الْحَلْوَى مُضِرٌّ لِي.
+
+@lesson u7l3
+@tell t7
+text: لِنُعْطِيَ نَصِيحَةً نَقُولُ should، وَمَعْنَاهَا «يَنْبَغِي». وَلِنَنْهَى عَنْ شَيْءٍ نَقُولُ shouldn't، أَيْ «لَا يَنْبَغِي». وَبَعْدَهُمَا الْفِعْلُ كَمَا هُوَ. وَلِلِاقْتِرَاحِ نَقُولُ Why don't you، أَيْ «لِمَاذَا لَا…؟».
++eg: Why don't you walk for an hour every day? => لِمَاذَا لَا [[تَمْشِي|تَمْشِينَ]] سَاعَةً كُلَّ يَوْمٍ؟
+@q m1
+i: مَعْنَاهَا: «يَنْبَغِي أَنْ ___». [[اخْتَرْ|اخْتَارِي]]: sleep well = تَنَامَ جَيِّدًا، drink water = تَشْرَبَ الْمَاءَ
+@q m2
+i: مَعْنَاهَا: «لَا يَنْبَغِي أَنْ ___». [[اخْتَرْ|اخْتَارِي]]: eat sweets = تَأْكُلَ الْحَلْوَى، stay up late = تَسْهَرَ
+@q m3
+i: مَعْنَاهَا: «لِمَاذَا لَا ___؟». [[اخْتَرْ|اخْتَارِي]]: exercise more = تُمَارِسُ الرِّيَاضَةَ أَكْثَرَ، drink water = تَشْرَبُ الْمَاءَ

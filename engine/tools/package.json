@@ -1,0 +1,6 @@
+{
+  "name": "hudhud-tools",
+  "private": true,
+  "description": "أدوات بناء لعبة هُدهود واختبارها",
+  "dependencies": { "jsdom": "24.1.3" }
+}

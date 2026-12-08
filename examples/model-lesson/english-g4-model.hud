@@ -1,0 +1,133 @@
+# Model lesson "What Do They Look Like?" (English G4, unit 2 My Family, pp. 12-14), compact format.
+# hud.py turns this file into english-g4-model.hudhud.json, identical to the approved model lesson.
+@course {"id": "english-g4-model", "subject": "english", "grade": 4, "title": "الإنكليزية: درس نموذجي", "source": "درس نموذجي من الوحدة الثانية (My Family)، كتاب الطالب ص 12–14."}
+@status درس نموذجي واحد يطبّق دليل بناء الوحدة كاملًا، للمعاينة ومثالًا يُحتذى.
+@unit u2 | order: 20 | label: الوحدة الثانية | title: My Family | sticker: [[نجم|نجمة]] العائلة
+
+# People: copied from the registry in 04-pictures.md (ok: = fingerprint of the fixed features)
+@person grandmother | name: Adam's grandmother | tag: grandmother | h: 118 | skin: #F2D0B5 | hair: white curly | eyes: brown | cloth: #8C6BC2 | dress | glasses | ar: الْجَدَّةِ | looks: شَعْرٌ أَبْيَضُ قَصِيرٌ، وَنَظَّارَةٌ | ok: 4a6059
+@person father | name: Adam's father | tag: father | h: 172 | skin: #E5B48E | hair: black short | eyes: green | cloth: #4A7BD0 | ar: أَبِي آدَمَ | looks: شَعْرٌ أَسْوَدُ قَصِيرٌ، وَعَيْنَانِ خَضْرَاوَانِ | ok: b62edf
+@person mother | name: Adam's mother | tag: mother | h: 138 | skin: #F1C9A5 | hair: black long | eyes: brown | cloth: #D95D7A | dress | ar: أُمِّ آدَمَ | looks: شَعْرٌ أَسْوَدُ طَوِيلٌ، وَعَيْنَانِ بُنِّيَّتَانِ | ok: 3f95a1
+@person lina | name: Lina | tag: sister | tag2: Lina | h: 160 | skin: #EDC09A | hair: brown long | eyes: blue | cloth: #F08C3C | dress | thin | ar: لِينَا | looks: شَعْرٌ بُنِّيٌّ طَوِيلٌ، وَعَيْنَانِ زَرْقَاوَانِ | ok: 943a6f
+@person sami | name: Sami | tag: little brother | tag2: Sami | h: 98 | skin: #F1C9A5 | hair: blond short | eyes: green | cloth: #3FAE9A | ar: سَامِي | looks: شَعْرٌ أَشْقَرُ قَصِيرٌ | ok: 2528d1
+# Two anonymous heads for the hair-order worked example (not family members)
+@person blondie | skin: #EDC09A | hair: blond long | eyes: blue
+@person darkie | skin: #E5B48E | hair: black short | eyes: brown
+
+@img family = scene grandmother father mother lina sami at: "48 128 208 284 356" aria: "عَائِلَةُ آدَمَ: الْجَدَّةُ، وَالْأَبُ، وَالْأُمُّ، وَالْأُخْتُ لِينَا، وَالْأَخُ الصَّغِيرُ سَامِي"
+@img faces = faces_row grandmother father mother lina sami at: "48 128 208 284 356" aria: "وُجُوهُ عَائِلَةِ آدَمَ: الْجَدَّةُ بِشَعْرٍ أَبْيَضَ قَصِيرٍ، وَالْأَبُ بِشَعْرٍ أَسْوَدَ قَصِيرٍ، وَالْأُمُّ بِشَعْرٍ أَسْوَدَ طَوِيلٍ، وَلِينَا بِشَعْرٍ بُنِّيٍّ طَوِيلٍ، وَسَامِي بِشَعْرٍ أَشْقَرَ قَصِيرٍ"
+@img be_have = two_sides father left: is right: "has got" word: tall hair: "black hair" eyes: "green eyes" aria: "الْجِهَةُ الْيُسْرَى: الْأَبُ طَوِيلٌ، وَمَعَهُ is. الْجِهَةُ الْيُمْنَى: شَعْرُهُ وَعَيْنَاهُ أَشْيَاءُ لَهُ، وَمَعَهَا has got"
+@img hair_order = steps long blond hair icons: height,colours,hair aria: "تَرْتِيبُ وَصْفِ الشَّعْرِ: الطُّولُ أَوَّلًا، ثُمَّ اللَّوْنُ، ثُمَّ كَلِمَةُ hair"
+@img two_heads = heads blondie "long blond hair" darkie "short black hair" aria: "رَأْسَانِ: شَعْرٌ أَشْقَرُ طَوِيلٌ، وَشَعْرٌ أَسْوَدُ قَصِيرٌ"
+@img father_tall = person father ruler aria: "أَبُو آدَمَ وَاقِفًا بِجَانِبِ مِسْطَرَةِ طُولٍ: إِنَّهُ طَوِيلٌ"
+
+guide:
+  h: مَاذَا سَنَتَعَلَّمُ؟
+  p: نَصِفُ أَفْرَادَ الْعَائِلَةِ: طُولَهُمْ وَشَعْرَهُمْ وَعُيُونَهُمْ. وَنَعْرِفُ مَتَى نَقُولُ is وَمَتَى نَقُولُ has got.
+  img: family | cap: عَائِلَةُ آدَمَ: سَنَرَاهَا فِي الدَّرْسِ، وَمِنْهَا نُجِيبُ.
+  h: الْكَلِمَاتُ
+  w: tall => طَوِيلٌ / short => قَصِيرٌ / thin => نَحِيفٌ / long hair => شَعْرٌ طَوِيلٌ / short hair => شَعْرٌ قَصِيرٌ / black · brown · blond · white => أَسْوَدُ · بُنِّيٌّ · أَشْقَرُ · أَبْيَضُ / green · blue · brown eyes => عُيُونٌ خَضْرَاءُ · زَرْقَاءُ · بُنِّيَّةٌ
+  h: is أَمْ has got؟
+  p: is لِصِفَةٍ فِي الْجِسْمِ، وَ has got لِشَيْءٍ يَمْلِكُهُ الشَّخْصُ كَالشَّعْرِ وَالْعُيُونِ.
+  eg: He **is** tall. => هُوَ طَوِيلٌ. / He **has got** green eyes. => عَيْنَاهُ خَضْرَاوَانِ.
+  eg: He's got green eyes. = He has got green eyes. => قَبْلَ got: الِاخْتِصَارُ بِمَعْنَى «يَمْلِكُ» / She has got brown eyes. => الْعُيُونُ شَيْءٌ لَهَا
+  tip: لَا نَقُولُ She is brown eyes، لِأَنَّ الْعُيُونَ لَيْسَتْ صِفَةً فِي الْجِسْمِ.
+  h: تَرْتِيبُ وَصْفِ الشَّعْرِ
+  img: hair_order | cap: الطُّولُ أَوَّلًا، ثُمَّ اللَّوْنُ، ثُمَّ الِاسْمُ.
+  eg: long **blond** hair => شَعْرٌ أَشْقَرُ طَوِيلٌ / short **black** hair => شَعْرٌ أَسْوَدُ قَصِيرٌ
+  tip: نَقُولُ long black hair، وَلَا نَقُولُ black long hair أَبَدًا.
+
+inv:
+  12.2.1 brown hair
+  12.2.2 blond hair
+  12.2.3 black hair
+  12.2.4 brown eyes
+  12.2.5 green eyes
+  12.2.6 blue eyes
+  12.3.0 This is Adam's family.
+  12.3.1 His father is tall. He's got green eyes.
+  12.3.2 His ... (grandmother)
+  12.3.3 His ... (mother)
+  12.3.4 His ... (sister)
+  12.3.5 His ... (little brother)
+  13.5.1 Long blond hair
+  13.5.2 Short black hair
+  14.L.1 What does he / she look like?
+  14.L.2 He is tall.
+  14.L.3 She is short.
+  14.L.4 He's got blond hair.
+  14.L.5 She's got brown eyes.
+  14.8.1 She (has got) long hair.
+  14.8.2 He (is) tall and thin.
+  14.8.3 My grandmother's hair (is) white.
+  14.10.2 My mother ...
+
+@lesson u2l1 | What Do They Look Like? | src: ص 12–14
+
+# ---------- Concept 1: is or has got ----------
+@src ص 14، LET'S LEARN
+t1 tell: الْقَاعِدَةُ: is أَمْ has got؟ | img: be_have | cv: 14.L.2 14.L.4
+  نَسْتَعْمِلُ is مَعَ صِفَةٍ فِي الْجِسْمِ، وَنَسْتَعْمِلُ has got مَعَ شَيْءٍ يَمْلِكُهُ الشَّخْصُ.
+  row: tall · short · thin => صِفَاتٌ فِي الْجِسْمِ ← is
+  row: hair · eyes => أَشْيَاءُ يَمْلِكُهَا ← has got
+  row: He's tall. = He is tall. => قَبْلَ الصِّفَةِ
+  row: He's got green eyes. = He has got green eyes. => قَبْلَ got
+  eg: He **is** tall. => هُوَ طَوِيلٌ.
+  eg: **He's got** green eyes. => عَيْنَاهُ خَضْرَاوَانِ.
+  ok: He's got = He has got
+  no: He's got = He is got
+  note: [[انْتَبِهْ|انْتَبِهِي]]: الِاخْتِصَارُ نَفْسُهُ لَهُ مَعْنَيَانِ، كَمَا فِي الْجَدْوَلِ؛ [[وَقَدْ تَعَلَّمْتَ|وَقَدْ تَعَلَّمْتِ]] الْأَوَّلَ مِنْ قَبْلُ.
+s1 show: نَخْتَارُ is أَوْ has got خُطْوَةً خُطْوَةً | cv: 14.L.5 12.2.4
+  step: My sister ___ brown eyes. => نَنْظُرُ إِلَى مَا بَعْدَ الْفَرَاغِ.
+  step: brown eyes => الْعُيُونُ شَيْءٌ تَمْلِكُهُ أُخْتِي، لَا صِفَةٌ لِجِسْمِهَا.
+  step: she → has got => وَالشَّيْءُ الَّذِي نَمْلِكُهُ نَصِفُهُ بِـ has got دَائِمًا.
+  step: My sister **has got** brown eyes. => هَذِهِ هِيَ الْجُمْلَةُ الصَّحِيحَةُ.
+  ok: My sister has got brown eyes.
+  no: My sister is brown eyes.
+g1 fill: Grandma ___ short. | is / has got | hint: short هُنَا صِفَةٌ فِي الْجِسْمِ. | cv: 14.L.3
+@src ص 14، تمرين 8
+q1 sort: is / has got | tall / thin / short | green eyes / long hair / brown eyes | ex: مَعَ is: صِفَاتُ الْجِسْمِ. وَمَعَ has got: الشَّعْرُ وَالْعُيُونُ. | br: هَلْ هِيَ صِفَةٌ فِي الْجِسْمِ، أَمْ شَيْءٌ يَمْلِكُهُ الشَّخْصُ؟ | cv: 14.8.1 14.8.2 12.2.4 12.2.5
+@src ص 12، تمرين 3
+q2 fill: Adam's father ___ tall. | is / has got / are | img: father_tall | ins: $LOOK، ثُمَّ [[أَكْمِلِ|أَكْمِلِي]] الْجُمْلَةَ | br: tall صِفَةٌ فِي الْجِسْمِ، وَالْأَبُ شَخْصٌ وَاحِدٌ. | cv: 12.3.1 14.L.2
+q3 wbank: Adam's father has got green eyes. | x: is | img: closeup father | ins: $LOOK، ثُمَّ [[ابْنِ|ابْنِي]] الْجُمْلَةَ | br: الْعُيُونُ شَيْءٌ يَمْلِكُهُ الْأَبُ. | cv: 12.3.1 12.2.5
+@src ص 12، تمرين 2
+q4 err: Lina *is* blue eyes. => has got | img: closeup lina | br: الْعُيُونُ شَيْءٌ تَمْلِكُهُ لِينَا، لَا صِفَةٌ لِجِسْمِهَا. | cv: 12.2.6 12.3.4
+
+# ---------- Concept 2: the order of hair words ----------
+@src ص 13، تمرين 5
+t2 tell: تَرْتِيبُ وَصْفِ الشَّعْرِ | img: hair_order | cv: 13.5.1 13.5.2
+  نَصِفُ الشَّعْرَ بِثَلَاثِ كَلِمَاتٍ: الطُّولُ أَوَّلًا، ثُمَّ اللَّوْنُ، ثُمَّ الِاسْمُ نَفْسُهُ.
+  row: long · short => الطُّولُ (١)
+  row: black · brown · blond · white => اللَّوْنُ (٢)
+  row: hair => الشَّعْرُ (٣)
+  eg: He's got **short brown** hair. => شَعْرُهُ بُنِّيٌّ قَصِيرٌ.
+s2 show: نَبْنِي وَصْفَ الشَّعْرِ خُطْوَةً خُطْوَةً | img: two_heads | cv: 13.5.1 13.5.2
+  step: hair => نَبْدَأُ بِالِاسْمِ: الشَّعْرُ.
+  step: blond hair => قَبْلَهُ لَوْنُهُ: أَشْقَرُ.
+  step: long blond hair => وَقَبْلَ اللَّوْنِ طُولُهُ: طَوِيلٌ.
+  step: short black hair => وَعَلَى التَّرْتِيبِ نَفْسِهِ [[نَصِفُ|نَصِفِينَ]] شَعْرًا آخَرَ.
+  ok: long black hair
+  no: black long hair
+@src ص 12، تمرين 3
+g2 order: short / blond / hair | prompt: Sami has got ___. | img: closeup sami | ins: $LOOK، ثُمَّ [[رَتِّبِ|رَتِّبِي]] الْكَلِمَاتِ لِتَصِفَ شَعْرَ سَامِي | hint: الطُّولُ، ثُمَّ اللَّوْنُ، ثُمَّ الِاسْمُ. | cv: 12.3.5 14.L.4 12.2.2
+q5 wbank: Grandma has got short white hair. | x: is | img: closeup grandmother | ins: $LOOK، ثُمَّ [[ابْنِ|ابْنِي]] الْجُمْلَةَ | br: هُنَا short تَصِفُ الشَّعْرَ، لَا الْجِسْمَ؛ وَالشَّعْرُ شَيْءٌ لَهَا. | cv: 12.3.2
+@src ص 13، تمرين 5
+q6 mc: Which sentence describes Lina? | She's got long brown hair. / She's got brown long hair. / She is long brown hair. | img: closeup lina | ins: $LOOK، ثُمَّ [[اخْتَرِ|اخْتَارِي]] الْجُمْلَةَ الصَّحِيحَةَ | br: [[رَاجِعْ|رَاجِعِي]] أَمْرَيْنِ: تَرْتِيبَ الطُّولِ وَاللَّوْنِ، وَالْفِعْلَ مَعَ الشَّعْرِ. | cv: 12.3.4 12.2.1
+
+# ---------- The scene: Adam's family (the book picture on p. 12, drawn) ----------
+@src ص 12، تمرين 3
+t3 tell: عَائِلَةُ آدَمَ | img: family | kind: scene | cv: 12.3.0
+  هَذِهِ صُورَةُ عَائِلَةِ آدَمَ. [[انْظُرْ|انْظُرِي]] إِلَيْهَا جَيِّدًا: فِيهَا أَجْوِبَةُ الْأَسْئِلَةِ التَّالِيَةِ.
+  eg: This is Adam's family. => هَذِهِ عَائِلَةُ آدَمَ.
+  eg: His mother is short. => أُمُّهُ قَصِيرَةٌ.
+q7 mc: Who is tall and has got short black hair? | his father / his mother / his sister | ex: His father is tall. He's got short black hair. | img: family | ins: $LOOK، ثُمَّ [[اخْتَرْ|اخْتَارِي]] | br: [[ابْحَثْ|ابْحَثِي]] أَوَّلًا عَنِ الشَّعْرِ الْأَسْوَدِ: لِمَنْ هُوَ؟ | cv: 12.3.1 13.5.2 12.2.3
+@src ص 14، تمرين 8
+q8 fill: Adam's grandmother's hair ___ white. | is / has got / are | img: closeup grandmother | br: مَا الْمَوْصُوفُ هُنَا: الْجَدَّةُ أَمْ شَعْرُهَا؟ | rc: t1 | cv: 14.8.3 12.3.2
+@src ص 12، تمرين 3
+q9 listen: She's got long black hair. | his mother / his sister / his grandmother | q: Who is it? | ex: His mother has got long black hair. | img: faces | br: [[اسْتَمِعْ|اسْتَمِعِي]] إِلَى لَوْنِ الشَّعْرِ وَطُولِهِ، ثُمَّ [[ابْحَثْ|ابْحَثِي]] عَنْهُ فِي الصُّورَةِ. | cv: 12.3.3
+@src ص 14، LET'S LEARN
+q10 seq: A: What does Adam's sister look like? / B: She's tall and thin. / A: And her hair? / B: She's got long brown hair. | given: 1 | ex: سُؤَالٌ عَنِ الشَّكْلِ وَجَوَابُهُ عَنِ الْجِسْمِ، ثُمَّ سُؤَالٌ عَنِ الشَّعْرِ وَجَوَابُهُ. | br: بَعْدَ كُلِّ سُؤَالٍ يَأْتِي جَوَابُهُ. | rc: t1 | cv: 14.L.1 12.3.4
+
+# ---------- Personal sentence, always last ----------
+@src ص 14، تمرين 10
+q11 me: My mother has got {long/short} {black/brown/blond/white} hair. | x: is | given: 2 | ex: نَصِفُ الشَّعْرَ هَكَذَا: الطُّولُ، ثُمَّ اللَّوْنُ، ثُمَّ الِاسْمُ. | ins: [[صِفْ شَعْرَ أُمِّكَ|صِفِي شَعْرَ أُمِّكِ]]: [[ابْنِ|ابْنِي]] الْجُمْلَةَ | br: الشَّعْرُ شَيْءٌ لَهَا، وَالطُّولُ قَبْلَ اللَّوْنِ. | rc: t2 | cv: 14.10.2
