@@ -3,3 +3,4 @@ engine/dist/
 shots/
 __pycache__/
 *.pyc
+_site/
