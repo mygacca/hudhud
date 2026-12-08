@@ -2,10 +2,13 @@
    هُدهود — النواة: الثوابت، أدوات النص، الحفظ، المناهج، الصوت
    ============================================================ */
 
-var APP_VERSION = '3.3.3';
+var APP_VERSION = '3.4.0';
 /* نطاق التخزين: نسخة المعاينة تُبنى بـ data-hudhud-ns فلا تختلط بيانات أطفالها ولا موادها باللعبة الحقيقية */
 var NS = (document.documentElement.getAttribute('data-hudhud-ns') || '').replace(/[^a-z0-9-]/gi, '');
 var STORE_KEY = NS ? 'hudhud-' + NS + ':v1' : 'hudhud:v1';
+/* نسخة الموقع (3.4، build.js --site): المواد ملفات منفصلة على الموقع يقرأ المحرّك فهرسها courses/index.json،
+   ولا يُنزّل إلا مواد صفوف الأطفال على هذا الجهاز. لا تُضاف فيها مواد من لوحة وليّ الأمر: مصدرها المستودع وحده. */
+var SITE = document.documentElement.hasAttribute('data-hudhud-site');
 var HEARTS = 5;
 var REVIEW_SIZE = 8;
 var FINAL_SIZE = 10;
@@ -166,6 +169,10 @@ function normalizeProfile(p) {
   p.name = String(p.name || '').slice(0, 24);
   p.gender = p.gender === 'f' ? 'f' : 'm';
   p.grade = Math.min(6, Math.max(1, parseInt(p.grade, 10) || 1));
+  /* صفوف إضافية يختارها الطفل (3.4): يرى موادها مع مواد صفّه */
+  p.more = (Array.isArray(p.more) ? p.more : []).map(function (g) { return parseInt(g, 10); })
+    .filter(function (g, i, a) { return g >= 1 && g <= 6 && g !== p.grade && a.indexOf(g) === i; })
+    .sort(function (a, b) { return a - b; });
   p.avatar = AVATARS[p.avatar] ? p.avatar : 'cat';
   p.stars = +p.stars || 0;
   p.days = Array.isArray(p.days) ? p.days : [];
@@ -368,7 +375,8 @@ function courseEntries() {
     byId[p.id] = { head: headOf(p), notes: null, embedded: true, lib: false,
       units: (p.units || []).map(function (u, i) { return { order: (i + 1) * 10, unit: u }; }) };
   });
-  Object.keys(LIB.courses).forEach(function (id) {
+  /* في نسخة الموقع لا مكتبة على الجهاز: المواد من الموقع وحده */
+  Object.keys(SITE ? {} : LIB.courses).forEach(function (id) {
     var lc = LIB.courses[id];
     if (!byId[id]) { ids.push(id); byId[id] = { head: {}, notes: null, embedded: false, lib: true, units: [] }; }
     var cur = byId[id];
@@ -401,7 +409,8 @@ function loadPacks() {
   COURSE_BY_ID = {};
   PACK_ERRORS = [];
   EMBEDDED = [];
-  var nodes = document.querySelectorAll('script[type="application/json"][data-pack]');
+  var nodes = SITE ? [] : document.querySelectorAll('script[type="application/json"][data-pack]');
+  if (SITE) siteOrder().forEach(function (id) { if (SITE_PACKS[id]) EMBEDDED.push(SITE_PACKS[id]); });
   for (var i = 0; i < nodes.length; i++) {
     try {
       EMBEDDED.push(JSON.parse(nodes[i].textContent));
@@ -426,8 +435,72 @@ function loadPacks() {
       String(a.title).localeCompare(String(b.title), 'ar');
   });
 }
+/* صفوف الطفل: صفّه أولًا، ثم ما أضافه */
+function profileGrades(p) {
+  return [p.grade].concat((p.more || []).filter(function (g) { return g !== p.grade; }));
+}
 function coursesFor(p) {
-  return COURSES.filter(function (c) { return c.grade === p.grade || c.sample; });
+  var gs = profileGrades(p);
+  return COURSES.filter(function (c) { return gs.indexOf(c.grade) !== -1 || c.sample; });
+}
+function gradesText(p) {
+  return 'الصف ' + profileGrades(p).map(function (g) { return GRADE_NAMES[g]; }).join(' و');
+}
+
+/* ---------- نسخة الموقع: فهرس المواد وتنزيلها عند الحاجة ----------
+   courses/index.json = {courses: [{id, subject, grade, title, file, units, lessons}]}، و file اسم ملف فيه بصمة محتواه،
+   فإذا تغيّرت المادة تغيّر اسم الملف، ويحفظه عامل الخدمة (sw.js) على الجهاز فيعمل بلا إنترنت. */
+var CATALOG = [];
+var SITE_PACKS = {};
+var SITE_ERR = '';
+function siteOrder() { return CATALOG.map(function (c) { return c.id; }); }
+function catalogGrades() {
+  var gs = [];
+  CATALOG.forEach(function (c) { if (gs.indexOf(c.grade) === -1) gs.push(c.grade); });
+  return gs.sort(function (a, b) { return a - b; });
+}
+function getJson(url, cb) {
+  var done = false;
+  function end(err, d) { if (!done) { done = true; cb(err, d); } }
+  try {
+    var x = new XMLHttpRequest();
+    x.open('GET', url, true);
+    x.timeout = 60000;
+    x.onload = function () {
+      if (x.status < 200 || x.status >= 300) { end(new Error('HTTP ' + x.status)); return; }
+      try { end(null, JSON.parse(x.responseText)); } catch (e) { end(e); }
+    };
+    x.onerror = function () { end(new Error('net')); };
+    x.ontimeout = function () { end(new Error('timeout')); };
+    x.send();
+  } catch (e) { end(e); }
+}
+function siteLoadCatalog(cb) {
+  getJson('courses/index.json?t=' + Date.now(), function (err, d) {
+    if (err || !d || !Array.isArray(d.courses)) { cb(err || new Error('index')); return; }
+    CATALOG = d.courses.filter(function (c) { return c && c.id && c.file && SUBJECTS[c.subject] && c.grade >= 1 && c.grade <= 6; });
+    cb(null);
+  });
+}
+/* المواد التي يحتاجها أطفال هذا الجهاز ولم تُنزَّل بعد (أو تغيّر ملفها) */
+function siteNeeded() {
+  var gs = [];
+  store.profiles.forEach(function (p) { profileGrades(p).forEach(function (g) { if (gs.indexOf(g) === -1) gs.push(g); }); });
+  return CATALOG.filter(function (c) {
+    return gs.indexOf(c.grade) !== -1 && !(SITE_PACKS[c.id] && SITE_PACKS[c.id]._file === c.file);
+  });
+}
+function siteEnsure(cb) {
+  var need = siteNeeded();
+  if (!need.length) { cb(null, false); return; }
+  var left = need.length, failed = null;
+  need.forEach(function (c) {
+    getJson('courses/' + c.file, function (err, pack) {
+      if (err || !pack || pack.id !== c.id) failed = failed || err || new Error('pack');
+      else { pack._file = c.file; SITE_PACKS[c.id] = pack; }
+      if (--left === 0) cb(failed, true);
+    });
+  });
 }
 function findLesson(course, lessonId) {
   for (var i = 0; i < course.lessonsFlat.length; i++) if (course.lessonsFlat[i].id === lessonId) return course.lessonsFlat[i];

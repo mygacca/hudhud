@@ -1,17 +1,20 @@
-# Publishes the game to GitHub Pages: the engine with every course file in courses/ embedded.
+# Publishes the game to GitHub Pages (engine 3.4 site version): the engine, and each course file of courses/ beside it.
 # Runs on every push to main that changes a course file or the engine (and by hand from the Actions tab).
 name: Publish the game
 on:
   push:
     branches: [main]
-    paths: ['courses/**', 'engine/**', 'scripts/build_site.sh', '.github/workflows/pages.yml']
+    paths: ['courses/**', 'engine/**', 'scripts/build_site.sh', 'scripts/site_test.py', '.github/workflows/pages.yml']
+  # on a pull request: build and check only (the deploy job is skipped), so the merge is safe
+  pull_request:
+    paths: ['courses/**', 'engine/**', 'scripts/build_site.sh', 'scripts/site_test.py', '.github/workflows/pages.yml']
   workflow_dispatch:
 permissions:
   contents: read
   pages: write
   id-token: write
 concurrency:
-  group: pages
+  group: pages-${{ github.event_name == 'pull_request' && github.ref || 'main' }}
   cancel-in-progress: true
 jobs:
   build:
@@ -22,10 +25,20 @@ jobs:
         with:
           node-version: 22
       - run: bash scripts/build_site.sh _site
-      - uses: actions/upload-pages-artifact@v3
+      # the site in a real browser (scripts/site_test.py): a failure stops the deploy
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - run: pip install --quiet playwright
+      - run: python3 scripts/site_test.py _site
+        env:
+          CHROME_PATH: /usr/bin/google-chrome
+      - if: github.event_name != 'pull_request'
+        uses: actions/upload-pages-artifact@v3
         with:
           path: _site
   deploy:
+    if: github.event_name != 'pull_request'
     needs: build
     runs-on: ubuntu-latest
     environment:

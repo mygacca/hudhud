@@ -33,6 +33,7 @@ function guardScreen() {
 }
 function screenHtml() {
   switch (state.screen) {
+    case 'loading': return scrLoading();
     case 'welcome': return scrWelcome();
     case 'profiles': return scrProfiles();
     case 'form': return scrForm();
@@ -151,10 +152,12 @@ function saveForm() {
       p.name = name;
       p.gender = f.gender;
       p.grade = f.grade;
+      p.more = (f.more || []).slice();
       p.avatar = f.avatar;
+      normalizeProfile(p);
     }
   } else {
-    var np = normalizeProfile({ id: newId(), name: name, gender: f.gender, grade: f.grade, avatar: f.avatar, createdAt: dayKey() });
+    var np = normalizeProfile({ id: newId(), name: name, gender: f.gender, grade: f.grade, more: (f.more || []).slice(), avatar: f.avatar, createdAt: dayKey() });
     store.profiles.push(np);
     if (state.formBack !== 'parent' || !activeProfile()) {
       store.activeId = np.id;
@@ -165,7 +168,42 @@ function saveForm() {
   state.form = null;
   state.screen = f.id || back === 'parent' ? (back || 'parent') : 'subjects';
   saveStore();
+  siteRefresh();
+}
+/* نسخة الموقع: بعد تغيّر صفوف الأطفال تُنزَّل موادها الناقصة ثم يُعاد الرسم. في نسخة الملف: رسم فقط */
+function siteRefresh() {
+  if (!SITE) { render(); return; }
+  if (!siteNeeded().length) { render(); return; }
+  var back = state.screen;
+  state.loadErr = false;
+  state.screen = 'loading';
   render();
+  siteEnsure(function (err, changed) {
+    SITE_ERR = err ? 'net' : '';
+    if (changed) loadPacks();
+    if (state.screen === 'loading') state.screen = back === 'loading' ? 'subjects' : back;
+    render();
+  });
+}
+/* أول تشغيل للموقع: الفهرس ثم مواد الأطفال. بلا إنترنت ولا نسخة محفوظة تظهر شاشة «إعادة المحاولة» */
+function siteBoot(done) {
+  state.screen = 'loading';
+  state.loadErr = false;
+  render();
+  siteLoadCatalog(function (err) {
+    if (err) { state.loadErr = true; render(); return; }
+    siteEnsure(function (err2) {
+      SITE_ERR = err2 ? 'net' : '';
+      done();
+    });
+  });
+}
+function registerSW() {
+  try {
+    if (!SITE || !('serviceWorker' in navigator)) return;
+    if (!/^https:$/.test(location.protocol) && !/^(localhost|127\.0\.0\.1)$/.test(location.hostname)) return;
+    navigator.serviceWorker.register('sw.js').catch(function () { /* اللعبة تعمل بدونه */ });
+  } catch (e) { /* لا شيء */ }
 }
 function submitGate() {
   var g = state.gate;
@@ -236,6 +274,8 @@ function confirmImport() {
   state.parent.msg = 'تم الاستيراد بنجاح.';
   state.parent.importText = '';
   state.parent.code = '';
+  if (SITE && siteNeeded().length) { siteRefresh(); return true; }
+  return false;
 }
 
 function handle(act, t) {
@@ -258,9 +298,29 @@ function handle(act, t) {
       var nameEl = document.getElementById('f-name');
       if (nameEl) state.form.name = nameEl.value;
       state.form[fld] = fld === 'grade' ? +val : val;
+      if (fld === 'grade') state.form.more = (state.form.more || []).filter(function (g) { return g !== +val; });
       Sound.play('pick');
       break;
     }
+    case 'form-more': {
+      var nm = document.getElementById('f-name');
+      if (nm) state.form.name = nm.value;
+      var gv = +t.getAttribute('data-v');
+      var mo = state.form.more || [];
+      state.form.more = mo.indexOf(gv) === -1 ? mo.concat([gv]).sort(function (a, b) { return a - b; }) : mo.filter(function (g) { return g !== gv; });
+      Sound.play('pick');
+      break;
+    }
+    case 'my-grades':
+      if (!p) return;
+      state.formBack = state.screen;
+      state.form = newForm(p);
+      state.screen = 'form';
+      break;
+    case 'site-retry':
+      if (!CATALOG.length) { siteBoot(start2); return; }
+      siteRefresh();
+      return;
     case 'save-profile': saveForm(); return;
     case 'cancel-form':
       state.screen = state.formBack || (store.profiles.length ? 'profiles' : 'welcome');
@@ -461,7 +521,7 @@ function handle(act, t) {
         ? 'نُزّلت اللعبة كاملة في ملف واحد.' : 'تعذّر التنزيل في هذا المتصفح.';
       break;
     case 'import': startImport(); break;
-    case 'confirm-import': confirmImport(); break;
+    case 'confirm-import': if (confirmImport()) return; break;
   }
   render();
 }
@@ -568,9 +628,18 @@ function onKey(e) {
 function init() {
   appEl = document.getElementById('app');
   loadStore();
+  appEl.addEventListener('click', onClick);
+  appEl.addEventListener('input', onInput);
+  appEl.addEventListener('change', onChange);
+  document.addEventListener('keydown', onKey);
+  registerSW();
   libLoad(start);
 }
 function start() {
+  if (SITE) { siteBoot(start2); return; }
+  start2();
+}
+function start2() {
   loadPacks();
   if (!store.profiles.length) {
     state.screen = 'welcome';
@@ -580,10 +649,6 @@ function start() {
   } else {
     state.screen = 'profiles';
   }
-  appEl.addEventListener('click', onClick);
-  appEl.addEventListener('input', onInput);
-  appEl.addEventListener('change', onChange);
-  document.addEventListener('keydown', onKey);
   /* أندرويد يطلق voiceschanged مرارًا (حتى بعد كل نطق)؛ لا يُعاد الرسم إلا إن تغيّر توفّر الصوت فعلًا */
   var voiceSig = voicesSig();
   onVoicesChanged = function () {
@@ -601,6 +666,7 @@ window.__hudhud = {
   state: function () { return state; },
   store: function () { return store; },
   courses: function () { return COURSES; },
+  site: function () { return { on: SITE, catalog: CATALOG.slice(), loaded: Object.keys(SITE_PACKS), err: SITE_ERR }; },
   packErrors: function () { return PACK_ERRORS.slice(); },
   current: function () {
     var s = state.session;
