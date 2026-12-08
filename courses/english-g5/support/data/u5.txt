@@ -1,0 +1,164 @@
+# english-g5s · u5 Clothes
+
+@gloss
+winter | الشِّتَاءُ | -
+wear/wears/wearing | يَلْبَسُ | -
+worn | يُلْبَسُ | -
+hands | الْيَدَانِ | -
+trainers | حِذَاءٌ رِيَاضِيٌّ | -
+T-shirt | قَمِيصٌ قَصِيرُ الْكُمَّيْنِ | -
+trousers | بَنْطَالٌ | -
+floral | مُزَهَّرٌ | -
+pink | وَرْدِيٌّ | -
+dress | فُسْتَانٌ | -
+too | أَيْضًا | -
+madam | سَيِّدَتِي | -
+help | يُسَاعِدُ | -
+looking for | يَبْحَثُ عَنْ | -
+size | الْقِيَاسُ | -
+colour | اللَّوْنُ | -
+would like/I'd like | أَوَدُّ، أُرِيدُ | -
+striped | مُخَطَّطٌ | -
+try | يُجَرِّبُ | -
+fitting room | غُرْفَةُ الْقِيَاسِ | -
+over there | هُنَاكَ | -
+fit | يُنَاسِبُ (عَلَى الْقِيَاسِ) | -
+perfect | مُمْتَازٌ | -
+take | يَأْخُذُ | -
+how much | بِكَمْ | -
+costs | ثَمَنُهُ | -
+shopping | التَّسَوُّقُ | -
+salesman | الْبَائِعُ | -
+customer | الزَّبُونُ | -
+woman | الْمَرْأَةُ | -
+shows | يُرِي، يَدُلُّ عَلَى | -
+medium | وَسَطٌ | -
+buying/buy | يَشْتَرِي | -
+shoes | حِذَاءٌ | -
+putting on | تَلْبَسُ (الْآنَ) | -
+swimming/swim | يَسْبَحُ | -
+river | النَّهْرُ | -
+running | يَرْكُضُ | -
+fast | بِسُرْعَةٍ | -
+watching TV | يُشَاهِدُ التِّلْفَازَ | -
+magazines | الْمَجَلَّاتُ | -
+stories | الْقِصَصُ | -
+shorts | شُورْتٌ (بَنْطَالٌ قَصِيرٌ) | -
+socks | جَوَارِبُ | -
+jacket | سُتْرَةٌ | -
+grey | رَمَادِيٌّ | -
+nobody | لَا أَحَدَ | -
+scarf | وِشَاحٌ | -
+form | الشَّكْلُ | -
+
+@dict
+In winter, I wear a ___. => فِي الشِّتَاءِ أَلْبَسُ ___.
+In winter, I wear a coat. => فِي الشِّتَاءِ أَلْبَسُ مِعْطَفًا.
+Which is worn on the hands? => أَيُّهَا يُلْبَسُ فِي الْيَدَيْنِ؟
+gloves => قُفَّازَانِ
+I ___ wearing a skirt. => أَلْبَسُ تَنُّورَةً الْآنَ.
+I am wearing a skirt. => أَلْبَسُ تَنُّورَةً الْآنَ.
+I'm wearing red trainers too. => وَأَلْبَسُ أَيْضًا حِذَاءً رِيَاضِيًّا أَحْمَرَ.
+I'm wearing a blue T-shirt and trousers. => أَلْبَسُ قَمِيصًا أَزْرَقَ وَبَنْطَالًا.
+What are you wearing? => مَاذَا [[تَلْبَسُ|تَلْبَسِينَ]] الْآنَ؟
+I'm wearing a floral pink dress. => أَلْبَسُ فُسْتَانًا وَرْدِيًّا مُزَهَّرًا.
+Which word has the same vowel sound as "fine"? => أَيُّ كَلِمَةٍ فِيهَا صَوْتُ الْحَرْفِ نَفْسُهُ الَّذِي فِي fine؟
+pine => شَجَرَةُ الصَّنَوْبَرِ
+Salesman: Good morning, madam. Can I help you? => الْبَائِعُ: صَبَاحُ الْخَيْرِ يَا سَيِّدَتِي. هَلْ أَسْتَطِيعُ مُسَاعَدَتَكِ؟
+Customer: Yes, please. I'm looking for a sweater. => الزَّبُونَةُ: نَعَمْ مِنْ فَضْلِكَ. أَبْحَثُ عَنْ سُتْرَةٍ صُوفِيَّةٍ.
+Salesman: What size, madam? => الْبَائِعُ: مَا الْقِيَاسُ يَا سَيِّدَتِي؟
+Customer: Thirty-eight. => الزَّبُونَةُ: ثَمَانِيَةٌ وَثَلَاثُونَ.
+Salesman: What colour would you like? => الْبَائِعُ: أَيَّ لَوْنٍ تُرِيدِينَ؟
+Customer: I would like a striped red sweater. => الزَّبُونَةُ: أُرِيدُ سُتْرَةً صُوفِيَّةً حَمْرَاءَ مُخَطَّطَةً.
+Salesman: Will you try this one, please? The fitting room is over there. => الْبَائِعُ: هَلْ تُجَرِّبِينَ هَذِهِ مِنْ فَضْلِكِ؟ غُرْفَةُ الْقِيَاسِ هُنَاكَ.
+Salesman: How does it fit? => الْبَائِعُ: هَلْ هِيَ عَلَى قِيَاسِكِ؟
+Customer: It's perfect. I'll take it. How much is it? => الزَّبُونَةُ: إِنَّهَا مُمْتَازَةٌ. سَآخُذُهَا. بِكَمْ هِيَ؟
+Salesman: It's 3000 Sp. => الْبَائِعُ: ثَمَنُهَا ٣٠٠٠ لَيْرَةٍ سُورِيَّةٍ.
+Customer: Here you are. Thank you. => الزَّبُونَةُ: تَفَضَّلْ. شُكْرًا لَكَ.
+The customer is looking for a ___. => الزَّبُونَةُ تَبْحَثُ عَنْ ___.
+The customer is looking for a sweater. => الزَّبُونَةُ تَبْحَثُ عَنْ سُتْرَةٍ صُوفِيَّةٍ.
+Her size is ___. => قِيَاسُهَا ___.
+Her size is thirty-eight. => قِيَاسُهَا ثَمَانِيَةٌ وَثَلَاثُونَ.
+She wants a ___ red sweater. => تُرِيدُ سُتْرَةً صُوفِيَّةً حَمْرَاءَ ___.
+She wants a striped red sweater. => تُرِيدُ سُتْرَةً صُوفِيَّةً حَمْرَاءَ مُخَطَّطَةً.
+It's perfect. I'll take it. => إِنَّهَا مُمْتَازَةٌ. سَآخُذُهَا.
+I'm looking for a sweater. => أَبْحَثُ عَنْ سُتْرَةٍ صُوفِيَّةٍ.
+How can I help you? => كَيْفَ أَسْتَطِيعُ مُسَاعَدَتَكِ؟
+I'd like a sweater. => أُرِيدُ سُتْرَةً صُوفِيَّةً.
+How much is it? => بِكَمْ هِيَ؟
+It's 3000 Sp. => ثَمَنُهَا ٣٠٠٠ لَيْرَةٍ سُورِيَّةٍ.
+Salesman: What size are you? Customer: ___ => الْبَائِعُ: مَا قِيَاسُكِ؟ الزَّبُونَةُ: ___
+What size are you? Medium. => مَا قِيَاسُكِ؟ وَسَطٌ.
+The woman is looking for a dress. => الْمَرْأَةُ تَبْحَثُ عَنْ فُسْتَانٍ.
+The woman is looking for a sweater. => الْمَرْأَةُ تَبْحَثُ عَنْ سُتْرَةٍ صُوفِيَّةٍ.
+She goes shopping in the morning. => تَذْهَبُ لِلتَّسَوُّقِ فِي الصَّبَاحِ.
+The salesman says: Good morning, madam. => الْبَائِعُ يَقُولُ: صَبَاحُ الْخَيْرِ يَا سَيِّدَتِي.
+The salesman shows her the fitting room. => الْبَائِعُ يَدُلُّهَا عَلَى غُرْفَةِ الْقِيَاسِ.
+The salesman says: The fitting room is over there. => الْبَائِعُ يَقُولُ: غُرْفَةُ الْقِيَاسِ هُنَاكَ.
+The sweater costs 2000 SP. => ثَمَنُ السُّتْرَةِ ٢٠٠٠ لَيْرَةٍ سُورِيَّةٍ.
+The sweater costs 3000 Sp. => ثَمَنُ السُّتْرَةِ ٣٠٠٠ لَيْرَةٍ سُورِيَّةٍ.
+Will you try this one, please? => هَلْ تُجَرِّبِينَ هَذِهِ مِنْ فَضْلِكِ؟
+The fitting room is over there. => غُرْفَةُ الْقِيَاسِ هُنَاكَ.
+I would like a striped red sweater. => أُرِيدُ سُتْرَةً صُوفِيَّةً حَمْرَاءَ مُخَطَّطَةً.
+have ___ => -
+have having => -
+swim ___ => -
+swim swimming => -
+take ___ => -
+take taking => -
+put ___ => -
+put putting => -
+What is the -ing form of "study"? => كَيْفَ نَكْتُبُ study مَعَ ing؟
+studying => -
+We're buying shoes. => نَحْنُ نَشْتَرِي حِذَاءً الْآنَ.
+She's putting on a sweater. => هِيَ تَلْبَسُ سُتْرَةً صُوفِيَّةً الْآنَ.
+She is swimming in the river ___ => -
+. => -
+Are they running fast ___ => -
+? => -
+Is he watching TV ___ => -
+We're buying books ___ magazines and stories ___ => -
+, then . => -
+Who is wearing a pink dotted dress? => مَنْ يَلْبَسُ فُسْتَانًا وَرْدِيًّا مُنَقَّطًا؟
+Rana => رَنَا
+Who is wearing a green T-shirt and grey shorts? => مَنْ يَلْبَسُ قَمِيصًا أَخْضَرَ وَشُورْتًا رَمَادِيًّا؟
+Sami => سَامِي
+Who is wearing a red sweater and grey trousers? => مَنْ يَلْبَسُ سُتْرَةً صُوفِيَّةً حَمْرَاءَ وَبَنْطَالًا رَمَادِيًّا؟
+Rami => رَامِي
+Who is wearing a blue jacket and a blue skirt? => مَنْ تَلْبَسُ سُتْرَةً زَرْقَاءَ وَتَنُّورَةً زَرْقَاءَ؟
+Nadia => نَادْيَا
+Rana is wearing blue shoes. => رَنَا تَلْبَسُ حِذَاءً أَزْرَقَ.
+Sami and Rami are wearing shoes. => سَامِي وَرَامِي يَلْبَسَانِ حِذَاءً.
+Who is wearing grey shorts? => مَنْ يَلْبَسُ شُورْتًا رَمَادِيًّا؟
+Who is wearing white shoes? => مَنْ يَلْبَسُ حِذَاءً أَبْيَضَ؟
+nobody => لَا أَحَدَ
+Nadia is wearing a blue skirt. => نَادْيَا تَلْبَسُ تَنُّورَةً زَرْقَاءَ.
+long => طَوِيلٌ
+short => قَصِيرٌ
+Are you buying new jeans? => هَلْ [[تَشْتَرِي|تَشْتَرِينَ]] بَنْطَالَ جِينْزٍ جَدِيدًا؟
+She's putting on a shirt, a skirt and red shoes. => هِيَ تَلْبَسُ قَمِيصًا وَتَنُّورَةً وَحِذَاءً أَحْمَرَ.
+
+# ------------------------------------------------------------ lessons
+@lesson u5l1
+@tell t2 u5lt/k2
+text: لِلسُّؤَالِ «مَاذَا [[تَلْبَسُ|تَلْبَسِينَ]] الْآنَ؟» نَقُولُ: What are you wearing؟ وَفِي الْجَوَابِ نَقُولُ I'm wearing، وَمَعْنَاهَا «أَلْبَسُ الْآنَ»، ثُمَّ اسْمَ الْمَلَابِسِ.
++eg: What are you wearing? => مَاذَا [[تَلْبَسُ|تَلْبَسِينَ]] الْآنَ؟
++eg: I'm wearing a blue T-shirt and trousers. => أَلْبَسُ قَمِيصًا أَزْرَقَ وَبَنْطَالًا.
+@q q7
+i: (short = قَصِيرٌ · long = طَوِيلٌ)
+
+@lesson u5l3
+@tell t6 u5lt/k1
+text: لِنَقُولَ مَا يَحْدُثُ الْآنَ نَسْتَعْمِلُ am أَوْ is أَوْ are، ثُمَّ الْفِعْلَ وَفِي آخِرِهِ ing. نَقُولُ am مَعَ I، وَ is مَعَ he وَ she وَ it، وَ are مَعَ you وَ we وَ they. وَلِلنَّفْيِ نُضِيفُ not بَعْدَهَا.
+@tell t8
+set: Are you buying new jeans? => سُؤَالٌ ← ؟ (هَلْ [[تَشْتَرِي|تَشْتَرِينَ]] جِينْزًا جَدِيدًا؟)
+set: She's putting on a shirt, a skirt and red shoes. => جُمْلَةٌ خَبَرِيَّةٌ ← . (هِيَ تَلْبَسُ قَمِيصًا وَتَنُّورَةً وَحِذَاءً أَحْمَرَ)
+
+@lesson u5l4
+@tell t9
+set: Rana => pink dotted dress, blue shoes ← فُسْتَانٌ وَرْدِيٌّ مُنَقَّطٌ، وَحِذَاءٌ أَزْرَقُ
+set: Nadia => blue jacket, blue skirt, white shirt, grey shoes ← سُتْرَةٌ زَرْقَاءُ، وَتَنُّورَةٌ زَرْقَاءُ، وَقَمِيصٌ أَبْيَضُ، وَحِذَاءٌ رَمَادِيٌّ
+set: Sami => green T-shirt, grey shorts, white socks, brown shoes ← قَمِيصٌ أَخْضَرُ، وَشُورْتٌ رَمَادِيٌّ، وَجَوَارِبُ بَيْضَاءُ، وَحِذَاءٌ بُنِّيٌّ
+set: Rami => red sweater, grey trousers, red shoes ← سُتْرَةٌ صُوفِيَّةٌ حَمْرَاءُ، وَبَنْطَالٌ رَمَادِيٌّ، وَحِذَاءٌ أَحْمَرُ
+@q m1
+i: مَعْنَاهَا: «فِي الشِّتَاءِ أَلْبَسُ ___». [[اخْتَرْ|اخْتَارِي]]: coat = مِعْطَفًا، sweater = سُتْرَةً صُوفِيَّةً، scarf = وِشَاحًا، gloves = قُفَّازَيْنِ

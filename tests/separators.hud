@@ -1,0 +1,11 @@
+# Separator cases in one place. selftest.py checks the exact JSON each line gives.
+@course {"id": "sep-test", "subject": "english", "grade": 4, "title": "test"}
+@unit u1 | order: 10 | title: Separators
+inv:
+  1.1.1 one
+@lesson u1l1 | Separators
+t1 tell: [[انْظُرْ|انْظُرِي]] | cv: 1.1.1
+  نَصٌّ فِيهِ he / she حَرْفِيًّا.
+z1 mc: Who is [[he|she]]? | his father / his mother / [[his|her]] sister | ins: [[اسْتَمِعْ|اسْتَمِعِي]]، ثُمَّ [[اخْتَرْ|اخْتَارِي]] | br: he / she لَيْسَتْ خِيَارًا هُنَا. | cv: 1.1.1
+z2 me: My name is {name} and I'm {nine/ten} years old. | x: have / has | given: 3 | ex: " نَبْنِي الْجُمْلَةَ." | cv: 1.1.1
+raw {"id": "z3", "type": "multiple_choice", "question": "Choose a | b", "options": ["he / she", "it"], "answer": 0, "covers": ["p1.1.1"]}

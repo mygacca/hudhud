@@ -1,0 +1,117 @@
+# english-g5s · u15 Houses
+
+@gloss
+home | الْبَيْتُ، الْمَسْكَنُ | -
+big | كَبِيرٌ | -
+small | صَغِيرٌ | -
+wooden | خَشَبِيٌّ | -
+live | يَسْكُنُ | -
+more beautiful than | أَجْمَلُ مِنْ | -
+the most beautiful | الْأَجْمَلُ | -
+take | آخُذُ | -
+rain | الْمَطَرُ | -
+prefer | أُفَضِّلُ | -
+floors/storeys | طَوَابِقُ | -
+excited | مُتَحَمِّسٌ | -
+next month | الشَّهْرَ الْقَادِمَ | -
+this month | هَذَا الشَّهْرَ | -
+move | نَنْتَقِلُ | -
+higher | أَعْلَى | -
+cooler | أَبْرَدُ، أَلْطَفُ | -
+modern | عَصْرِيٌّ | -
+comfortable | مُرِيحٌ | -
+cozier/coziest | أَدْفَأُ وَأَكْثَرُ رَاحَةً | -
+older | أَقْدَمُ | -
+almost falling | يَكَادُ يَسْقُطُ | -
+any more | بَعْدَ الْآنَ | -
+ready | جَاهِزٌ | -
+yet | بَعْدُ | -
+stay | نُقِيمُ | -
+country | الرِّيفُ | -
+biggest | الْأَكْبَرُ | -
+most expensive | الْأَغْلَى | -
+city | الْمَدِينَةُ | -
+village | الْقَرْيَةُ | -
+smaller | أَصْغَرُ | -
+
+@dict
+Which home is it? => أَيُّ مَسْكَنٍ هُوَ؟
+This is a big ___. => هَذِهِ ___ كَبِيرَةٌ.
+This is a big villa. => هَذِهِ فِيلَّا كَبِيرَةٌ.
+A small wooden home is a ___. => الْبَيْتُ الْخَشَبِيُّ الصَّغِيرُ اسْمُهُ ___.
+A small wooden home is a cottage. => الْبَيْتُ الْخَشَبِيُّ الصَّغِيرُ اسْمُهُ كُوخٌ.
+We live in a ___. => نَسْكُنُ فِي ___.
+We live in a flat. => نَسْكُنُ فِي شِقَّةٍ.
+This house is more beautiful than this cottage. => هَذَا الْمَنْزِلُ أَجْمَلُ مِنْ هَذَا الْكُوخِ.
+This villa is the most beautiful. => هَذِهِ الْفِيلَّا هِيَ الْأَجْمَلُ.
+I take my ___ in the rain. => آخُذُ ___ مَعِي فِي الْمَطَرِ.
+I take my umbrella in the rain. => آخُذُ مِظَلَّتِي مَعِي فِي الْمَطَرِ.
+Dear Noah, How are you? => عَزِيزِي نُوح، كَيْفَ حَالُكَ؟
+I'm so excited because next month we're going to move to our new flat in a skyscraper. => أَنَا مُتَحَمِّسٌ جِدًّا، لِأَنَّنَا سَنَنْتَقِلُ الشَّهْرَ الْقَادِمَ إِلَى شِقَّتِنَا الْجَدِيدَةِ فِي نَاطِحَةِ سَحَابٍ.
+The new flat is higher and cooler than our house. It is also more modern and more comfortable. => الشِّقَّةُ الْجَدِيدَةُ أَعْلَى وَأَبْرَدُ مِنْ بَيْتِنَا، وَهِيَ أَيْضًا أَكْثَرُ عَصْرِيَّةً وَأَكْثَرُ رَاحَةً.
+Our old house has two storeys. It is cozier, but it is much older. It is almost falling, so we can't live in it any more. => بَيْتُنَا الْقَدِيمُ فِيهِ طَابِقَانِ. إِنَّهُ أَدْفَأُ، لَكِنَّهُ أَقْدَمُ بِكَثِيرٍ، وَيَكَادُ يَسْقُطُ، لِذَلِكَ لَا نَسْتَطِيعُ أَنْ نَسْكُنَ فِيهِ بَعْدَ الْآنَ.
+Because the flat is not ready yet, this month we are going to stay at my grandfather's villa in the country. => وَلِأَنَّ الشِّقَّةَ لَيْسَتْ جَاهِزَةً بَعْدُ، سَنُقِيمُ هَذَا الشَّهْرَ فِي فِيلَّا جَدِّي فِي الرِّيفِ.
+The villa is the biggest and the most expensive. Tell me about your house. Leo => الْفِيلَّا هِيَ الْأَكْبَرُ وَالْأَغْلَى. حَدِّثْنِي عَنْ بَيْتِكَ. لِيُو
+Where do you prefer to live? => أَيْنَ [[تُفَضِّلُ|تُفَضِّلِينَ]] أَنْ [[تَسْكُنَ|تَسْكُنِي]]؟
+I prefer to live in a house. => أُفَضِّلُ أَنْ أَسْكُنَ فِي مَنْزِلٍ.
+Because it has two floors. => لِأَنَّ فِيهِ طَابِقَيْنِ.
+Why? => لِمَاذَا؟
+The new flat is higher and cooler than our house. => الشِّقَّةُ الْجَدِيدَةُ أَعْلَى وَأَبْرَدُ مِنْ بَيْتِنَا.
+The flat is in a high ___. => الشِّقَّةُ فِي ___ عَالِيَةٍ.
+The flat is in a high skyscraper. => الشِّقَّةُ فِي نَاطِحَةِ سَحَابٍ عَالِيَةٍ.
+It is also more modern and more comfortable. => وَهِيَ أَيْضًا أَكْثَرُ عَصْرِيَّةً وَأَكْثَرُ رَاحَةً.
+The new ___ is more comfortable than the house. => ___ الْجَدِيدَةُ أَكْثَرُ رَاحَةً مِنَ الْبَيْتِ.
+The new flat is more comfortable than the house. => الشِّقَّةُ الْجَدِيدَةُ أَكْثَرُ رَاحَةً مِنَ الْبَيْتِ.
+This month we are going to stay at my grandfather's villa in the country. => سَنُقِيمُ هَذَا الشَّهْرَ فِي فِيلَّا جَدِّي فِي الرِّيفِ.
+Leo's family are going to move to the new flat this month. => سَتَنْتَقِلُ أُسْرَةُ لِيُو إِلَى الشِّقَّةِ الْجَدِيدَةِ هَذَا الشَّهْرَ.
+Leo's family are going to move to the new flat next month. => سَتَنْتَقِلُ أُسْرَةُ لِيُو إِلَى الشِّقَّةِ الْجَدِيدَةِ الشَّهْرَ الْقَادِمَ.
+They are going to live in a skyscraper. => سَيَسْكُنُونَ فِي نَاطِحَةِ سَحَابٍ.
+Their old house is more comfortable than the new flat. => بَيْتُهُمُ الْقَدِيمُ أَكْثَرُ رَاحَةً مِنَ الشِّقَّةِ الْجَدِيدَةِ.
+The new flat is more comfortable than the old house. => الشِّقَّةُ الْجَدِيدَةُ أَكْثَرُ رَاحَةً مِنَ الْبَيْتِ الْقَدِيمِ.
+Our old house has two storeys. => بَيْتُنَا الْقَدِيمُ فِيهِ طَابِقَانِ.
+It is cozier, but it is much older. => إِنَّهُ أَدْفَأُ، لَكِنَّهُ أَقْدَمُ بِكَثِيرٍ.
+It is almost falling, so we can't live in it any more. => وَيَكَادُ يَسْقُطُ، لِذَلِكَ لَا نَسْتَطِيعُ أَنْ نَسْكُنَ فِيهِ بَعْدَ الْآنَ.
+His grandfather's villa is very old and it is falling. => فِيلَّا جَدِّهِ قَدِيمَةٌ جِدًّا، وَتَكَادُ تَسْقُطُ.
+The old house is almost falling, not the villa. => الْبَيْتُ الْقَدِيمُ هُوَ الَّذِي يَكَادُ يَسْقُطُ، لَا الْفِيلَّا.
+The villa is the biggest and the most expensive. => الْفِيلَّا هِيَ الْأَكْبَرُ وَالْأَغْلَى.
+Where are they going to stay this month? => أَيْنَ سَيُقِيمُونَ هَذَا الشَّهْرَ؟
+at the grandfather's villa => فِي فِيلَّا الْجَدِّ
+A house is ___ than a villa. => الْمَنْزِلُ أَصْغَرُ مِنَ الْفِيلَّا.
+A house is smaller than a villa. => الْمَنْزِلُ أَصْغَرُ مِنَ الْفِيلَّا.
+The villa is the ___. => الْفِيلَّا هِيَ الْأَغْلَى.
+The villa is the most expensive. => الْفِيلَّا هِيَ الْأَغْلَى.
+This house is more beautiful than that one. => هَذَا الْمَنْزِلُ أَجْمَلُ مِنْ ذَلِكَ.
+The villa is the biggest. => الْفِيلَّا هِيَ الْأَكْبَرُ.
+My flat is the coziest => شِقَّتِي هِيَ الْأَدْفَأُ.
+The villa is the biggest of all the houses. => الْفِيلَّا هِيَ الْأَكْبَرُ بَيْنَ كُلِّ الْبُيُوتِ.
+My flat is the coziest home. => شِقَّتِي هِيَ أَدْفَأُ مَسْكَنٍ.
+Houses in the city are ___ than houses in the country. => الْبُيُوتُ فِي الْمَدِينَةِ أَغْلَى مِنَ الْبُيُوتِ فِي الرِّيفِ.
+Houses in the city are more expensive than houses in the country. => الْبُيُوتُ فِي الْمَدِينَةِ أَغْلَى مِنَ الْبُيُوتِ فِي الرِّيفِ.
+Majed's cottage is ___ than the home in the village. => كُوخُ مَاجِد أَكْثَرُ رَاحَةً مِنَ الْبَيْتِ فِي الْقَرْيَةِ.
+Majed's cottage is more comfortable than the home in the village. => كُوخُ مَاجِد أَكْثَرُ رَاحَةً مِنَ الْبَيْتِ فِي الْقَرْيَةِ.
+My new house is cozier than the old one. => بَيْتِي الْجَدِيدُ أَدْفَأُ مِنَ الْقَدِيمِ.
+Mary's flat is ___ than the flat in the city. => شِقَّةُ مَارِي أَجْمَلُ مِنَ الشِّقَّةِ فِي الْمَدِينَةِ.
+Mary's flat is more beautiful than the flat in the city. => شِقَّةُ مَارِي أَجْمَلُ مِنَ الشِّقَّةِ فِي الْمَدِينَةِ.
+Tell me about your house. => حَدِّثْنِي عَنْ بَيْتِكَ.
+Our old house is cozier than the new flat. => بَيْتُنَا الْقَدِيمُ أَدْفَأُ مِنَ الشِّقَّةِ الْجَدِيدَةِ.
+
+@lesson u15l1
+@tell t2 u15lt/k2
+text: لِنُقَارِنَ بَيْنَ شَيْئَيْنِ نَقُولُ: more beautiful than، أَيْ «أَجْمَلُ مِنْ». وَلِنَخْتَارَ الْأَفْضَلَ بَيْنَ أَشْيَاءَ كَثِيرَةٍ نَقُولُ: the most beautiful، أَيْ «الْأَجْمَلُ».
+
+@lesson u15l2
+@tell t4
+text: لِنَسْأَلَ عَنِ الْمَكَانِ الَّذِي يُفَضِّلُهُ صَدِيقُنَا نَقُولُ: Where do you prefer to live؟ أَيْ «أَيْنَ تُفَضِّلُ أَنْ تَسْكُنَ؟». وَنَسْأَلُ عَنِ السَّبَبِ بِـ Why، وَنُجِيبُ بِـ Because، أَيْ «لِأَنَّ».
++eg: Where do you prefer to live? => أَيْنَ [[تُفَضِّلُ|تُفَضِّلِينَ]] أَنْ [[تَسْكُنَ|تَسْكُنِي]]؟
++eg: Because it has two floors. => لِأَنَّ فِيهِ طَابِقَيْنِ.
+
+@lesson u15l3
+@tell t6 u15lt/k1
+text: لِلْمُقَارَنَةِ بَيْنَ شَيْئَيْنِ: الصِّفَةُ الْقَصِيرَةُ نُضِيفُ إِلَيْهَا er ثُمَّ than، وَالطَّوِيلَةُ نَضَعُ قَبْلَهَا more. وَلِلْأَفْضَلِ بَيْنَ أَشْيَاءَ كَثِيرَةٍ: نَقُولُ the ثُمَّ نُضِيفُ est إِلَى الْقَصِيرَةِ، أَوْ نَضَعُ most قَبْلَ الطَّوِيلَةِ.
+set: small => smaller than ← أَصْغَرُ مِنْ
+set: beautiful => more beautiful than ← أَجْمَلُ مِنْ
+set: big => the biggest ← الْأَكْبَرُ
+set: expensive => the most expensive ← الْأَغْلَى
+set: cozy => the coziest ← الْأَدْفَأُ
++eg: Our old house is **cozier** than the new flat. => بَيْتُنَا الْقَدِيمُ أَدْفَأُ مِنَ الشِّقَّةِ الْجَدِيدَةِ.
++eg: The villa is **the biggest**. => الْفِيلَّا هِيَ الْأَكْبَرُ.

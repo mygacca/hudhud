@@ -1,0 +1,105 @@
+# english-g5s · u20 Farming
+
+@gloss
+bees/bee | النَّحْلُ | -
+sip | يَمْتَصُّ | -
+in order to | لِكَيْ | -
+make/makes | يَصْنَعُ | -
+sweet food | طَعَامٌ حُلْوٌ | -
+need | أَحْتَاجُ | -
+paper | الْوَرَقُ | -
+important | مُهِمٌّ | -
+almost everything | كُلُّ شَيْءٍ تَقْرِيبًا | -
+comes from | يَأْتِي مِنْ | -
+one place | مَكَانٌ وَاحِدٌ | -
+strong | قَوِيٌّ | -
+food system | نِظَامُ الْغِذَاءِ | -
+produce | يُنْتِجُ | -
+products | الْمُنْتَجَاتُ | -
+main types | أَنْوَاعٌ رَئِيسِيَّةٌ | -
+plant | يَزْرَعُ | -
+grow | يُنْبِتُ، يَزْرَعُ | -
+raise | يُرَبِّي | -
+cows | الْأَبْقَارُ | -
+chickens | الدَّجَاجُ | -
+sheep | الْغَنَمُ | -
+both | كِلَا | -
+families | الْعَائِلَاتُ | -
+sell | يَبِيعُ | -
+business | التِّجَارَةُ | -
+good at | مَاهِرٌ فِي | -
+elephants | الْفِيَلَةُ | -
+lions | الْأُسُودُ | -
+keep | يُرَبِّي، يَحْتَفِظُ بِـ | -
+people | النَّاسُ | -
+swim | يَسْبَحُ | -
+fly | يَطِيرُ | -
+search/find | يَبْحَثُ، يَجِدُ | -
+ants | النَّمْلُ | -
+work together | يَعْمَلُ مَعًا | -
+collect | يَجْمَعُ | -
+dig holes | يَحْفِرُ حُفَرًا | -
+lives | تَسْكُنُ | -
+travels | تُسَافِرُ | -
+every month | كُلَّ شَهْرٍ | -
+
+@dict
+Bees sip nectar in order to make honey. => يَمْتَصُّ النَّحْلُ الرَّحِيقَ لِيَصْنَعَ الْعَسَلَ.
+Bees make honey. => يَصْنَعُ النَّحْلُ الْعَسَلَ.
+Bees make honey from ... => يَصْنَعُ النَّحْلُ الْعَسَلَ مِنْ …
+nectar => الرَّحِيقِ
+Bees make ___. => يَصْنَعُ النَّحْلُ ___.
+The sweet food that bees make is ... => الطَّعَامُ الْحُلْوُ الَّذِي يَصْنَعُهُ النَّحْلُ هُوَ …
+honey => الْعَسَلُ
+Bees sip ___. => يَمْتَصُّ النَّحْلُ ___.
+Bees sip nectar. => يَمْتَصُّ النَّحْلُ الرَّحِيقَ.
+I need a ___ of paper. => أَحْتَاجُ إِلَى ___ مِنَ الْوَرَقِ.
+I need a sheet of paper. => أَحْتَاجُ إِلَى وَرَقَةٍ.
+I ___ books. => أَنَا ___ الْكُتُبَ.
+I read books. => أَقْرَأُ الْكُتُبَ.
+Farming is very important because almost everything we need to live comes from one place, a farm! => الزِّرَاعَةُ مُهِمَّةٌ جِدًّا، لِأَنَّ كُلَّ شَيْءٍ تَقْرِيبًا نَحْتَاجُهُ لِنَعِيشَ يَأْتِي مِنْ مَكَانٍ وَاحِدٍ: الْمَزْرَعَةِ!
+Farmers help society to have a strong food system and produce different products. => يُسَاعِدُ الْمُزَارِعُونَ الْمُجْتَمَعَ عَلَى أَنْ يَكُونَ لَهُ نِظَامُ غِذَاءٍ قَوِيٌّ، وَيُنْتِجُونَ مُنْتَجَاتٍ مُخْتَلِفَةً.
+There are two main types of farming: crops and animals. => هُنَاكَ نَوْعَانِ رَئِيسِيَّانِ مِنَ الزِّرَاعَةِ: الْمَحَاصِيلُ وَالْحَيَوَانَاتُ.
+Some farmers plant seeds in order to grow crops for food, while others raise animals like cows, chickens and sheep. => بَعْضُ الْمُزَارِعِينَ يَزْرَعُونَ الْبُذُورَ لِيُنْبِتُوا مَحَاصِيلَ لِلطَّعَامِ، بَيْنَمَا يُرَبِّي آخَرُونَ حَيَوَانَاتٍ مِثْلَ الْأَبْقَارِ وَالدَّجَاجِ وَالْغَنَمِ.
+Some farms have both crops and animals in order to use them for food and making things. => وَفِي بَعْضِ الْمَزَارِعِ مَحَاصِيلُ وَحَيَوَانَاتٌ مَعًا، لِتُسْتَعْمَلَ لِلطَّعَامِ وَلِصُنْعِ الْأَشْيَاءِ.
+Many families can live on a farm. They produce and sell us the food we need. Farmers today need to be good at farming and business. => تَسْتَطِيعُ عَائِلَاتٌ كَثِيرَةٌ أَنْ تَعِيشَ فِي مَزْرَعَةٍ، فَهُمْ يُنْتِجُونَ الطَّعَامَ الَّذِي نَحْتَاجُهُ وَيَبِيعُونَهُ لَنَا. وَيَحْتَاجُ الْمُزَارِعُونَ الْيَوْمَ أَنْ يَكُونُوا مَاهِرِينَ فِي الزِّرَاعَةِ وَالتِّجَارَةِ.
+Where does our food come from? => مِنْ أَيْنَ يَأْتِي طَعَامُنَا؟
+a farm => الْمَزْرَعَةُ
+We can get almost everything we need from a farm. => نَسْتَطِيعُ أَنْ نَحْصُلَ عَلَى كُلِّ مَا نَحْتَاجُهُ تَقْرِيبًا مِنَ الْمَزْرَعَةِ.
+Farmers keep animals like elephants and lions. => يُرَبِّي الْمُزَارِعُونَ حَيَوَانَاتٍ مِثْلَ الْفِيَلَةِ وَالْأُسُودِ.
+Farmers raise animals like cows, chickens and sheep. => يُرَبِّي الْمُزَارِعُونَ حَيَوَانَاتٍ مِثْلَ الْأَبْقَارِ وَالدَّجَاجِ وَالْغَنَمِ.
+They produce and sell us the food we need. => يُنْتِجُونَ الطَّعَامَ الَّذِي نَحْتَاجُهُ وَيَبِيعُونَهُ لَنَا.
+Farmers today need to be good at farming and business. => يَحْتَاجُ الْمُزَارِعُونَ الْيَوْمَ أَنْ يَكُونُوا مَاهِرِينَ فِي الزِّرَاعَةِ وَالتِّجَارَةِ.
+Farmers don't need to know about business. => لَا يَحْتَاجُ الْمُزَارِعُونَ أَنْ يَعْرِفُوا شَيْئًا عَنِ التِّجَارَةِ.
+Crops and animals are types of ... => الْمَحَاصِيلُ وَالْحَيَوَانَاتُ أَنْوَاعٌ مِنَ …
+farming => الزِّرَاعَةِ
+Farmers plant seeds in order to grow crops. => يَزْرَعُ الْمُزَارِعُونَ الْبُذُورَ لِيُنْبِتُوا الْمَحَاصِيلَ.
+Some farms have both crops and animals. => فِي بَعْضِ الْمَزَارِعِ مَحَاصِيلُ وَحَيَوَانَاتٌ مَعًا.
+Farmers help society to have a strong food system. => يُسَاعِدُ الْمُزَارِعُونَ الْمُجْتَمَعَ عَلَى أَنْ يَكُونَ لَهُ نِظَامُ غِذَاءٍ قَوِيٌّ.
+There are two main types of farming. => هُنَاكَ نَوْعَانِ رَئِيسِيَّانِ مِنَ الزِّرَاعَةِ.
+Farmers need to be good at farming => يَحْتَاجُ الْمُزَارِعُونَ أَنْ يَكُونُوا مَاهِرِينَ فِي الزِّرَاعَةِ.
+Bees sip nectar ___ make honey. => يَمْتَصُّ النَّحْلُ الرَّحِيقَ لِيَصْنَعَ الْعَسَلَ.
+People go to the sea to swim. => يَذْهَبُ النَّاسُ إِلَى الْبَحْرِ لِيَسْبَحُوا.
+Plants need water to live => تَحْتَاجُ النَّبَاتَاتُ إِلَى الْمَاءِ لِتَعِيشَ.
+Bees fly to find flowers => يَطِيرُ النَّحْلُ لِيَجِدَ الْأَزْهَارَ.
+Ants work together to collect food => يَعْمَلُ النَّمْلُ مَعًا لِيَجْمَعَ الطَّعَامَ.
+Farmers dig holes to put the seeds => يَحْفِرُ الْمُزَارِعُونَ حُفَرًا لِيَضَعُوا فِيهَا الْبُذُورَ.
+Sana lives in Damascus. => سَنَاء تَسْكُنُ فِي دِمَشْقَ.
+Maha travels to Aleppo every month. => مَهَا تُسَافِرُ إِلَى حَلَبَ كُلَّ شَهْرٍ.
+Lubna works in London. => لُبْنَى تَعْمَلُ فِي لَنْدَن.
+Majed is a teacher from Syria. => مَاجِد مُعَلِّمٌ مِنْ سُورِيَةَ.
+Many families can live on a farm. => تَسْتَطِيعُ عَائِلَاتٌ كَثِيرَةٌ أَنْ تَعِيشَ فِي مَزْرَعَةٍ.
+
+@lesson u20l2
+@q g2
+i: الْمَعَانِي: «أَرْضٌ لِلْمَحَاصِيلِ» · «يَزْرَعُ الْمَحَاصِيلَ» · «زِرَاعَةُ الْمَحَاصِيلِ»
+
+@lesson u20l3
+@tell t5 u20lt/k1
+text: لِنَذْكُرَ سَبَبَ الْفِعْلِ وَغَرَضَهُ نَقُولُ in order to أَوْ to وَحْدَهَا، وَمَعْنَاهُمَا «لِكَيْ». وَبَعْدَهُمَا الْفِعْلُ كَمَا هُوَ، بِلَا زِيَادَةٍ.
++eg: Bees sip nectar **in order to** make honey. => يَمْتَصُّ النَّحْلُ الرَّحِيقَ لِيَصْنَعَ الْعَسَلَ.
++eg: People go to the sea **to** swim. => يَذْهَبُ النَّاسُ إِلَى الْبَحْرِ لِيَسْبَحُوا.
+@q q31
+i: مَعْنَاهَا: «يَطِيرُ النَّحْلُ بَعِيدًا لِكَيْ ___ الْأَزْهَارَ». [[اخْتَرْ|اخْتَارِي]]: search = يَبْحَثَ عَنِ، find = يَجِدَ
+@q q30
+i: مَعْنَاهَا: «نُرَبِّي النَّحْلَ لِكَيْ ___ الْعَسَلَ». [[اخْتَرْ|اخْتَارِي]]: make = نَصْنَعَ، get = نَحْصُلَ عَلَى

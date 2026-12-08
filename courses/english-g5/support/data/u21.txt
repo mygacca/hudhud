@@ -1,0 +1,110 @@
+# english-g5s · u21 At the Airport
+
+@gloss
+fly | نُسَافِرُ بِالطَّائِرَةِ | -
+go through | نَمُرُّ عَبْرَ | -
+security | التَّفْتِيشُ الْأَمْنِيُّ | -
+wait | نَنْتَظِرُ | -
+until | حَتَّى | -
+flight time | مَوْعِدُ الرِّحْلَةِ | -
+weigh | نَزِنُ | -
+gate number | رَقْمُ الْبَوَّابَةِ | -
+airline tickets | تَذَاكِرُ الطَّيَرَانِ | -
+ticket office | مَكْتَبُ التَّذَاكِرِ | -
+last week | الْأُسْبُوعَ الْمَاضِيَ | -
+somebody/someone | شَخْصٌ مَا | -
+anybody/anyone | أَيُّ شَخْصٍ | -
+everybody | كُلُّ النَّاسِ | -
+nobody/no one | لَا أَحَدَ | -
+somewhere | مَكَانٌ مَا | -
+looking for | يَبْحَثُ عَنْ | -
+something | شَيْءٌ مَا | -
+asked | سَأَلَ | -
+looked at | نَظَرَ إِلَى | -
+said anything | قَالَ شَيْئًا | -
+told | أَخْبَرَ | -
+airport hall | قَاعَةُ الْمَطَارِ | -
+came back | عَادَ | -
+felt | شَعَرْتُ | -
+before | قَبْلَ أَنْ | -
+desk | الْمَكْتَبُ | -
+answered | أَجَابَ | -
+at first | فِي الْبِدَايَةِ | -
+could | اسْتَطَاعَ | -
+travel | يُسَافِرُ | -
+cancelled | أُلْغِيَتْ | -
+took | أَخَذَ | -
+plane | الطَّائِرَةُ | -
+passports | جَوَازَاتُ السَّفَرِ | -
+seat belt | حِزَامُ الْأَمَانِ | -
+safety | السَّلَامَةُ | -
+
+@dict
+We go to the ___ to fly. => نَذْهَبُ إِلَى ___ لِنُسَافِرَ بِالطَّائِرَةِ.
+We go to the airport to fly. => نَذْهَبُ إِلَى الْمَطَارِ لِنُسَافِرَ بِالطَّائِرَةِ.
+We go through the ___ at security. => نَمُرُّ عَبْرَ ___ عِنْدَ التَّفْتِيشِ.
+We go through the scanner at security. => نَمُرُّ عَبْرَ جِهَازِ الْفَحْصِ عِنْدَ التَّفْتِيشِ.
+We wait at the departure hall until the flight time. => نَنْتَظِرُ فِي قَاعَةِ الْمُغَادَرَةِ حَتَّى مَوْعِدِ الرِّحْلَةِ.
+We weigh our luggage on the scale => نَزِنُ أَمْتِعَتَنَا عَلَى الْمِيزَانِ.
+We can see our gate number on the information board. => نَسْتَطِيعُ أَنْ نَرَى رَقْمَ بَوَّابَتِنَا عَلَى لَوْحَةِ الْمَعْلُومَاتِ.
+Where can we buy the airline tickets? => أَيْنَ نَسْتَطِيعُ أَنْ نَشْتَرِيَ تَذَاكِرَ الطَّيَرَانِ؟
+At the ticket office. => فِي مَكْتَبِ التَّذَاكِرِ.
+Where can we see the gate number? => أَيْنَ نَسْتَطِيعُ أَنْ نَرَى رَقْمَ الْبَوَّابَةِ؟
+On the information board. => عَلَى لَوْحَةِ الْمَعْلُومَاتِ.
+Last week, my family and I were at the airport. => فِي الْأُسْبُوعِ الْمَاضِي كُنْتُ أَنَا وَأُسْرَتِي فِي الْمَطَارِ.
+We were at the check-in when somebody was looking for something. => كُنَّا عِنْدَ مَكْتَبِ التَّسْجِيلِ عِنْدَمَا كَانَ شَخْصٌ مَا يَبْحَثُ عَنْ شَيْءٍ.
+He asked, "Did anybody see my bag?" Everybody looked at him, but no one said anything. => سَأَلَ: «هَلْ رَأَى أَحَدٌ حَقِيبَتِي؟» فَنَظَرَ إِلَيْهِ الْجَمِيعُ، لَكِنْ لَمْ يَقُلْ أَحَدٌ شَيْئًا.
+Then, I told him that I saw a bag at the airport hall. => ثُمَّ أَخْبَرْتُهُ أَنَّنِي رَأَيْتُ حَقِيبَةً فِي قَاعَةِ الْمَطَارِ.
+He ran quickly. Later, he came back with a big black bag. => فَرَكَضَ بِسُرْعَةٍ، وَبَعْدَ قَلِيلٍ عَادَ وَمَعَهُ حَقِيبَةٌ سَوْدَاءُ كَبِيرَةٌ.
+I felt happy because I helped someone to find what he lost. => شَعَرْتُ بِالسَّعَادَةِ لِأَنَّنِي سَاعَدْتُ شَخْصًا عَلَى أَنْ يَجِدَ مَا أَضَاعَهُ.
+We buy airline tickets before we fly. => نَشْتَرِي تَذَاكِرَ الطَّيَرَانِ قَبْلَ أَنْ نُسَافِرَ.
+I helped someone to find what he lost. => سَاعَدْتُ شَخْصًا عَلَى أَنْ يَجِدَ مَا أَضَاعَهُ.
+Someone lost something. => أَضَاعَ شَخْصٌ مَا شَيْئًا.
+The family was at the ... desk. => كَانَتِ الْأُسْرَةُ عِنْدَ مَكْتَبِ …
+check-in => التَّسْجِيلِ
+He asked, "Did anybody see my bag? => سَأَلَ: «هَلْ رَأَى أَحَدٌ حَقِيبَتِي؟»
+" => -
+... lost his bag. => … أَضَاعَ حَقِيبَتَهُ.
+Somebody => شَخْصٌ مَا
+Somebody ___ his bag. => شَخْصٌ مَا ___ حَقِيبَتَهُ.
+Somebody lost his bag. => أَضَاعَ شَخْصٌ مَا حَقِيبَتَهُ.
+My family and I were at the airport. => كُنْتُ أَنَا وَأُسْرَتِي فِي الْمَطَارِ.
+Did anybody see my bag? => هَلْ رَأَى أَحَدٌ حَقِيبَتِي؟
+" Everybody looked at him, but no one said anything. => فَنَظَرَ إِلَيْهِ الْجَمِيعُ، لَكِنْ لَمْ يَقُلْ أَحَدٌ شَيْئًا.
+When the man asked about his bag, ... answered at first. => عِنْدَمَا سَأَلَ الرَّجُلُ عَنْ حَقِيبَتِهِ … أَجَابَ فِي الْبِدَايَةِ.
+No one said anything at first. => لَمْ يَقُلْ أَحَدٌ شَيْئًا فِي الْبِدَايَةِ.
+I saw a bag at the airport hall => رَأَيْتُ حَقِيبَةً فِي قَاعَةِ الْمَطَارِ.
+He ran quickly. => رَكَضَ بِسُرْعَةٍ.
+He ran slowly. => رَكَضَ بِبُطْءٍ.
+Later, he came back with a big black bag. => وَبَعْدَ قَلِيلٍ عَادَ وَمَعَهُ حَقِيبَةٌ سَوْدَاءُ كَبِيرَةٌ.
+He came back with a bag. => عَادَ وَمَعَهُ حَقِيبَةٌ.
+I felt sad because I helped the man. => شَعَرْتُ بِالْحُزْنِ لِأَنَّنِي سَاعَدْتُ الرَّجُلَ.
+I felt happy because I helped someone. => شَعَرْتُ بِالسَّعَادَةِ لِأَنَّنِي سَاعَدْتُ شَخْصًا.
+___ lost his bag at the airport. => ___ أَضَاعَ حَقِيبَتَهُ فِي الْمَطَارِ.
+Somebody lost his bag at the airport. => شَخْصٌ مَا أَضَاعَ حَقِيبَتَهُ فِي الْمَطَارِ.
+Did you see ___ looking for his bag? => هَلْ [[رَأَيْتَ|رَأَيْتِ]] ___ يَبْحَثُ عَنْ حَقِيبَتِهِ؟
+anyone => أَيَّ شَخْصٍ
+___ should wait at gate number 7. => ___ يَنْبَغِي أَنْ يَنْتَظِرَ عِنْدَ الْبَوَّابَةِ رَقْمِ ٧.
+Everybody => الْجَمِيعُ
+___ could travel. The flight was cancelled. => ___ اسْتَطَاعَ أَنْ يُسَافِرَ. أُلْغِيَتِ الرِّحْلَةُ.
+Nobody could travel. The flight was cancelled. => لَمْ يَسْتَطِعْ أَحَدٌ أَنْ يُسَافِرَ، فَقَدْ أُلْغِيَتِ الرِّحْلَةُ.
+Nobody => لَا أَحَدَ
+Everybody was at the airport at 6 o'clock. => كَانَ الْجَمِيعُ فِي الْمَطَارِ فِي السَّاعَةِ السَّادِسَةِ.
+He lives somewhere in Damascus. => يَسْكُنُ فِي مَكَانٍ مَا فِي دِمَشْقَ.
+Nobody took the luggage. => لَمْ يَأْخُذْ أَحَدٌ الْأَمْتِعَةَ.
+Did anybody see the plane's gate number? => هَلْ رَأَى أَحَدٌ رَقْمَ بَوَّابَةِ الطَّائِرَةِ؟
+We have to buy the airline tickets => يَجِبُ أَنْ نَشْتَرِيَ تَذَاكِرَ الطَّيَرَانِ.
+We check our passports at the check-in => نَفْحَصُ جَوَازَاتِ سَفَرِنَا عِنْدَ مَكْتَبِ التَّسْجِيلِ.
+You weigh your luggage on the scale => [[تَزِنُ|تَزِنِينَ]] أَمْتِعَتَكَ عَلَى الْمِيزَانِ.
+We go through the scanner at the airport security => نَمُرُّ عَبْرَ جِهَازِ الْفَحْصِ عِنْدَ تَفْتِيشِ الْمَطَارِ.
+I buy the airline tickets. => أَشْتَرِي تَذَاكِرَ الطَّيَرَانِ.
+I weigh my luggage on the scale. => أَزِنُ أَمْتِعَتِي عَلَى الْمِيزَانِ.
+I go through a gate to the plane. => أَمُرُّ عَبْرَ بَوَّابَةٍ إِلَى الطَّائِرَةِ.
+I put on the seat belt for my safety. => أَرْبُطُ حِزَامَ الْأَمَانِ مِنْ أَجْلِ سَلَامَتِي.
+Somebody bought the airline tickets. => اشْتَرَى شَخْصٌ مَا تَذَاكِرَ الطَّيَرَانِ.
+
+@lesson u21l3
+@tell t5 u21lt/k1
+text: نَصْنَعُ كَلِمَاتٍ جَدِيدَةً بِجَمْعِ كَلِمَتَيْنِ: some (بَعْضُ) وَ any (أَيُّ) وَ no (لَا) وَ every (كُلُّ)، مَعَ body أَوْ one لِلشَّخْصِ، وَمَعَ where لِلْمَكَانِ. وَنَسْتَعْمِلُ any فِي السُّؤَالِ.
++eg: **Somebody** bought the airline tickets. => اشْتَرَى شَخْصٌ مَا تَذَاكِرَ الطَّيَرَانِ.
++eg: **Nobody** took the luggage. => لَمْ يَأْخُذْ أَحَدٌ الْأَمْتِعَةَ.

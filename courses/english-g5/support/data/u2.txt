@@ -1,0 +1,128 @@
+# english-g5s · u2 My Family
+
+@gloss
+tell me about | [[حَدِّثْنِي|حَدِّثِينِي]] عَنْ | -
+family | الْأُسْرَةُ | -
+how many | كَمْ عَدَدُ | -
+have you got | هَلْ عِنْدَكَ | -
+come from | أَنَا مِنْ (أُسْرَةٍ) | -
+small | صَغِيرَةٌ | -
+big | كَبِيرَةٌ | -
+only child | الطِّفْلُ الْوَحِيدُ | -
+vowel sound | صَوْتُ الْحَرْفِ الْمُتَحَرِّكِ | -
+same | نَفْسُ | -
+introduce | يُقَدِّمُ، يُعَرِّفُ بِـ | -
+lovely | جَمِيلَةٌ، مَحْبُوبَةٌ | -
+quite | إِلَى حَدٍّ مَا | -
+happy | سُعَدَاءُ | -
+kind | لَطِيفَةٌ | -
+funny | مَرِحٌ | -
+person | شَخْصٌ | -
+parents | الْوَالِدَانِ | -
+baby | الصَّغِيرَةُ (الرَّضِيعَةُ) | -
+only | فَقَطْ | -
+pets | حَيَوَانَاتٌ أَلِيفَةٌ | -
+called | اسْمُهُ | -
+favourite | الْمُفَضَّلُ | -
+tall | طَوِيلٌ | -
+hair | الشَّعْرُ | -
+grandparents | الْجَدَّانِ | -
+forget | أَنْسَى | -
+house | الْبَيْتُ | -
+women | النِّسَاءُ | -
+bags | الْحَقَائِبُ | -
+made of | مَصْنُوعَةٌ مِنْ | -
+leather | الْجِلْدُ | -
+shoes | الْأَحْذِيَةُ | -
+giraffes | الزَّرَافَاتُ | -
+necks | الْأَعْنَاقُ | -
+students | الطُّلَّابُ | -
+toys | الْأَلْعَابُ | -
+male | ذَكَرٌ | -
+female | أُنْثَى | -
+grandson | الْحَفِيدُ | -
+granddaughter | الْحَفِيدَةُ | -
+
+@dict
+Which word is it? => أَيُّ كَلِمَةٍ هِيَ؟
+My father's father is my ___. => أَبُو أَبِي هُوَ ___.
+My father's father is my grandfather. => أَبُو أَبِي هُوَ جَدِّي.
+He is Lara's uncle. => هُوَ عَمُّ لَارَا.
+How many brothers and sisters have you got? => كَمْ أَخًا وَأُخْتًا [[عِنْدَكَ|عِنْدَكِ]]؟
+I've got one brother. => عِنْدِي أَخٌ وَاحِدٌ.
+I come from a big family. => أَنَا مِنْ أُسْرَةٍ كَبِيرَةٍ.
+I am an only child. => أَنَا طِفْلٌ وَحِيدٌ، لَيْسَ عِنْدِي إِخْوَةٌ.
+Which word has the same vowel sound as "aunt"? => أَيُّ كَلِمَةٍ فِيهَا صَوْتُ الْحَرْفِ نَفْسُهُ الَّذِي فِي aunt؟
+father => الْأَبُ
+Hello! My name is John. I am ten years old and I am from Canada. => مَرْحَبًا! اسْمِي جُون. عُمْرِي عَشْرُ سَنَوَاتٍ، وَأَنَا مِنْ كَنَدَا.
+I am going to introduce my lovely family to you. It is quite big and we are very happy. => سَأُعَرِّفُكُمْ بِأُسْرَتِي الْجَمِيلَةِ. إِنَّهَا كَبِيرَةٌ نَوْعًا مَا، وَنَحْنُ سُعَدَاءُ جِدًّا.
+My mother's name is Liza and my father's name is Peter. My mother has got black hair and she is very kind. My father is tall and he is a very funny person. => اسْمُ أُمِّي لِيزَا، وَاسْمُ أَبِي بِيتَر. شَعْرُ أُمِّي أَسْوَدُ، وَهِيَ لَطِيفَةٌ جِدًّا. أَبِي طَوِيلٌ، وَهُوَ شَخْصٌ مَرِحٌ جِدًّا.
+My parents have got two children, my baby sister Laura and me. Laura is only one year old. => عِنْدَ وَالِدَيَّ طِفْلَانِ: أُخْتِي الصَّغِيرَةُ لَوْرَا وَأَنَا. عُمْرُ لَوْرَا سَنَةٌ وَاحِدَةٌ فَقَطْ.
+My father has got a sister. Her name is Olivia. She is my aunt. My mother has got a brother. His name is Richard. He is my uncle. => لِأَبِي أُخْتٌ اسْمُهَا أُولِيفْيَا، هِيَ عَمَّتِي. وَلِأُمِّي أَخٌ اسْمُهُ رِيتْشَارْد، هُوَ خَالِي.
+My grandparents are Kevin and Carla. We've got two pets, a cat called Lucy and a dog called Puppy. He is my favourite! => جَدِّي وَجَدَّتِي هُمَا كِيفِن وَكَارْلَا. عِنْدَنَا حَيَوَانَانِ أَلِيفَانِ: قِطَّةٌ اسْمُهَا لُوسِي، وَكَلْبٌ اسْمُهُ بَابِي. هُوَ الْمُفَضَّلُ عِنْدِي!
+My mother's name is Liza and my father's name is Peter. => اسْمُ أُمِّي لِيزَا، وَاسْمُ أَبِي بِيتَر.
+My father has got a sister. => لِأَبِي أُخْتٌ.
+Her name is Olivia. => اسْمُهَا أُولِيفْيَا.
+She is my aunt. => هِيَ عَمَّتِي.
+My mother has got a brother. => لِأُمِّي أَخٌ.
+His name is Richard. => اسْمُهُ رِيتْشَارْد.
+He is my uncle. => هُوَ خَالِي.
+John's mother is called ___. => أُمُّ جُون اسْمُهَا ___.
+John's mother is called Liza. => أُمُّ جُون اسْمُهَا لِيزَا.
+John's aunt is called ___. => عَمَّةُ جُون اسْمُهَا ___.
+John's aunt is called Olivia. => عَمَّةُ جُون اسْمُهَا أُولِيفْيَا.
+John's uncle is called ___. => خَالُ جُون اسْمُهُ ___.
+John's uncle is called Richard. => خَالُ جُون اسْمُهُ رِيتْشَارْد.
+My grandparents are Kevin and Carla. => جَدِّي وَجَدَّتِي هُمَا كِيفِن وَكَارْلَا.
+My father is tall and he is a very funny person. => أَبِي طَوِيلٌ، وَهُوَ شَخْصٌ مَرِحٌ جِدًّا.
+My father is tall and funny. => أَبِي طَوِيلٌ وَمَرِحٌ.
+My mother has got black hair and she is very kind. => شَعْرُ أُمِّي أَسْوَدُ، وَهِيَ لَطِيفَةٌ جِدًّا.
+My mother has got black hair. => شَعْرُ أُمِّي أَسْوَدُ.
+Carla is Kevin's wife. => كَارْلَا زَوْجَةُ كِيفِن.
+My parents have got two children, my baby sister Laura and me. => عِنْدَ وَالِدَيَّ طِفْلَانِ: أُخْتِي الصَّغِيرَةُ لَوْرَا وَأَنَا.
+Laura is Olivia's sister. => لَوْرَا أُخْتُ أُولِيفْيَا.
+Laura is John's sister, not Olivia's. => لَوْرَا أُخْتُ جُون، وَلَيْسَتْ أُخْتَ أُولِيفْيَا.
+Liza and Peter are John's parents. => لِيزَا وَبِيتَر هُمَا وَالِدَا جُون.
+Liza and Peter are John's mother and father. => لِيزَا وَبِيتَر هُمَا أُمُّ جُون وَأَبُوهُ.
+Richard is Laura's uncle. => رِيتْشَارْد خَالُ لَوْرَا.
+Richard is John's uncle, and Laura is John's sister, so he is her uncle too. => رِيتْشَارْد خَالُ جُون، وَلَوْرَا أُخْتُ جُون، فَهُوَ خَالُهَا أَيْضًا.
+We've got two pets, a cat called Lucy and a dog called Puppy. => عِنْدَنَا حَيَوَانَانِ أَلِيفَانِ: قِطَّةٌ اسْمُهَا لُوسِي، وَكَلْبٌ اسْمُهُ بَابِي.
+John's cat is called Puppy. => قِطَّةُ جُون اسْمُهَا بَابِي.
+John's cat is called Lucy, and his dog is called Puppy. => قِطَّةُ جُون اسْمُهَا لُوسِي، وَكَلْبُهُ اسْمُهُ بَابِي.
+I forget my books in my ___ house. => أَنْسَى كُتُبِي فِي بَيْتِ ___.
+I forget my books in my aunt's house. => أَنْسَى كُتُبِي فِي بَيْتِ عَمَّتِي.
+Choose the correct form. => ![[اخْتَرِ|اخْتَارِي]] الْجُمْلَةَ الْمَكْتُوبَةَ بِشَكْلٍ صَحِيحٍ.
+Women's bags are made of leather. => حَقَائِبُ النِّسَاءِ مَصْنُوعَةٌ مِنَ الْجِلْدِ.
+Hani's shoes are black. => حِذَاءُ هَانِي أَسْوَدُ.
+Giraffes' necks are very long. => أَعْنَاقُ الزَّرَافَاتِ طَوِيلَةٌ جِدًّا.
+She is Charles's mother. => هِيَ أُمُّ تْشَارْلْز.
+These are the students' books. => هَذِهِ كُتُبُ الطُّلَّابِ.
+Those are the children's toys. => تِلْكَ أَلْعَابُ الْأَطْفَالِ.
+My mother has got a brother => لِأُمِّي أَخٌ.
+male => ذَكَرٌ
+female => أُنْثَى
+Tell me about your family. => [[حَدِّثْنِي|حَدِّثِينِي]] عَنْ [[أُسْرَتِكَ|أُسْرَتِكِ]].
+I come from a small family. => أَنَا مِنْ أُسْرَةٍ صَغِيرَةٍ.
+I've got one brother and two sisters. => عِنْدِي أَخٌ وَاحِدٌ وَأُخْتَانِ.
+
+# ------------------------------------------------------------ lessons
+@lesson u2l1
+@tell t3 u2lt/k1
+text: لِلسُّؤَالِ عَنِ الْأُسْرَةِ نَقُولُ: Tell me about your family، وَمَعْنَاهَا «حَدِّثْنِي عَنْ أُسْرَتِكَ». وَلِلسُّؤَالِ عَنْ عَدَدِ الْإِخْوَةِ نَبْدَأُ بِـ How many، وَمَعْنَاهَا «كَمْ؟». وَفِي الْجَوَابِ نَقُولُ I've got، وَمَعْنَاهَا «عِنْدِي».
++eg: I come from a **big** family. => أَنَا مِنْ أُسْرَةٍ كَبِيرَةٍ.
+@q m1
+i: مَعْنَاهَا: «أَنَا مِنْ أُسْرَةٍ ___». [[اخْتَرْ|اخْتَارِي]] الْكَلِمَةَ الَّتِي تُنَاسِبُكَ: small = صَغِيرَةٍ، big = كَبِيرَةٍ
+
+@lesson u2l3
+@tell t7 u2lt/k2
+text: لِنَقُولَ «هَذَا الشَّيْءُ لِفُلَانٍ» نُضِيفُ إِلَى اسْمِهِ 's، مِثْلُ Lara's uncle وَمَعْنَاهَا «عَمُّ لَارَا». وَإِذَا كَانَ الِاسْمُ جَمْعًا آخِرُهُ s نُضِيفُ الْعَلَامَةَ ' وَحْدَهَا، مِثْلُ the students' books وَمَعْنَاهَا «كُتُبُ الطُّلَّابِ».
++eg: He is **Lara's** uncle. => هُوَ عَمُّ لَارَا.
++eg: Those are the **children's** toys. => تِلْكَ أَلْعَابُ الْأَطْفَالِ.
+@q q31
+i: (male = ذَكَرٌ · female = أُنْثَى)
+@q q32
+i: (male = ذَكَرٌ · female = أُنْثَى)
+@q m2
+i: مَعْنَاهَا: «اسْمُ أُمِّي …»، وَبَعْدَهَا يَأْتِي الِاسْمُ.
+@q m3
+i: مَعْنَاهَا: «اسْمُ أَبِي …»، وَبَعْدَهَا يَأْتِي الِاسْمُ.

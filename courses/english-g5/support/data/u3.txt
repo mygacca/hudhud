@@ -1,0 +1,158 @@
+# english-g5s · u3 Daily Routine
+
+@gloss
+usually | عَادَةً | -
+always | دَائِمًا | -
+sometimes | أَحْيَانًا | -
+never | أَبَدًا (لَا … أَبَدًا) | -
+every morning | كُلَّ صَبَاحٍ | -
+in the morning | فِي الصَّبَاحِ | -
+in the afternoon | بَعْدَ الظُّهْرِ | -
+in the evening | فِي الْمَسَاءِ | -
+breakfast | الْفُطُورُ | -
+early | بَاكِرًا | -
+late | مُتَأَخِّرًا | -
+get up | يَسْتَيْقِظُ | -
+wake up | يَسْتَيْقِظُ | -
+what time | فِي أَيِّ سَاعَةٍ | -
+o'clock | تَمَامًا (السَّاعَةُ) | -
+past | بَعْدَ (السَّاعَةِ) | -
+quarter | رُبْعٌ | -
+half | نِصْفٌ | -
+friends | الْأَصْدِقَاءُ | -
+holiday | عُطْلَةٌ | -
+take a shower | يَسْتَحِمُّ | -
+tidy | يُرَتِّبُ | -
+room | الْغُرْفَةُ | -
+cleans/clean | يُنَظِّفُ | -
+ask | يَطْلُبُ | -
+help | يُسَاعِدُ | -
+go out | يَخْرُجُ | -
+picnic | نُزْهَةٌ | -
+spend time together | نَقْضِي الْوَقْتَ مَعًا | -
+watches the news/watch the news | يُشَاهِدُ الْأَخْبَارَ | -
+cooks/cook | يَطْبُخُ | -
+housework | أَعْمَالُ الْبَيْتِ | -
+film | فِيلْمٌ | -
+weekend/weekends | عُطْلَةُ نِهَايَةِ الْأُسْبُوعِ | -
+piano | الْبِيَانُو | -
+at night | فِي اللَّيْلِ | -
+swimming pool | الْمَسْبَحُ | -
+by bus | بِالْحَافِلَةِ | -
+on foot | سَيْرًا عَلَى الْأَقْدَامِ | -
+basketball | كُرَةُ السَّلَّةِ | -
+kitchen | الْمَطْبَخُ | -
+drink | يَشْرَبُ | -
+milk | الْحَلِيبُ | -
+phrase | عِبَارَةٌ | -
+
+@dict
+Which phrase is it? => أَيُّ عِبَارَةٍ هِيَ؟
+I ___ every morning. => أَنَا ___ كُلَّ صَبَاحٍ.
+I pack my bag every morning. => أُحَضِّرُ حَقِيبَتِي كُلَّ صَبَاحٍ.
+My mom cooks dinner and I ___. => أُمِّي تَطْبُخُ الْعَشَاءَ، وَأَنَا ___.
+My mom cooks dinner and I set the table. => أُمِّي تَطْبُخُ الْعَشَاءَ، وَأَنَا أُرَتِّبُ الطَّاوِلَةَ.
+What do you ___ do in the morning? => مَاذَا [[تَفْعَلُ|تَفْعَلِينَ]] عَادَةً فِي الصَّبَاحِ؟
+What do you usually do in the morning? => مَاذَا [[تَفْعَلُ|تَفْعَلِينَ]] عَادَةً فِي الصَّبَاحِ؟
+I usually have breakfast. => عَادَةً أَتَنَاوَلُ الْفُطُورَ.
+I always go to bed early. => دَائِمًا أَنَامُ بَاكِرًا.
+What do you always do in the evening? => مَاذَا [[تَفْعَلُ|تَفْعَلِينَ]] دَائِمًا فِي الْمَسَاءِ؟
+Which word has the same vowel sound as "hot"? => أَيُّ كَلِمَةٍ فِيهَا صَوْتُ الْحَرْفِ نَفْسُهُ الَّذِي فِي hot؟
+bomb => قُنْبُلَةٌ
+What time is it? => كَمِ السَّاعَةُ؟
+twenty to eight => الثَّامِنَةُ إِلَّا عِشْرِينَ دَقِيقَةً
+quarter past three => الثَّالِثَةُ وَالرُّبْعُ
+quarter to five => الْخَامِسَةُ إِلَّا رُبْعًا
+half past six => السَّادِسَةُ وَالنِّصْفُ
+ten past nine => التَّاسِعَةُ وَعَشْرُ دَقَائِقَ
+I go to school at twenty to eight. => أَذْهَبُ إِلَى الْمَدْرَسَةِ فِي الثَّامِنَةِ إِلَّا عِشْرِينَ دَقِيقَةً.
+___ o'clock. => ___ تَمَامًا.
+I always get up at six o'clock. => دَائِمًا أَسْتَيْقِظُ فِي السَّاعَةِ السَّادِسَةِ.
+I ___ get up at six o'clock. (ticked every day) => ___ أَسْتَيْقِظُ فِي السَّاعَةِ السَّادِسَةِ. (عَلَيْهِ عَلَامَةٌ فِي كُلِّ الْأَيَّامِ)
+I always get up at six o'clock. (ticked every day) => دَائِمًا أَسْتَيْقِظُ فِي السَّاعَةِ السَّادِسَةِ. (عَلَيْهِ عَلَامَةٌ فِي كُلِّ الْأَيَّامِ)
+I ___ do my homework in the afternoon. (ticked 4 of 5 days) => ___ أَكْتُبُ وَظِيفَتِي بَعْدَ الظُّهْرِ. (عَلَيْهِ عَلَامَةٌ فِي ٤ أَيَّامٍ مِنْ ٥)
+I usually do my homework in the afternoon. (ticked 4 of 5 days) => عَادَةً أَكْتُبُ وَظِيفَتِي بَعْدَ الظُّهْرِ. (عَلَيْهِ عَلَامَةٌ فِي ٤ أَيَّامٍ مِنْ ٥)
+I ___ chat with my friends online. (ticked 3 of 5 days, not in a row) => ___ أَتَحَدَّثُ مَعَ أَصْدِقَائِي عَبْرَ الْإِنْتِرْنِتِ. (عَلَيْهِ عَلَامَةٌ فِي ٣ أَيَّامٍ مِنْ ٥، غَيْرِ مُتَتَالِيَةٍ)
+I sometimes chat with my friends online. (ticked 3 of 5 days, not in a row) => أَحْيَانًا أَتَحَدَّثُ مَعَ أَصْدِقَائِي عَبْرَ الْإِنْتِرْنِتِ. (عَلَيْهِ عَلَامَةٌ فِي ٣ أَيَّامٍ مِنْ ٥، غَيْرِ مُتَتَالِيَةٍ)
+I ___ go to bed late. (no day ticked) => ___ أَنَامُ مُتَأَخِّرًا. (لَا عَلَامَةَ فِي أَيِّ يَوْمٍ)
+I never go to bed late. (no day ticked) => لَا أَنَامُ مُتَأَخِّرًا أَبَدًا. (لَا عَلَامَةَ فِي أَيِّ يَوْمٍ)
+I am Mira, I love Friday. It's a holiday. I don't get up early. => أَنَا مِيرَا، أُحِبُّ يَوْمَ الْجُمُعَةِ. إِنَّهُ يَوْمُ عُطْلَةٍ. لَا أَسْتَيْقِظُ بَاكِرًا.
+I usually take a shower and have breakfast with my family. => عَادَةً أَسْتَحِمُّ وَأَتَنَاوَلُ الْفُطُورَ مَعَ أُسْرَتِي.
+Then I tidy my room and my mother cleans the house, she doesn't ask me to help her. => ثُمَّ أُرَتِّبُ غُرْفَتِي، وَتُنَظِّفُ أُمِّي الْبَيْتَ، وَلَا تَطْلُبُ مِنِّي أَنْ أُسَاعِدَهَا.
+In the afternoon, I sometimes go out with my family on a picnic. We like to spend time together. => بَعْدَ الظُّهْرِ أَخْرُجُ أَحْيَانًا مَعَ أُسْرَتِي فِي نُزْهَةٍ. نُحِبُّ أَنْ نَقْضِيَ الْوَقْتَ مَعًا.
+In the evening, my father watches the news. My mother doesn't watch the news, she cooks dinner and does some housework. => فِي الْمَسَاءِ يُشَاهِدُ أَبِي الْأَخْبَارَ. أُمِّي لَا تُشَاهِدُ الْأَخْبَارَ، بَلْ تَطْبُخُ الْعَشَاءَ وَتَقُومُ بِبَعْضِ أَعْمَالِ الْبَيْتِ.
+We never go to bed early on Thursdays so we always watch a film after dinner. => لَا نَنَامُ بَاكِرًا أَبَدًا يَوْمَ الْخَمِيسِ، لِذَلِكَ نُشَاهِدُ دَائِمًا فِيلْمًا بَعْدَ الْعَشَاءِ.
+I am Mira, I love Friday. => أَنَا مِيرَا، أُحِبُّ يَوْمَ الْجُمُعَةِ.
+It's a holiday. => إِنَّهُ يَوْمُ عُطْلَةٍ.
+I don't get up early. => لَا أَسْتَيْقِظُ بَاكِرًا.
+I usually take a shower and have breakfast with my family. Then I tidy my room and my mother cleans the house, she doesn't ask me to help her. => عَادَةً أَسْتَحِمُّ وَأَتَنَاوَلُ الْفُطُورَ مَعَ أُسْرَتِي. ثُمَّ أُرَتِّبُ غُرْفَتِي، وَتُنَظِّفُ أُمِّي الْبَيْتَ، وَلَا تَطْلُبُ مِنِّي أَنْ أُسَاعِدَهَا.
+Mira likes weekends. => مِيرَا تُحِبُّ أَيَّامَ الْعُطْلَةِ.
+Mira loves Friday, which is a weekend day. => مِيرَا تُحِبُّ يَوْمَ الْجُمُعَةِ، وَهُوَ يَوْمُ عُطْلَةٍ.
+She doesn't tidy her bedroom. => هِيَ لَا تُرَتِّبُ غُرْفَتَهَا.
+Mira tidies her room herself. => مِيرَا تُرَتِّبُ غُرْفَتَهَا بِنَفْسِهَا.
+In the evening, my father watches the news. => فِي الْمَسَاءِ يُشَاهِدُ أَبِي الْأَخْبَارَ.
+My mother doesn't watch the news, she cooks dinner and does some housework. => أُمِّي لَا تُشَاهِدُ الْأَخْبَارَ، بَلْ تَطْبُخُ الْعَشَاءَ وَتَقُومُ بِبَعْضِ أَعْمَالِ الْبَيْتِ.
+Her mother doesn't cook dinner. => أُمُّهَا لَا تَطْبُخُ الْعَشَاءَ.
+Mira's mother cooks dinner in the evening. => أُمُّ مِيرَا تَطْبُخُ الْعَشَاءَ فِي الْمَسَاءِ.
+Her dad watches the news. => أَبُوهَا يُشَاهِدُ الْأَخْبَارَ.
+Mira's father watches the news in the evening. => أَبُو مِيرَا يُشَاهِدُ الْأَخْبَارَ فِي الْمَسَاءِ.
+Who loves Friday? => مَنْ يُحِبُّ يَوْمَ الْجُمُعَةِ؟
+Mira => مِيرَا
+Who cleans the house? => مَنْ يُنَظِّفُ الْبَيْتَ؟
+her mother => أُمُّهَا
+Who doesn't watch the news? => مَنْ لَا يُشَاهِدُ الْأَخْبَارَ؟
+My mother doesn't watch the news. => أُمِّي لَا تُشَاهِدُ الْأَخْبَارَ.
+She cooks dinner. => هِيَ تَطْبُخُ الْعَشَاءَ.
+Mira's family watches a film after dinner on Thursdays. => أُسْرَةُ مِيرَا تُشَاهِدُ فِيلْمًا بَعْدَ الْعَشَاءِ يَوْمَ الْخَمِيسِ.
+On Thursdays, they never go to bed early, so they always watch a film after dinner. => يَوْمَ الْخَمِيسِ لَا يَنَامُونَ بَاكِرًا أَبَدًا، لِذَلِكَ يُشَاهِدُونَ دَائِمًا فِيلْمًا بَعْدَ الْعَشَاءِ.
+Lili never ___ the piano at night. => لِيلِي لَا تَعْزِفُ عَلَى الْبِيَانُو فِي اللَّيْلِ أَبَدًا.
+Lili never plays the piano at night. => لِيلِي لَا تَعْزِفُ عَلَى الْبِيَانُو فِي اللَّيْلِ أَبَدًا.
+___ they go to the swimming pool on Fridays? => هَلْ يَذْهَبُونَ إِلَى الْمَسْبَحِ أَيَّامَ الْجُمُعَةِ؟
+Do they go to the swimming pool on Fridays? => هَلْ يَذْهَبُونَ إِلَى الْمَسْبَحِ أَيَّامَ الْجُمُعَةِ؟
+We ___ go to school by bus. => لَا نَذْهَبُ إِلَى الْمَدْرَسَةِ بِالْحَافِلَةِ.
+We don't go to school by bus. => لَا نَذْهَبُ إِلَى الْمَدْرَسَةِ بِالْحَافِلَةِ.
+___ she play basketball? => هَلْ تَلْعَبُ كُرَةَ السَّلَّةِ؟
+Does she play basketball? => هَلْ تَلْعَبُ كُرَةَ السَّلَّةِ؟
+Rida and Talin help their mom in the kitchen. => رِضَا وَتَالِين يُسَاعِدَانِ أُمَّهُمَا فِي الْمَطْبَخِ.
+I usually pack my bag in the evening. => عَادَةً أُحَضِّرُ حَقِيبَتِي فِي الْمَسَاءِ.
+Sometimes we don't have breakfast. => أَحْيَانًا لَا نَتَنَاوَلُ الْفُطُورَ.
+Do they go to school on foot? => هَلْ يَذْهَبُونَ إِلَى الْمَدْرَسَةِ سَيْرًا عَلَى الْأَقْدَامِ؟
+Jad always plays football every weekend. => جَاد يَلْعَبُ كُرَةَ الْقَدَمِ دَائِمًا فِي كُلِّ عُطْلَةِ نِهَايَةِ أُسْبُوعٍ.
+Do you play the piano? => هَلْ [[تَعْزِفُ|تَعْزِفِينَ]] عَلَى الْبِيَانُو؟
+No, I don't. => لَا، لَا أَعْزِفُ.
+Does your sister play it? => هَلْ [[أُخْتُكَ|أُخْتُكِ]] تَعْزِفُ عَلَيْهِ؟
+Yes, she does. => نَعَمْ، تَعْزِفُ.
+We like to spend time together. => نُحِبُّ أَنْ نَقْضِيَ الْوَقْتَ مَعًا.
+short => قَصِيرٌ
+long => طَوِيلٌ
+always => دَائِمًا
+never => أَبَدًا
+
+# ------------------------------------------------------------ lessons
+@lesson u3l1
+@tell t3 u3lt/k2
+text: لِلسُّؤَالِ عَمَّا نَفْعَلُهُ كُلَّ يَوْمٍ نَقُولُ: What do you usually do؟ وَمَعْنَاهَا «مَاذَا تَفْعَلُ عَادَةً؟». usually تَعْنِي «عَادَةً»، وَ always تَعْنِي «دَائِمًا»، وَنَضَعُهُمَا قَبْلَ الْفِعْلِ.
++eg: What do you **usually** do in the morning? => مَاذَا [[تَفْعَلُ|تَفْعَلِينَ]] عَادَةً فِي الصَّبَاحِ؟
++eg: I **usually** have breakfast. => عَادَةً أَتَنَاوَلُ الْفُطُورَ.
++eg: I **always** go to bed early. => دَائِمًا أَنَامُ بَاكِرًا.
+@q q9
+i: (short = قَصِيرٌ · long = طَوِيلٌ)
+
+@lesson u3l2
+@q q15b
+i: الْجُمْلَةُ: «دَائِمًا أَسْتَيْقِظُ فِي السَّاعَةِ السَّادِسَةِ تَمَامًا».
+@q q19
+i: (always = دَائِمًا · never = أَبَدًا)
+
+@lesson u3l4
+@tell t8
+text: إِذَا كَانَ الْفَاعِلُ he أَوْ she أَوْ it (شَخْصٌ وَاحِدٌ غَيْرُكَ) نُضِيفُ s إِلَى آخِرِ الْفِعْلِ: drink تَصِيرُ drinks. وَمَعَ I وَ you وَ we وَ they يَبْقَى الْفِعْلُ كَمَا هُوَ.
++eg: Jad always **plays** football every weekend. => جَاد يَلْعَبُ كُرَةَ الْقَدَمِ دَائِمًا فِي كُلِّ عُطْلَةِ نِهَايَةِ أُسْبُوعٍ.
+@tell t9 u3lt/k1
+text: لِلنَّفْيِ نَضَعُ don't أَوْ doesn't قَبْلَ الْفِعْلِ، وَمَعْنَاهُمَا «لَا». وَلِلسُّؤَالِ نَبْدَأُ بِـ Do أَوْ Does، وَمَعْنَاهُمَا «هَلْ». مَعَ he وَ she وَ it نَخْتَارُ doesn't وَ Does، وَالْفِعْلُ بَعْدَهُمَا بِلَا زِيَادَةٍ.
+@q m1
+i: مَعْنَاهَا: «عَادَةً أَسْتَيْقِظُ فِي السَّاعَةِ ___ صَبَاحًا». [[اخْتَرِ|اخْتَارِي]] السَّاعَةَ: six = السَّادِسَةِ، seven = السَّابِعَةِ، eight = الثَّامِنَةِ
+@q m2
+i: مَعْنَاهَا: «أَحْيَانًا ___». [[اخْتَرْ|اخْتَارِي]]: play computer games = أَلْعَبُ أَلْعَابَ الْحَاسُوبِ، chat online = أَتَحَدَّثُ عَبْرَ الْإِنْتِرْنِتِ، read a book = أَقْرَأُ كِتَابًا
+@q m3
+i: مَعْنَاهَا: «___ بَعْدَ الظُّهْرِ». [[اخْتَرْ|اخْتَارِي]]: do my homework = أَكْتُبُ وَظِيفَتِي، have breakfast = أَتَنَاوَلُ الْفُطُورَ، play football = أَلْعَبُ كُرَةَ الْقَدَمِ

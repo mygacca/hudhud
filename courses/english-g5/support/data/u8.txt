@@ -1,0 +1,119 @@
+# english-g5s · u8 Hobbies
+
+@gloss
+hobby/hobbies | هِوَايَةٌ، هِوَايَاتٌ | -
+free time | وَقْتُ الْفَرَاغِ | -
+favourite | الْمُفَضَّلَةُ | -
+like/likes | يُحِبُّ | -
+which kind | أَيُّ نَوْعٍ | -
+kinds | أَنْوَاعٌ | -
+books | الْكُتُبُ | -
+stories | الْقِصَصُ | -
+adventure | الْمُغَامَرَاتُ | -
+difficult | صَعْبَةٌ | -
+library | الْمَكْتَبَةُ | -
+every week | كُلَّ أُسْبُوعٍ | -
+borrow | يَسْتَعِيرُ | -
+interesting | مُمْتِعٌ، مُشَوِّقٌ | -
+started | بَدَأَ | -
+when I was | عِنْدَمَا كُنْتُ | -
+different | مُخْتَلِفَةٌ | -
+things | أَشْيَاءُ | -
+a lot of | كَثِيرٌ مِنَ | -
+homework | الْوَظِيفَةُ | -
+grade | الصَّفُّ | -
+enjoys | يَسْتَمْتِعُ بِـ | -
+can | يَسْتَطِيعُ | -
+can't | لَا يَسْتَطِيعُ | -
+ride a bike | يَرْكَبُ الدَّرَّاجَةَ | -
+swim | يَسْبَحُ | -
+very well | جَيِّدًا جِدًّا | -
+very fast | بِسُرْعَةٍ كَبِيرَةٍ | -
+dance | يَرْقُصُ | -
+sing | يُغَنِّي | -
+starts | تَبْدَأُ | -
+sound | صَوْتٌ | -
+
+@dict
+Which hobby is it? => أَيُّ هِوَايَةٍ هِيَ؟
+What do you do in your free time? => مَاذَا [[تَفْعَلُ|تَفْعَلِينَ]] فِي وَقْتِ [[فَرَاغِكَ|فَرَاغِكِ]]؟
+I like ___. => أُحِبُّ ___.
+I like cooking. => أُحِبُّ الطَّبْخَ.
+She likes ___. => هِيَ تُحِبُّ ___.
+She likes dancing. => هِيَ تُحِبُّ الرَّقْصَ.
+Which word starts with the "ch" sound? => أَيُّ كَلِمَةٍ تَبْدَأُ بِصَوْتِ ch (تْش)؟
+church => الْكَنِيسَةُ
+I am Tala. I'm ten years old. I'm in grade five. => أَنَا تَالَا. عُمْرِي عَشْرُ سَنَوَاتٍ، وَأَنَا فِي الصَّفِّ الْخَامِسِ.
+I can do different things, but my favourite hobby is reading. I can read in my free time. => أَسْتَطِيعُ أَنْ أَفْعَلَ أَشْيَاءَ مُخْتَلِفَةً، لَكِنَّ هِوَايَتِي الْمُفَضَّلَةَ هِيَ الْقِرَاءَةُ. أَسْتَطِيعُ أَنْ أَقْرَأَ فِي وَقْتِ فَرَاغِي.
+I started reading books when I was six. => بَدَأْتُ أَقْرَأُ الْكُتُبَ عِنْدَمَا كَانَ عُمْرِي سِتَّ سَنَوَاتٍ.
+I can read different kinds of stories like adventure stories. But I can't read difficult books. => أَسْتَطِيعُ أَنْ أَقْرَأَ أَنْوَاعًا مُخْتَلِفَةً مِنَ الْقِصَصِ، مِثْلَ قِصَصِ الْمُغَامَرَاتِ. لَكِنَّنِي لَا أَسْتَطِيعُ أَنْ أَقْرَأَ الْكُتُبَ الصَّعْبَةَ.
+I go to the library every week to borrow some books. Reading books is very interesting. => أَذْهَبُ إِلَى الْمَكْتَبَةِ كُلَّ أُسْبُوعٍ لِأَسْتَعِيرَ بَعْضَ الْكُتُبِ. قِرَاءَةُ الْكُتُبِ مُمْتِعَةٌ جِدًّا.
+But when I have a lot of homework, I can't read books. => لَكِنْ حِينَ يَكُونُ عِنْدِي وَظَائِفُ كَثِيرَةٌ لَا أَسْتَطِيعُ أَنْ أَقْرَأَ الْكُتُبَ.
+What is your favourite hobby, Adam? => مَا هِوَايَتُكَ الْمُفَضَّلَةُ يَا آدَمُ؟
+I like reading. => أُحِبُّ الْقِرَاءَةَ.
+Which kind of books do you like? => أَيَّ نَوْعٍ مِنَ الْكُتُبِ تُحِبُّ؟
+What is your favourite hobby? => مَا [[هِوَايَتُكَ|هِوَايَتُكِ]] الْمُفَضَّلَةُ؟
+When do you usually read? => مَتَى [[تَقْرَأُ|تَقْرَئِينَ]] عَادَةً؟
+I am Tala. => أَنَا تَالَا.
+I'm ten years old. => عُمْرِي عَشْرُ سَنَوَاتٍ.
+I'm in grade five. => أَنَا فِي الصَّفِّ الْخَامِسِ.
+How old is Tala? => كَمْ عُمْرُ تَالَا؟
+ten => عَشْرٌ
+I can do different things, but my favourite hobby is reading. => أَسْتَطِيعُ أَنْ أَفْعَلَ أَشْيَاءَ مُخْتَلِفَةً، لَكِنَّ هِوَايَتِي الْمُفَضَّلَةَ هِيَ الْقِرَاءَةُ.
+I can read in my free time. => أَسْتَطِيعُ أَنْ أَقْرَأَ فِي وَقْتِ فَرَاغِي.
+What is her favourite hobby? => مَا هِوَايَتُهَا الْمُفَضَّلَةُ؟
+reading => الْقِرَاءَةُ
+I go to the library every week to borrow some books. => أَذْهَبُ إِلَى الْمَكْتَبَةِ كُلَّ أُسْبُوعٍ لِأَسْتَعِيرَ بَعْضَ الْكُتُبِ.
+Reading books is very interesting. => قِرَاءَةُ الْكُتُبِ مُمْتِعَةٌ جِدًّا.
+How often does she go to the library? => كَمْ مَرَّةً تَذْهَبُ إِلَى الْمَكْتَبَةِ؟
+every week => كُلَّ أُسْبُوعٍ
+Tala is in ___ five. => تَالَا فِي ___ الْخَامِسِ.
+Tala is in grade five. => تَالَا فِي الصَّفِّ الْخَامِسِ.
+I can read different kinds of stories like adventure stories. => أَسْتَطِيعُ أَنْ أَقْرَأَ أَنْوَاعًا مُخْتَلِفَةً مِنَ الْقِصَصِ، مِثْلَ قِصَصِ الْمُغَامَرَاتِ.
+She enjoys reading ___ stories. => تَسْتَمْتِعُ بِقِرَاءَةِ قِصَصِ ___.
+She enjoys reading adventure stories. => تَسْتَمْتِعُ بِقِرَاءَةِ قِصَصِ الْمُغَامَرَاتِ.
+Reading ___ is very interesting. => قِرَاءَةُ ___ مُمْتِعَةٌ جِدًّا.
+My favourite hobby is reading. => هِوَايَتِي الْمُفَضَّلَةُ هِيَ الْقِرَاءَةُ.
+Tala started reading books at the age of ___. => بَدَأَتْ تَالَا تَقْرَأُ الْكُتُبَ فِي سِنِّ ___.
+Tala started reading books when she was six. => بَدَأَتْ تَالَا تَقْرَأُ الْكُتُبَ عِنْدَمَا كَانَ عُمْرُهَا سِتَّ سَنَوَاتٍ.
+I can read different kinds of stories. => أَسْتَطِيعُ أَنْ أَقْرَأَ أَنْوَاعًا مُخْتَلِفَةً مِنَ الْقِصَصِ.
+But I can't read difficult books. => لَكِنَّنِي لَا أَسْتَطِيعُ أَنْ أَقْرَأَ الْكُتُبَ الصَّعْبَةَ.
+Tala can read difficult books. => تَالَا تَسْتَطِيعُ أَنْ تَقْرَأَ الْكُتُبَ الصَّعْبَةَ.
+Tala can't read difficult books. => تَالَا لَا تَسْتَطِيعُ أَنْ تَقْرَأَ الْكُتُبَ الصَّعْبَةَ.
+I go to the library every week => أَذْهَبُ إِلَى الْمَكْتَبَةِ كُلَّ أُسْبُوعٍ.
+Tala can read books when she has a lot of homework. => تَالَا تَسْتَطِيعُ أَنْ تَقْرَأَ الْكُتُبَ حِينَ يَكُونُ عِنْدَهَا وَظَائِفُ كَثِيرَةٌ.
+When Tala has a lot of homework, she can't read books. => حِينَ يَكُونُ عِنْدَ تَالَا وَظَائِفُ كَثِيرَةٌ لَا تَسْتَطِيعُ أَنْ تَقْرَأَ الْكُتُبَ.
+I ___ read in my free time. => أَسْتَطِيعُ أَنْ أَقْرَأَ فِي وَقْتِ فَرَاغِي.
+I ___ read difficult books. => لَا أَسْتَطِيعُ أَنْ أَقْرَأَ الْكُتُبَ الصَّعْبَةَ.
+I can't read difficult books. => لَا أَسْتَطِيعُ أَنْ أَقْرَأَ الْكُتُبَ الصَّعْبَةَ.
+Can you ride a bike? => هَلْ [[تَسْتَطِيعُ|تَسْتَطِيعِينَ]] أَنْ [[تَرْكَبَ|تَرْكَبِي]] الدَّرَّاجَةَ؟
+Yes, I can. => نَعَمْ، أَسْتَطِيعُ.
+No, I can't. => لَا، لَا أَسْتَطِيعُ.
+She can swim very well. => هِيَ تَسْتَطِيعُ أَنْ تَسْبَحَ جَيِّدًا جِدًّا.
+He can swim very fast. => هُوَ يَسْتَطِيعُ أَنْ يَسْبَحَ بِسُرْعَةٍ كَبِيرَةٍ.
+I can dance => أَسْتَطِيعُ أَنْ أَرْقُصَ.
+sh => -
+ch => -
+I can read in my free time. => أَسْتَطِيعُ أَنْ أَقْرَأَ فِي وَقْتِ فَرَاغِي.
+Sami can swim. => سَامِي يَسْتَطِيعُ أَنْ يَسْبَحَ.
+
+@lesson u8l2
+@tell t4
+text: لِلسُّؤَالِ عَنِ الْهِوَايَةِ نَقُولُ: What is your favourite hobby؟ أَيْ «مَا هِوَايَتُكَ الْمُفَضَّلَةُ؟». وَنَسْأَلُ عَنِ النَّوْعِ بِـ Which kind، أَيْ «أَيُّ نَوْعٍ؟»، وَعَنِ الْوَقْتِ بِـ When، أَيْ «مَتَى؟».
++eg: What is your favourite hobby? => مَا [[هِوَايَتُكَ|هِوَايَتُكِ]] الْمُفَضَّلَةُ؟
++eg: Which kind of books do you like? => أَيَّ نَوْعٍ مِنَ الْكُتُبِ [[تُحِبُّ|تُحِبِّينَ]]؟
+
+@lesson u8l3
+@tell t6 u8lt/k1
+text: can تَعْنِي «أَسْتَطِيعُ»، وَ can't تَعْنِي «لَا أَسْتَطِيعُ». تَبْقَى can كَمَا هِيَ مَعَ كُلِّ الضَّمَائِرِ، وَالْفِعْلُ بَعْدَهَا بِلَا زِيَادَةٍ. وَلِلسُّؤَالِ نَضَعُ Can فِي أَوَّلِ الْجُمْلَةِ.
++eg: She **can** swim very well. => هِيَ تَسْتَطِيعُ أَنْ تَسْبَحَ جَيِّدًا جِدًّا.
+@q q30
+i: مَعْنَاهَا: «هِوَايَتِي الْمُفَضَّلَةُ هِيَ ___». [[اخْتَرْ|اخْتَارِي]]: reading = الْقِرَاءَةُ، drawing = الرَّسْمُ، dancing = الرَّقْصُ
+@q q31
+i: مَعْنَاهَا: «أَسْتَطِيعُ أَنْ ___ فِي وَقْتِ فَرَاغِي». [[اخْتَرْ|اخْتَارِي]]: read = أَقْرَأَ، draw = أَرْسُمَ، dance = أَرْقُصَ
+@q q32
+i: مَعْنَاهَا: «لَا أَسْتَطِيعُ أَنْ ___ جَيِّدًا». [[اخْتَرْ|اخْتَارِي]]: swim = أَسْبَحَ، cook = أَطْبُخَ، sing = أُغَنِّيَ
+@q q33
+i: مَعْنَاهَا: «أُحِبُّ الْكُتُبَ ___». [[اخْتَرْ|اخْتَارِي]]: adventure = كُتُبَ الْمُغَامَرَاتِ، funny = الْمُضْحِكَةَ، history = كُتُبَ التَّارِيخِ
+@q q34
+i: مَعْنَاهَا: «عَادَةً أَقْرَأُ فِي ___». [[اخْتَرْ|اخْتَارِي]]: evening = الْمَسَاءِ، morning = الصَّبَاحِ، afternoon = بَعْدَ الظُّهْرِ

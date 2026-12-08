@@ -1,0 +1,136 @@
+# english-g5s · u9 Inventions
+
+@gloss
+invented/invent | اخْتَرَعَ، يَخْتَرِعُ | -
+discovered/discover | اكْتَشَفَ، يَكْتَشِفُ | -
+light bulb | الْمِصْبَاحُ الْكَهْرَبَائِيُّ | -
+know/knows | يَعْرِفُ | -
+tool | أَدَاةٌ | -
+person | شَخْصٌ | -
+makes/make/made | يَصْنَعُ، صَنَعَ | -
+new | جَدِيدٌ | -
+design | يُصَمِّمُ | -
+think of | يُفَكِّرُ فِي | -
+most important | الْأَهَمُّ | -
+need | نَحْتَاجُ | -
+information | الْمَعْلُومَاتُ | -
+umbrellas/umbrella | الْمِظَلَّاتُ | -
+in the past | فِي الْمَاضِي | -
+provide shade | يُعْطِي ظِلًّا | -
+sun | الشَّمْسُ | -
+rain | الْمَطَرُ | -
+no one | لَا أَحَدَ | -
+Chinese | الصِّينِيُّونَ | -
+probably | رُبَّمَا | -
+years ago | سَنَةٍ مَضَتْ | -
+ancient | قَدِيمٌ | -
+arts | الْفُنُونُ | -
+kings | الْمُلُوكُ | -
+rich | الْأَغْنِيَاءُ | -
+men | الرِّجَالُ | -
+women | النِّسَاءُ | -
+at first | فِي الْبِدَايَةِ | -
+carried | حَمَلَ | -
+tree leaves | أَوْرَاقُ الشَّجَرِ | -
+animal skins | جُلُودُ الْحَيَوَانَاتِ | -
+cloth | الْقُمَاشُ | -
+century | الْقَرْنُ | -
+rainy days | الْأَيَّامُ الْمُمْطِرَةُ | -
+popular | مُنْتَشِرَةٌ | -
+used | اسْتَعْمَلَ | -
+against | ضِدَّ | -
+fixed | أَصْلَحَ | -
+flew | طَارَ | -
+saves/helps | يُنْقِذُ، يُسَاعِدُ | -
+
+@dict
+Do you know who invented the light bulb? => هَلْ [[تَعْرِفُ|تَعْرِفِينَ]] مَنِ اخْتَرَعَ الْمِصْبَاحَ الْكَهْرَبَائِيَّ؟
+It's Thomas Edison, but who discovered the radium? => إِنَّهُ تُومَاس إِدِيسُون، وَلَكِنْ مَنِ اكْتَشَفَ الرَّادْيُومَ؟
+It's Marie Curie. => إِنَّهَا مَارِي كُورِي.
+It's Thomas Edison => إِنَّهُ تُومَاس إِدِيسُون.
+Who invented the light bulb? => مَنِ اخْتَرَعَ الْمِصْبَاحَ الْكَهْرَبَائِيَّ؟
+Thomas Edison => تُومَاس إِدِيسُون
+who discovered the radium? => مَنِ اكْتَشَفَ الرَّادْيُومَ؟
+Who discovered the radium? => مَنِ اكْتَشَفَ الرَّادْيُومَ؟
+Marie Curie => مَارِي كُورِي
+It is a ___. => إِنَّهَا ___.
+It is a tool. => إِنَّهَا أَدَاةٌ.
+I go to ___. => أَذْهَبُ إِلَى ___.
+I go to school. => أَذْهَبُ إِلَى الْمَدْرَسَةِ.
+In the past, the first umbrellas were used to provide shade from the sun, not the rain. No one knows who invented them. => فِي الْمَاضِي اسْتُعْمِلَتِ الْمِظَلَّاتُ الْأُولَى لِتُعْطِيَ ظِلًّا مِنَ الشَّمْسِ، لَا لِتَحْمِيَ مِنَ الْمَطَرِ. وَلَا أَحَدَ يَعْرِفُ مَنِ اخْتَرَعَهَا.
+The Chinese probably made this invention over 4,000 years ago. => رُبَّمَا صَنَعَ الصِّينِيُّونَ هَذَا الِاخْتِرَاعَ قَبْلَ أَكْثَرَ مِنْ ٤٠٠٠ سَنَةٍ.
+People also saw umbrellas in the arts of ancient Egypt and Greece. At that time, they were for kings and rich people. => وَرَأَى النَّاسُ الْمِظَلَّاتِ أَيْضًا فِي فُنُونِ مِصْرَ وَالْيُونَانِ الْقَدِيمَةِ. فِي ذَلِكَ الْوَقْتِ كَانَتْ لِلْمُلُوكِ وَالْأَغْنِيَاءِ.
+In Europe, men didn't use umbrellas at first. Only women carried them. => فِي أُورُوبَّا لَمْ يَسْتَعْمِلِ الرِّجَالُ الْمِظَلَّاتِ فِي الْبِدَايَةِ، بَلْ كَانَتِ النِّسَاءُ فَقَطْ يَحْمِلْنَهَا.
+People used tree leaves or animal skins to make umbrellas. Now they use cloth to make them. => اسْتَعْمَلَ النَّاسُ أَوْرَاقَ الشَّجَرِ أَوْ جُلُودَ الْحَيَوَانَاتِ لِصُنْعِ الْمِظَلَّاتِ. وَالْيَوْمَ يَسْتَعْمِلُونَ الْقُمَاشَ لِصُنْعِهَا.
+In the eighteenth century, people started to use the umbrella on rainy days. Today they are popular and everyone has an umbrella. => فِي الْقَرْنِ الثَّامِنَ عَشَرَ بَدَأَ النَّاسُ يَسْتَعْمِلُونَ الْمِظَلَّةَ فِي الْأَيَّامِ الْمُمْطِرَةِ. وَالْيَوْمَ صَارَتْ مُنْتَشِرَةً، وَعِنْدَ كُلِّ شَخْصٍ مِظَلَّةٌ.
+An ___ is the first person who makes something new. => الـ ___ هُوَ أَوَّلُ شَخْصٍ يَصْنَعُ شَيْئًا جَدِيدًا.
+An inventor is the first person who makes something new. => الْمُخْتَرِعُ هُوَ أَوَّلُ شَخْصٍ يَصْنَعُ شَيْئًا جَدِيدًا.
+An ___ is a new thing that someone made. => الـ ___ شَيْءٌ جَدِيدٌ صَنَعَهُ شَخْصٌ مَا.
+An invention is a new thing that someone made. => الِاخْتِرَاعُ شَيْءٌ جَدِيدٌ صَنَعَهُ شَخْصٌ مَا.
+To ___ means to make, design or think of something new. => ___ مَعْنَاهَا أَنْ تَصْنَعَ شَيْئًا جَدِيدًا أَوْ تُصَمِّمَهُ أَوْ تُفَكِّرَ فِيهِ.
+To invent means to make, design or think of something new. => أَنْ تَخْتَرِعَ يَعْنِي أَنْ تَصْنَعَ شَيْئًا جَدِيدًا أَوْ تُصَمِّمَهُ أَوْ تُفَكِّرَ فِيهِ.
+An ___ makes something new. => الـ ___ يَصْنَعُ شَيْئًا جَدِيدًا.
+An inventor makes something new. => الْمُخْتَرِعُ يَصْنَعُ شَيْئًا جَدِيدًا.
+What is the most important invention? => مَا أَهَمُّ اخْتِرَاعٍ؟
+It is the Internet. => إِنَّهُ الْإِنْتِرْنِتُ.
+Why do we need it? => لِمَاذَا نَحْتَاجُ إِلَيْهِ؟
+Because we need to find new information. => لِأَنَّنَا نَحْتَاجُ إِلَى إِيجَادِ مَعْلُومَاتٍ جَدِيدَةٍ.
+In the past, the first umbrellas were used to provide shade from the sun, not the rain. => فِي الْمَاضِي اسْتُعْمِلَتِ الْمِظَلَّاتُ الْأُولَى لِتُعْطِيَ ظِلًّا مِنَ الشَّمْسِ، لَا لِتَحْمِيَ مِنَ الْمَطَرِ.
+No one knows who invented them. => لَا أَحَدَ يَعْرِفُ مَنِ اخْتَرَعَهَا.
+The first umbrellas were ... => الْمِظَلَّاتُ الْأُولَى كَانَتْ …
+for the sun => لِلشَّمْسِ
+The Chinese used umbrellas ... => اسْتَعْمَلَ الصِّينِيُّونَ الْمِظَلَّاتِ …
+4000 years ago => قَبْلَ ٤٠٠٠ سَنَةٍ
+Now they use cloth to make them. => وَالْيَوْمَ يَسْتَعْمِلُونَ الْقُمَاشَ لِصُنْعِهَا.
+In the eighteenth century, people started to use the umbrella on rainy days. => فِي الْقَرْنِ الثَّامِنَ عَشَرَ بَدَأَ النَّاسُ يَسْتَعْمِلُونَ الْمِظَلَّةَ فِي الْأَيَّامِ الْمُمْطِرَةِ.
+People started using umbrellas against rain in the ... century. => بَدَأَ النَّاسُ يَسْتَعْمِلُونَ الْمِظَلَّاتِ لِلْمَطَرِ فِي الْقَرْنِ …
+18th => الثَّامِنَ عَشَرَ
+People also saw umbrellas in the arts of ancient Egypt and Greece. => وَرَأَى النَّاسُ الْمِظَلَّاتِ أَيْضًا فِي فُنُونِ مِصْرَ وَالْيُونَانِ الْقَدِيمَةِ.
+At that time, they were for kings and rich people. => فِي ذَلِكَ الْوَقْتِ كَانَتْ لِلْمُلُوكِ وَالْأَغْنِيَاءِ.
+Only kings and rich people used umbrellas in ancient Greece. => فِي الْيُونَانِ الْقَدِيمَةِ كَانَ الْمُلُوكُ وَالْأَغْنِيَاءُ فَقَطْ يَسْتَعْمِلُونَ الْمِظَلَّاتِ.
+In ancient Egypt and Greece, umbrellas were for kings and rich people. => فِي مِصْرَ وَالْيُونَانِ الْقَدِيمَةِ كَانَتِ الْمِظَلَّاتُ لِلْمُلُوكِ وَالْأَغْنِيَاءِ.
+In Europe, men didn't use umbrellas at first. => فِي أُورُوبَّا لَمْ يَسْتَعْمِلِ الرِّجَالُ الْمِظَلَّاتِ فِي الْبِدَايَةِ.
+Only women carried them. => كَانَتِ النِّسَاءُ فَقَطْ يَحْمِلْنَهَا.
+At first men carried umbrellas in Europe. => فِي الْبِدَايَةِ كَانَ الرِّجَالُ فِي أُورُوبَّا يَحْمِلُونَ الْمِظَلَّاتِ.
+People used tree leaves or animal skins to make umbrellas. => اسْتَعْمَلَ النَّاسُ أَوْرَاقَ الشَّجَرِ أَوْ جُلُودَ الْحَيَوَانَاتِ لِصُنْعِ الْمِظَلَّاتِ.
+In the past, they used tree leaves to make umbrellas. => فِي الْمَاضِي اسْتَعْمَلُوا أَوْرَاقَ الشَّجَرِ لِصُنْعِ الْمِظَلَّاتِ.
+Men ___ use umbrellas at first. => لَمْ يَسْتَعْمِلِ الرِّجَالُ الْمِظَلَّاتِ فِي الْبِدَايَةِ.
+Men didn't use umbrellas at first. => لَمْ يَسْتَعْمِلِ الرِّجَالُ الْمِظَلَّاتِ فِي الْبِدَايَةِ.
+When ___ the Chinese invent the umbrellas? => مَتَى اخْتَرَعَ الصِّينِيُّونَ الْمِظَلَّاتِ؟
+When did the Chinese invent the umbrellas? => مَتَى اخْتَرَعَ الصِّينِيُّونَ الْمِظَلَّاتِ؟
+In Europe men didn't use umbrellas at first. => فِي أُورُوبَّا لَمْ يَسْتَعْمِلِ الرِّجَالُ الْمِظَلَّاتِ فِي الْبِدَايَةِ.
+People first used umbrellas => اسْتَعْمَلَ النَّاسُ الْمِظَلَّاتِ أَوَّلَ مَرَّةٍ.
+People first used umbrellas as a shade from the sun. => اسْتَعْمَلَ النَّاسُ الْمِظَلَّاتِ أَوَّلَ مَرَّةٍ ظِلًّا مِنَ الشَّمْسِ.
+They fixed it and flew it for the first time in 1903. Which word is a past simple verb? => الْجُمْلَةُ: «أَصْلَحُوهَا وَطَارُوا بِهَا أَوَّلَ مَرَّةٍ سَنَةَ ١٩٠٣». أَيُّ كَلِمَةٍ فِيهَا فِعْلٌ مَاضٍ؟
+fixed => أَصْلَحَ
+Who discovered the radium? => مَنِ اكْتَشَفَ الرَّادْيُومَ؟
+
+@lesson u9l1
+@tell t2 u9lt/k1
+text: لِلسُّؤَالِ عَنِ الْمُخْتَرِعِ نَقُولُ: Who invented …؟ أَيْ «مَنِ اخْتَرَعَ؟». وَلِلسُّؤَالِ عَمَّنِ اكْتَشَفَ شَيْئًا نَقُولُ: Who discovered …؟ أَيْ «مَنِ اكْتَشَفَ؟». وَنُجِيبُ بِـ It's ثُمَّ اسْمِ الشَّخْصِ.
++eg: Who invented the light bulb? => مَنِ اخْتَرَعَ الْمِصْبَاحَ الْكَهْرَبَائِيَّ؟
++eg: Who discovered the radium? => مَنِ اكْتَشَفَ الرَّادْيُومَ؟
+
+@lesson u9l2
+@tell t5
+text: لِلسُّؤَالِ عَنْ أَهَمِّ اخْتِرَاعٍ نَقُولُ: What is the most important invention؟ وَلِلسُّؤَالِ عَنِ السَّبَبِ نَقُولُ Why، أَيْ «لِمَاذَا؟»، وَنُجِيبُ بِـ Because، أَيْ «لِأَنَّ».
++eg: What is the most important invention? => مَا أَهَمُّ اخْتِرَاعٍ؟
++eg: Why do we need it? => لِمَاذَا نَحْتَاجُ إِلَيْهِ؟
+
+@lesson u9l3
+@tell t7 u9lt/k2
+text: لِنَتَحَدَّثَ عَنْ شَيْءٍ حَدَثَ وَانْتَهَى نَسْتَعْمِلُ الْمَاضِيَ: نُضِيفُ ed إِلَى الْفِعْلِ غَالِبًا، مِثْلُ use تَصِيرُ used. وَلِلنَّفْيِ نَقُولُ didn't، وَلِلسُّؤَالِ نَقُولُ did، وَبَعْدَهُمَا يَعُودُ الْفِعْلُ إِلَى شَكْلِهِ الْأَصْلِيِّ.
++eg: People first **used** umbrellas as a shade from the sun. => اسْتَعْمَلَ النَّاسُ الْمِظَلَّاتِ أَوَّلَ مَرَّةٍ ظِلًّا مِنَ الشَّمْسِ.
++eg: In Europe men **didn't use** umbrellas at first. => فِي أُورُوبَّا لَمْ يَسْتَعْمِلِ الرِّجَالُ الْمِظَلَّاتِ فِي الْبِدَايَةِ.
++eg: When **did** the Chinese **invent** the umbrellas? => مَتَى اخْتَرَعَ الصِّينِيُّونَ الْمِظَلَّاتِ؟
+@q q29
+i: (past simple verb = فِعْلٌ فِي الْمَاضِي · not a verb in the past = لَيْسَ فِعْلًا مَاضِيًا)
+@q q30 noi
+@q q31
+i: مَعْنَاهَا: «___ أَوْرَاقَ الشَّجَرِ لِصُنْعِ الْمِظَلَّاتِ». [[اخْتَرْ|اخْتَارِي]]: used = اسْتَعْمَلُوا، made = صَنَعُوا
+@q q32
+i: مَعْنَاهَا: «لَمْ ___ الرِّجَالُ الْمِظَلَّاتِ فِي الْبِدَايَةِ». [[اخْتَرْ|اخْتَارِي]]: use = يَسْتَعْمِلِ، carry = يَحْمِلِ
+@q q33
+i: مَعْنَاهَا: «مَتَى ___ الصِّينِيُّونَ الْمِظَلَّاتِ؟». [[اخْتَرْ|اخْتَارِي]]: invent = اخْتَرَعَ، make = صَنَعَ
+@q q34
+i: مَعْنَاهَا: «اخْتِرَاعِي ___ النَّاسَ». [[اخْتَرْ|اخْتَارِي]]: helps = يُسَاعِدُ، saves = يُنْقِذُ

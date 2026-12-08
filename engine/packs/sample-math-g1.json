@@ -1,0 +1,68 @@
+{
+  "format": 1,
+  "id": "sample-math-g1",
+  "subject": "math",
+  "grade": 1,
+  "sample": true,
+  "title": "الرياضيات",
+  "source": "درس تجريبي لعرض أنواع التمارين، يُحذف عند إضافة المنهاج الحقيقي",
+  "units": [
+    {
+      "id": "u1",
+      "title": "الأعداد حتى ١٠",
+      "guide": [
+        "نَعُدُّ الْأَشْيَاءَ وَاحِدًا وَاحِدًا، وَآخِرُ عَدَدٍ نَقُولُهُ هُوَ عَدَدُهَا.",
+        "إِذَا جَمَعْنَا ٣ وَ ٢ كَانَ النَّاتِجُ ٥."
+      ],
+      "lessons": [
+        {
+          "id": "u1l1",
+          "title": "العدّ والجمع",
+          "exercises": [
+            {
+              "id": "m1",
+              "type": "number_input",
+              "question": "كَمْ تُفَّاحَةً فِي الصُّورَةِ؟",
+              "count": { "pic": "apple", "n": 7 },
+              "answer": 7
+            },
+            {
+              "id": "m2",
+              "type": "fill_blank",
+              "sentence": "٣ + ٢ = ___",
+              "options": ["٥", "٤", "٦"],
+              "answer": "٥",
+              "explain": "نَبْدَأُ مِنْ ٣ وَنَعُدُّ اثْنَيْنِ: ٤، ٥."
+            },
+            {
+              "id": "m3",
+              "type": "multiple_choice",
+              "question": "أَيُّ عَدَدٍ أَكْبَرُ؟",
+              "options": ["٩", "٦", "٨"],
+              "answer": 0
+            },
+            {
+              "id": "m4",
+              "type": "order",
+              "prompt": "مِنَ الْأَصْغَرِ إِلَى الْأَكْبَرِ",
+              "items": ["٢", "٥", "٧", "٩"],
+              "joiner": "، "
+            },
+            {
+              "id": "m5",
+              "type": "true_false",
+              "statement": "٤ + ١ = ٥",
+              "answer": true
+            },
+            {
+              "id": "m6",
+              "type": "number_input",
+              "question": "٦ + ٣ = ؟",
+              "answer": 9
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

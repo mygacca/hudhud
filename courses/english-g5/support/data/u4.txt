@@ -1,0 +1,153 @@
+# english-g5s · u4 Our Senses
+
+@gloss
+senses/sense | الْحَوَاسُّ | -
+organ | عُضْوٌ | -
+smell | يَشَمُّ، الرَّائِحَةُ | -
+taste/tastes | يَتَذَوَّقُ، الطَّعْمُ | -
+feel/feels | يُحِسُّ بِاللَّمْسِ | -
+hear | يَسْمَعُ | -
+see | يَرَى | -
+look/looks | يَبْدُو (شَكْلُهُ) | -
+sound/sounds | صَوْتٌ، يَبْدُو صَوْتُهُ | -
+nice | جَمِيلٌ، طَيِّبٌ | -
+flower/flowers | زَهْرَةٌ، أَزْهَارٌ | -
+lemons | اللَّيْمُونُ | -
+sour | حَامِضٌ | -
+sweet | حُلْوٌ | -
+salty | مَالِحٌ | -
+bitter | مُرٌّ | -
+bland | بِلَا طَعْمٍ | -
+soft | نَاعِمٌ، لَيِّنٌ | -
+hard | قَاسٍ | -
+rough | خَشِنٌ | -
+loud | عَالٍ | -
+low | مُنْخَفِضٌ | -
+bright | سَاطِعٌ، لَامِعٌ | -
+beautiful | جَمِيلٌ | -
+delicious | لَذِيذٌ | -
+hot | سَاخِنٌ | -
+cold | بَارِدٌ | -
+pretty | جَمِيلَةٌ | -
+music | الْمُوسِيقَا | -
+jacket | السُّتْرَةُ | -
+wood | الْخَشَبُ | -
+hot chocolate | الشُّوكُولَا السَّاخِنَةُ | -
+ice cream | الْبُوظَةُ | -
+world | الْعَالَمُ | -
+sky | السَّمَاءُ | -
+stars | النُّجُومُ | -
+far | بَعِيدَةٌ | -
+skin | الْجِلْدُ | -
+perfumes | الْعُطُورُ | -
+things | الْأَشْيَاءُ | -
+foods | الْأَطْعِمَةُ | -
+different | مُخْتَلِفَةٌ | -
+describes | يَصِفُ | -
+only | فَقَطْ | -
+same | نَفْسُهُ | -
+
+@dict
+Which organ do you smell with? => بِأَيِّ عُضْوٍ [[تَشَمُّ|تَشَمِّينَ]]؟
+your nose => أَنْفُكَ
+Lemons taste ___. => طَعْمُ اللَّيْمُونِ ___.
+sour => حَامِضٌ
+Which organ do you taste with? => بِأَيِّ عُضْوٍ [[تَتَذَوَّقُ|تَتَذَوَّقِينَ]]؟
+your tongue => لِسَانُكَ
+How ___ the flower smell? => كَيْفَ رَائِحَةُ الزَّهْرَةِ؟
+How does the flower smell? => كَيْفَ رَائِحَةُ الزَّهْرَةِ؟
+It smells nice. => رَائِحَتُهَا جَمِيلَةٌ.
+Do you like the smell of flowers? => هَلْ [[تُحِبُّ|تُحِبِّينَ]] رَائِحَةَ الْأَزْهَارِ؟
+Yes, I do. => نَعَمْ، أُحِبُّهَا.
+How does the flower smell? ___. => كَيْفَ رَائِحَةُ الزَّهْرَةِ؟ ___.
+Which word has the same "ui" sound as "fruit"? => أَيُّ كَلِمَةٍ تُلْفَظُ فِيهَا ui كَمَا فِي fruit؟
+juice => الْعَصِيرُ
+We use our five senses every day. They are sight, touch, smell, taste and hearing. => نَسْتَعْمِلُ حَوَاسَّنَا الْخَمْسَ كُلَّ يَوْمٍ، وَهِيَ: الْبَصَرُ وَاللَّمْسُ وَالشَّمُّ وَالذَّوْقُ وَالسَّمْعُ.
+They help us understand and enjoy the world around us. => إِنَّهَا تُسَاعِدُنَا عَلَى فَهْمِ الْعَالَمِ مِنْ حَوْلِنَا وَالِاسْتِمْتَاعِ بِهِ.
+When we look at the sky, we see very far stars. We can hear sounds that are low or loud. => حِينَ نَنْظُرُ إِلَى السَّمَاءِ نَرَى نُجُومًا بَعِيدَةً جِدًّا. وَنَسْتَطِيعُ أَنْ نَسْمَعَ أَصْوَاتًا مُنْخَفِضَةً أَوْ عَالِيَةً.
+We can touch things that are soft or hard. Different foods have different tastes. Sweet, bitter, bland and sour. => نَسْتَطِيعُ أَنْ نَلْمِسَ أَشْيَاءَ نَاعِمَةً أَوْ قَاسِيَةً. وَلِلْأَطْعِمَةِ الْمُخْتَلِفَةِ طُعُومٌ مُخْتَلِفَةٌ: حُلْوٌ وَمُرٌّ وَبِلَا طَعْمٍ وَحَامِضٌ.
+We smell things that are good or bad. We smell flowers and perfumes. => نَشَمُّ أَشْيَاءَ رَائِحَتُهَا طَيِّبَةٌ أَوْ كَرِيهَةٌ. نَشَمُّ الْأَزْهَارَ وَالْعُطُورَ.
+Eyes for sight, nose for smell, tongue for taste, skin for touch, ears for hearing. => الْعُيُونُ لِلْبَصَرِ، وَالْأَنْفُ لِلشَّمِّ، وَاللِّسَانُ لِلذَّوْقِ، وَالْجِلْدُ لِلَّمْسِ، وَالْآذَانُ لِلسَّمْعِ.
+I ___ with my nose. => أَنَا ___ بِأَنْفِي.
+I smell with my nose. => أَشَمُّ بِأَنْفِي.
+I see with my eyes. => أَرَى بِعَيْنَيَّ.
+I hear with my ears. => أَسْمَعُ بِأُذُنَيَّ.
+I ___ with my hands. => أَنَا ___ بِيَدَيَّ.
+I feel with my hands. => أُحِسُّ بِيَدَيَّ.
+I ___ with my tongue. => أَنَا ___ بِلِسَانِي.
+I taste with my tongue. => أَتَذَوَّقُ بِلِسَانِي.
+Different foods have different tastes. => لِلْأَطْعِمَةِ الْمُخْتَلِفَةِ طُعُومٌ مُخْتَلِفَةٌ.
+Sweet, bitter, bland and sour. => حُلْوٌ وَمُرٌّ وَبِلَا طَعْمٍ وَحَامِضٌ.
+All foods taste the same. => كُلُّ الْأَطْعِمَةِ طَعْمُهَا وَاحِدٌ.
+We can hear sounds that are low or loud. => نَسْتَطِيعُ أَنْ نَسْمَعَ أَصْوَاتًا مُنْخَفِضَةً أَوْ عَالِيَةً.
+We can touch things that are soft or hard. => نَسْتَطِيعُ أَنْ نَلْمِسَ أَشْيَاءَ نَاعِمَةً أَوْ قَاسِيَةً.
+We can touch flowers. => نَسْتَطِيعُ أَنْ نَلْمِسَ الْأَزْهَارَ.
+We can touch things that are soft or hard, like flowers. => نَسْتَطِيعُ أَنْ نَلْمِسَ أَشْيَاءَ نَاعِمَةً أَوْ قَاسِيَةً، مِثْلَ الْأَزْهَارِ.
+Our hands can only feel soft things. => أَيْدِينَا تُحِسُّ بِالْأَشْيَاءِ النَّاعِمَةِ فَقَطْ.
+We know that something is sweet when we taste it. => نَعْرِفُ أَنَّ الشَّيْءَ حُلْوٌ حِينَ نَتَذَوَّقُهُ.
+We taste food to know its taste, like sweet. => نَتَذَوَّقُ الطَّعَامَ لِنَعْرِفَ طَعْمَهُ، مِثْلَ الْحُلْوِ.
+Eyes for sight, nose for smell. => الْعُيُونُ لِلْبَصَرِ، وَالْأَنْفُ لِلشَّمِّ.
+Which word describes how something looks? => أَيُّ كَلِمَةٍ تَصِفُ شَكْلَ الشَّيْءِ حِينَ نَرَاهُ؟
+bright => سَاطِعٌ
+Which word describes how something tastes? => أَيُّ كَلِمَةٍ تَصِفُ طَعْمَ الشَّيْءِ؟
+delicious => لَذِيذٌ
+Flowers ___ nice. => رَائِحَةُ الْأَزْهَارِ جَمِيلَةٌ.
+Flowers smell nice. => رَائِحَةُ الْأَزْهَارِ جَمِيلَةٌ.
+Hot chocolate ___ sweet. => طَعْمُ الشُّوكُولَا السَّاخِنَةِ حُلْوٌ.
+Hot chocolate tastes sweet. => طَعْمُ الشُّوكُولَا السَّاخِنَةِ حُلْوٌ.
+___ the jacket feel soft? => هَلْ مَلْمَسُ السُّتْرَةِ نَاعِمٌ؟
+Does the jacket feel soft? => هَلْ مَلْمَسُ السُّتْرَةِ نَاعِمٌ؟
+Lemons don't ___ salty. => طَعْمُ اللَّيْمُونِ لَيْسَ مَالِحًا.
+Lemons don't taste salty. => طَعْمُ اللَّيْمُونِ لَيْسَ مَالِحًا.
+The music ___ loud. => صَوْتُ الْمُوسِيقَا عَالٍ.
+The music sounds loud. => صَوْتُ الْمُوسِيقَا عَالٍ.
+Does wood feel rough? => هَلْ مَلْمَسُ الْخَشَبِ خَشِنٌ؟
+What sound do you hear? => أَيَّ صَوْتٍ [[تَسْمَعُ|تَسْمَعِينَ]]؟
+What does it taste like? => مَا طَعْمُهُ؟
+It tastes sweet. => طَعْمُهُ حُلْوٌ.
+How does she look? => كَيْفَ تَبْدُو؟
+She looks pretty. => تَبْدُو جَمِيلَةً.
+How does the cat feel? => كَيْفَ مَلْمَسُ الْقِطَّةِ؟
+It feels soft. => مَلْمَسُهَا نَاعِمٌ.
+What do you hear? => مَاذَا [[تَسْمَعُ|تَسْمَعِينَ]]؟
+I hear loud sounds. => أَسْمَعُ أَصْوَاتًا عَالِيَةً.
+We smell things that are good or bad. => نَشَمُّ أَشْيَاءَ رَائِحَتُهَا طَيِّبَةٌ أَوْ كَرِيهَةٌ.
+We smell flowers and perfumes. => نَشَمُّ الْأَزْهَارَ وَالْعُطُورَ.
+long => طَوِيلٌ
+short => قَصِيرٌ
+The cat feels soft. => مَلْمَسُ الْقِطَّةِ نَاعِمٌ.
+
+# ------------------------------------------------------------ lessons
+@lesson u4l1
+@tell t1 u4lt/k3
+set: nose => أَنْفٌ ← smell (الشَّمُّ)
+set: eye => عَيْنٌ ← sight (الْبَصَرُ)
+set: ear => أُذُنٌ ← hearing (السَّمْعُ)
+set: tongue => لِسَانٌ ← taste (الذَّوْقُ)
+set: hand => يَدٌ ← touch (اللَّمْسُ)
+@tell t2 u4lt/k1
+text: لِنَسْأَلَ «هَلْ [[تُحِبُّ|تُحِبِّينَ]]…؟» نَبْدَأُ بِـ Do. وَلِنَسْأَلَ «كَيْفَ…؟» نَبْدَأُ بِـ How. وَفِي الْجَوَابِ نَقُولُ فِعْلَ الْحِسِّ ثُمَّ الصِّفَةَ، مِثْلُ It smells nice وَمَعْنَاهَا «رَائِحَتُهَا جَمِيلَةٌ».
++eg: Do you like the smell of flowers? => هَلْ [[تُحِبُّ|تُحِبِّينَ]] رَائِحَةَ الْأَزْهَارِ؟
++eg: Yes, I do. => نَعَمْ، أُحِبُّهَا.
+@q q7
+i: (long = طَوِيلٌ · short = قَصِيرٌ)
+@q q6b
+i: الْجُمْلَةُ: «كَيْفَ رَائِحَةُ الزَّهْرَةِ؟ رَائِحَتُهَا جَمِيلَةٌ».
+
+@lesson u4l2
+@tell t4
+set: smell => I smell with my nose: أَشَمُّ بِأَنْفِي
+set: see => I see with my eyes: أَرَى بِعَيْنَيَّ
+set: hear => I hear with my ears: أَسْمَعُ بِأُذُنَيَّ
+set: feel => I feel with my hands: أُحِسُّ بِيَدَيَّ
+set: taste => I taste with my tongue: أَتَذَوَّقُ بِلِسَانِي
+@q q18
+i: (sight = الْبَصَرُ · touch = اللَّمْسُ · taste = الذَّوْقُ)
+
+@lesson u4l3
+@tell t6 u4lt/k2
+text: لِنَصِفَ شَيْئًا نَقُولُ فِعْلَ الْحِسِّ ثُمَّ الصِّفَةَ: feels (مَلْمَسُهُ) وَ tastes (طَعْمُهُ) وَ smells (رَائِحَتُهُ) وَ sounds (صَوْتُهُ) وَ looks (يَبْدُو). مَعَ he وَ she وَ it نُضِيفُ s إِلَى الْفِعْلِ. وَلِلسُّؤَالِ نَقُولُ: How does it feel؟ أَيْ «كَيْفَ مَلْمَسُهُ؟».
++eg: Hot chocolate **tastes** sweet. => طَعْمُ الشُّوكُولَا السَّاخِنَةِ حُلْوٌ.
++eg: The music **sounds** loud. => صَوْتُ الْمُوسِيقَا عَالٍ.
+@q m1
+i: مَعْنَاهَا: «عِنْدِي خَمْسُ حَوَاسَّ. أَشَمُّ بِأَنْفِي».

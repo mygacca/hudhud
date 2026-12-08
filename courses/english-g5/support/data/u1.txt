@@ -1,0 +1,203 @@
+# english-g5s · u1 At School
+
+@pron
+classroom = كْلَاسْرُوم
+science lab = سَايَنْس لاب
+computer lab = كُمْبْيُوتَر لاب
+playground = بْلَايْغْرَاوْنْد
+library = لَايْبْرَرِي
+bathroom = بَاثْرُوم
+nursery school = نِيرْسَرِي سْكُول
+basic school = بَيْزِك سْكُول
+secondary school = سِيكِنْدَرِي سْكُول
+nursery school · kg 1 · 2 · 3 = نِيرْسَرِي سْكُول
+basic · primary school · grades 1 – 9 = بَيْزِك · بْرَايْمَرِي سْكُول
+secondary school · grades 10 · 11 · 12 = سِيكِنْدَرِي سْكُول
+britain · syria = بْرِيتِن · سِيرْيَا
+age = إِيدْج
+special exams = سْبِيشَل إِغْزَامْز
+university = يُونِيفِرْسِتِي
+begin = بِيغِن
+
+@gloss
+where | أَيْنَ | وِير
+science | الْعُلُومُ | سَايَنْس
+wash | يَغْسِلُ | وُوش
+hands | الْأَيْدِي | هَانْدْز
+read | يَقْرَأُ | رِيد
+write | يَكْتُبُ | رَايْت
+play | يَلْعَبُ | بْلَاي
+place | مَكَانٌ | بْلَايْس
+word | كَلِمَةٌ | وُورْد
+silent | صَامِتٌ لَا يُلْفَظُ | سَايْلِنْت
+have to | يَجِبُ | هَاف تُو
+has to | يَجِبُ (مَعَ الْمُفْرَدِ) | هَاز تُو
+listen to/listen | يُصْغِي إِلَى | لِسِن تُو
+teacher | الْمُعَلِّمُ | تِيتْشَر
+arrive on time | يَصِلُ فِي الْوَقْتِ الْمُحَدَّدِ | أَرَايْف أُون تَايْم
+wear/wears/wearing | يَلْبَسُ | وِير
+school uniform | الزِّيُّ الْمَدْرَسِيُّ | سْكُول يُونِيفُورْم
+skirt | تَنُّورَةٌ | سْكِرْت
+jacket | سُتْرَةٌ | جَاكِيت
+say please and thank you | يَقُولُ: مِنْ فَضْلِكَ، وَشُكْرًا | سَاي بْلِيز أَنْد ثَانْك يُو
+run | يَرْكُضُ | رَن
+corridor | الْمَمَرُّ | كُورِيدُور
+walk | يَمْشِي | وُوك
+homework | الْوَظِيفَةُ الْبَيْتِيَّةُ | هُومْوُورْك
+at home | فِي الْبَيْتِ | آت هُوم
+bring | يُحْضِرُ | بْرِنْغ
+sandwich | شَطِيرَةٌ | سَانْدْوِتْش
+canteen | الْمَقْصِفُ | كَانْتِين
+follow instructions | يَتَّبِعُ التَّعْلِيمَاتِ | فُولُو إِنْسْتْرَكْشِنْز
+tie | رَبْطَةُ عُنُقٍ | تَاي
+get up early | يَسْتَيْقِظُ بَاكِرًا | غِت أَب إِرْلِي
+tidy | يُرَتِّبُ | تَايْدِي
+desk | الطَّاوِلَةُ | دِيسْك
+classroom | غُرْفَةُ الصَّفِّ | كْلَاسْرُوم
+children | الْأَطْفَالُ | تْشِلْدْرِن
+students | الطُّلَّابُ | سْتْيُودِنْتْس
+years old | مِنَ الْعُمْرِ | يِيرْز أُولْد
+go to/goes to | يَذْهَبُ إِلَى | غُو تُو
+take | يُقَدِّمُ (امْتِحَانًا) | تَيْك
+pass | يَنْجَحُ فِي | بَاس
+then | ثُمَّ | ذِن
+however | لَكِنْ | هَاوْإِيفَر
+in order to | لِكَيْ | إِن أُورْدَر تُو
+both | كِلَا | بُوث
+countries | الْبَلَدَانِ | كَنْتْرِيز
+food | طَعَامٌ | فُود
+toys | أَلْعَابٌ وَدُمًى | تُويْز
+games | أَلْعَابٌ | غَيْمْز
+pets | حَيَوَانَاتٌ أَلِيفَةٌ | بِيتْس
+hear | يَسْمَعُ | هِيَر
+sentence | جُمْلَةٌ | سِنْتِنْس
+
+@dict
+Which place is it? => أَيُّ مَكَانٍ هُوَ؟
+I have science in the science lab. => دَرْسُ الْعُلُومِ عِنْدِي فِي مَخْبَرِ الْعُلُومِ.
+I have science ___ the science lab. => دَرْسُ الْعُلُومِ عِنْدِي ___ مَخْبَرِ الْعُلُومِ.
+Where do you have science? => أَيْنَ [[تَدْرُسُ|تَدْرُسِينَ]] الْعُلُومَ؟
+This is the computer lab. => هَذَا مَخْبَرُ الْحَاسُوبِ.
+This is the library. => هَذِهِ الْمَكْتَبَةُ.
+We read and write in the ___. => نَقْرَأُ وَنَكْتُبُ فِي ___.
+We read and write in the classroom. => نَقْرَأُ وَنَكْتُبُ فِي غُرْفَةِ الصَّفِّ.
+We play in the ___. => نَلْعَبُ فِي ___.
+We play in the playground. => نَلْعَبُ فِي الْمَلْعَبِ.
+We wash our hands in the ___. => نَغْسِلُ أَيْدِيَنَا فِي ___.
+We wash our hands in the bathroom. => نَغْسِلُ أَيْدِيَنَا فِي دَوْرَةِ الْمِيَاهِ.
+silent h => الْحَرْفُ h فِيهَا صَامِتٌ
+we say h => الْحَرْفُ h فِيهَا مَلْفُوظٌ
+Which word has a silent h? => أَيُّ كَلِمَةٍ فِيهَا الْحَرْفُ h صَامِتٌ لَا يُلْفَظُ؟
+honour => الشَّرَفُ
+why => لِمَاذَا
+We ___ arrive on time. => يَجِبُ أَنْ نَصِلَ فِي الْوَقْتِ الْمُحَدَّدِ.
+We have to arrive on time. => يَجِبُ أَنْ نَصِلَ فِي الْوَقْتِ الْمُحَدَّدِ.
+Yes, she has to ___ a skirt and a jacket. => نَعَمْ، يَجِبُ أَنْ تَلْبَسَ تَنُّورَةً وَسُتْرَةً.
+Yes, she has to wear a skirt and a jacket. => نَعَمْ، يَجِبُ أَنْ تَلْبَسَ تَنُّورَةً وَسُتْرَةً.
+He has to listen to the teacher. => يَجِبُ أَنْ يُصْغِيَ إِلَى الْمُعَلِّمِ.
+She has to wear a school uniform. => يَجِبُ أَنْ تَلْبَسَ الزِّيَّ الْمَدْرَسِيَّ.
+We have to say please and thank you. => يَجِبُ أَنْ نَقُولَ: مِنْ فَضْلِكَ، وَشُكْرًا.
+Don't run in the corridor, you have to walk. => لَا [[تَرْكُضْ|تَرْكُضِي]] فِي الْمَمَرِّ، يَجِبُ أَنْ [[تَمْشِيَ|تَمْشِي]].
+No, we ___ have to do our homework at school => لَا، لَا يَلْزَمُنَا أَنْ نَكْتُبَ وَظِيفَتَنَا فِي الْمَدْرَسَةِ.
+No, we don't have to do our homework at school => لَا، لَا يَلْزَمُنَا أَنْ نَكْتُبَ وَظِيفَتَنَا فِي الْمَدْرَسَةِ.
+You ___ have to bring a sandwich with you. There's a canteen here. => لَا [[يَلْزَمُكَ|يَلْزَمُكِ]] أَنْ [[تُحْضِرَ|تُحْضِرِي]] شَطِيرَةً [[مَعَكَ|مَعَكِ]]. يُوجَدُ مَقْصِفٌ هُنَا.
+You don't have to bring a sandwich with you. There's a canteen here. => لَا [[يَلْزَمُكَ|يَلْزَمُكِ]] أَنْ [[تُحْضِرَ|تُحْضِرِي]] شَطِيرَةً [[مَعَكَ|مَعَكِ]]. يُوجَدُ مَقْصِفٌ هُنَا.
+No, we don't have to do our homework at school, we ___ do it at home. => لَا يَلْزَمُنَا أَنْ نَكْتُبَ وَظِيفَتَنَا فِي الْمَدْرَسَةِ، ___ نَكْتُبُهَا فِي الْبَيْتِ.
+No, we don't have to do our homework at school, we have to do it at home. => لَا يَلْزَمُنَا أَنْ نَكْتُبَ وَظِيفَتَنَا فِي الْمَدْرَسَةِ، يَجِبُ أَنْ نَكْتُبَهَا فِي الْبَيْتِ.
+We don't have to do homework at school. => لَا يَلْزَمُنَا أَنْ نَكْتُبَ الْوَظِيفَةَ فِي الْمَدْرَسَةِ.
+She doesn't have to bring a sandwich. => لَا يَلْزَمُهَا أَنْ تُحْضِرَ شَطِيرَةً.
+He doesn't have to bring a sandwich with him. => لَا يَلْزَمُهُ أَنْ يُحْضِرَ شَطِيرَةً مَعَهُ.
+Do you ___ do your homework at school? => هَلْ يَجِبُ أَنْ [[تَكْتُبَ|تَكْتُبِي]] [[وَظِيفَتَكَ|وَظِيفَتَكِ]] فِي الْمَدْرَسَةِ؟
+Do you have to do your homework at school? => هَلْ يَجِبُ أَنْ [[تَكْتُبَ|تَكْتُبِي]] [[وَظِيفَتَكَ|وَظِيفَتَكِ]] فِي الْمَدْرَسَةِ؟
+What do you ___ do in the classroom? => مَاذَا يَجِبُ أَنْ [[تَفْعَلَ|تَفْعَلِي]] فِي غُرْفَةِ الصَّفِّ؟
+What do you have to do in the classroom? => مَاذَا يَجِبُ أَنْ [[تَفْعَلَ|تَفْعَلِي]] فِي غُرْفَةِ الصَّفِّ؟
+Does Nadia ___ wear a skirt and a jacket? => هَلْ يَجِبُ أَنْ تَلْبَسَ نَادْيَا تَنُّورَةً وَسُتْرَةً؟
+Does Nadia have to wear a skirt and a jacket? => هَلْ يَجِبُ أَنْ تَلْبَسَ نَادْيَا تَنُّورَةً وَسُتْرَةً؟
+___ we have to wear a school uniform? => هَلْ يَجِبُ أَنْ نَلْبَسَ الزِّيَّ الْمَدْرَسِيَّ؟
+Do we have to wear a school uniform? => هَلْ يَجِبُ أَنْ نَلْبَسَ الزِّيَّ الْمَدْرَسِيَّ؟
+Do you have to follow instructions? => هَلْ يَجِبُ أَنْ [[تَتَّبِعَ|تَتَّبِعِي]] التَّعْلِيمَاتِ؟
+Does she have to wear a school uniform? => هَلْ يَجِبُ أَنْ تَلْبَسَ الزِّيَّ الْمَدْرَسِيَّ؟
+Yes, she does. => نَعَمْ، يَجِبُ عَلَيْهَا.
+No, we don't. => لَا، لَا يَلْزَمُنَا.
+Yes, we do. => نَعَمْ، يَجِبُ عَلَيْنَا.
+Does he have to wear a tie? => هَلْ يَجِبُ أَنْ يَلْبَسَ رَبْطَةَ عُنُقٍ؟
+Do we have to arrive on time? => هَلْ يَجِبُ أَنْ نَصِلَ فِي الْوَقْتِ الْمُحَدَّدِ؟
+Do we have to do our homework at school? => هَلْ يَجِبُ أَنْ نَكْتُبَ وَظِيفَتَنَا فِي الْمَدْرَسَةِ؟
+In Britain, children go to nursery school when they are three. => فِي بَرِيطَانِيَا يَذْهَبُ الْأَطْفَالُ إِلَى الرَّوْضَةِ عِنْدَمَا يَكُونُ عُمْرُهُمْ ثَلَاثَ سَنَوَاتٍ.
+All children have to go to primary school when they are five and then to secondary school when they are eleven. => يَجِبُ أَنْ يَذْهَبَ كُلُّ الْأَطْفَالِ إِلَى الْمَدْرَسَةِ الِابْتِدَائِيَّةِ فِي سِنِّ الْخَامِسَةِ، ثُمَّ إِلَى الْمَدْرَسَةِ الثَّانَوِيَّةِ فِي سِنِّ الْحَادِيَةَ عَشْرَةَ.
+They have to take special exams when they are eighteen to go to university. => يَجِبُ أَنْ يُقَدِّمُوا امْتِحَانَاتٍ خَاصَّةً فِي سِنِّ الثَّامِنَةَ عَشْرَةَ لِيَدْخُلُوا الْجَامِعَةَ.
+However, in Syria children go to nursery school at the age of three. => أَمَّا فِي سُورِيَةَ فَيَذْهَبُ الْأَطْفَالُ إِلَى الرَّوْضَةِ فِي سِنِّ الثَّالِثَةِ.
+All children have to go to the basic school when they are six. Then they begin the secondary school at the age of fifteen. => يَجِبُ أَنْ يَذْهَبَ كُلُّ الْأَطْفَالِ إِلَى مَدْرَسَةِ التَّعْلِيمِ الْأَسَاسِيِّ فِي سِنِّ السَّادِسَةِ، ثُمَّ يَبْدَؤُونَ الْمَرْحَلَةَ الثَّانَوِيَّةَ فِي سِنِّ الْخَامِسَةَ عَشْرَةَ.
+All children have to go to the basic school when they are six. => يَجِبُ أَنْ يَذْهَبَ كُلُّ الْأَطْفَالِ إِلَى مَدْرَسَةِ التَّعْلِيمِ الْأَسَاسِيِّ فِي سِنِّ السَّادِسَةِ.
+Then they begin the secondary school at the age of fifteen. => ثُمَّ يَبْدَؤُونَ الْمَرْحَلَةَ الثَّانَوِيَّةَ فِي سِنِّ الْخَامِسَةَ عَشْرَةَ.
+In order to go to university, they have to pass special exams. => وَلِكَيْ يَدْخُلُوا الْجَامِعَةَ يَجِبُ أَنْ يَنْجَحُوا فِي امْتِحَانَاتٍ خَاصَّةٍ.
+Lili is 4 years old, she is in the ___ school. => لِيلِي عُمْرُهَا أَرْبَعُ سَنَوَاتٍ، وَهِيَ فِي مَرْحَلَةِ ___.
+Lili is 4 years old, she is in the nursery school. => لِيلِي عُمْرُهَا أَرْبَعُ سَنَوَاتٍ، وَهِيَ فِي الرَّوْضَةِ.
+Adam is 7 years old, he is in the ___ school. => آدَمُ عُمْرُهُ سَبْعُ سَنَوَاتٍ، وَهُوَ فِي مَرْحَلَةِ ___.
+Adam is 7 years old, he is in the primary school. => آدَمُ عُمْرُهُ سَبْعُ سَنَوَاتٍ، وَهُوَ فِي الْمَرْحَلَةِ الِابْتِدَائِيَّةِ.
+Rasha is 17 years old, she is in the ___ school. => رَشَا عُمْرُهَا سَبْعَ عَشْرَةَ سَنَةً، وَهِيَ فِي مَرْحَلَةِ ___.
+Rasha is 17 years old, she is in the secondary school. => رَشَا عُمْرُهَا سَبْعَ عَشْرَةَ سَنَةً، وَهِيَ فِي الْمَرْحَلَةِ الثَّانَوِيَّةِ.
+In Syria, children go to basic school at six. => فِي سُورِيَةَ يَذْهَبُ الْأَطْفَالُ إِلَى مَدْرَسَةِ التَّعْلِيمِ الْأَسَاسِيِّ فِي السَّادِسَةِ.
+They begin secondary school at fifteen. => يَبْدَؤُونَ الْمَرْحَلَةَ الثَّانَوِيَّةَ فِي الْخَامِسَةَ عَشْرَةَ.
+In Syria, children go to nursery school at three. => فِي سُورِيَةَ يَذْهَبُ الْأَطْفَالُ إِلَى الرَّوْضَةِ فِي الثَّالِثَةِ.
+In Britain, children go to nursery school at three. => فِي بَرِيطَانِيَا يَذْهَبُ الْأَطْفَالُ إِلَى الرَّوْضَةِ فِي الثَّالِثَةِ.
+Syria => سُورِيَةُ
+Britain => بَرِيطَانِيَا
+In Britain, students go to primary school when they are six. => فِي بَرِيطَانِيَا يَذْهَبُ الطُّلَّابُ إِلَى الْمَدْرَسَةِ الِابْتِدَائِيَّةِ فِي سِنِّ السَّادِسَةِ.
+In Britain, children go to primary school when they are five. => فِي بَرِيطَانِيَا يَذْهَبُ الْأَطْفَالُ إِلَى الْمَدْرَسَةِ الِابْتِدَائِيَّةِ فِي سِنِّ الْخَامِسَةِ.
+In Syria, students go to nursery school then to basic school. => فِي سُورِيَةَ يَذْهَبُ الطُّلَّابُ إِلَى الرَّوْضَةِ، ثُمَّ إِلَى مَدْرَسَةِ التَّعْلِيمِ الْأَسَاسِيِّ.
+In Syria, children go to nursery school then to basic school. => فِي سُورِيَةَ يَذْهَبُ الْأَطْفَالُ إِلَى الرَّوْضَةِ، ثُمَّ إِلَى مَدْرَسَةِ التَّعْلِيمِ الْأَسَاسِيِّ.
+Both in Britain and Syria, they have to take special exams to go to university. => فِي بَرِيطَانِيَا وَفِي سُورِيَةَ أَيْضًا يَجِبُ أَنْ يُقَدِّمُوا امْتِحَانَاتٍ خَاصَّةً لِيَدْخُلُوا الْجَامِعَةَ.
+In both countries, children have to take special exams to go to university. => فِي الْبَلَدَيْنِ كِلَيْهِمَا يَجِبُ عَلَى الْأَطْفَالِ أَنْ يُقَدِّمُوا امْتِحَانَاتٍ خَاصَّةً لِيَدْخُلُوا الْجَامِعَةَ.
+When do students in Britain take special exams? => مَتَى يُقَدِّمُ الطُّلَّابُ فِي بَرِيطَانِيَا امْتِحَانَاتٍ خَاصَّةً؟
+when they are eighteen => فِي سِنِّ الثَّامِنَةَ عَشْرَةَ
+They have to pass special exams. => يَجِبُ أَنْ يَنْجَحُوا فِي امْتِحَانَاتٍ خَاصَّةٍ.
+Which sentence do you hear? => أَيَّ جُمْلَةٍ [[تَسْمَعُ|تَسْمَعِينَ]]؟
+
+# ------------------------------------------------------------ lessons
+@lesson u1l1
+@tell t2
+text: كَلِمَةُ where تَعْنِي «أَيْنَ»، وَنَسْأَلُ بِهَا عَنِ الْمَكَانِ. فِي الْجَوَابِ نَقُولُ in، وَمَعْنَاهَا «فِي»، ثُمَّ اسْمَ الْمَكَانِ.
+@tell t3
+text: بَعْضُ الْكَلِمَاتِ نَكْتُبُ فِيهَا الْحَرْفَ h وَلَا نَلْفِظُهُ أَبَدًا، [[اضْغَطْ|اضْغَطِي]] عَلَى الْكَلِمَةِ [[وَاسْمَعْ|وَاسْمَعِي]] ذَلِكَ.
+@q q2 G
+@q q7 G
+@q q10 G
+
+@lesson u1l2
+@tell t4
+text: have to وَ has to مَعْنَاهُمَا «يَجِبُ». مَعَ I وَ we وَ they وَ you نَقُولُ have to، وَمَعَ he وَ she وَ it نَقُولُ has to. وَالْفِعْلُ بَعْدَهُمَا يَبْقَى كَمَا هُوَ.
++eg: We **have to** arrive on time. => يَجِبُ أَنْ نَصِلَ فِي الْوَقْتِ الْمُحَدَّدِ.
++eg: She **has to** wear a school uniform. => يَجِبُ أَنْ تَلْبَسَ الزِّيَّ الْمَدْرَسِيَّ.
+@tell t5
+text: don't have to وَ doesn't have to مَعْنَاهُمَا «لَا يَلْزَمُ»، أَيْ: الْأَمْرُ لَيْسَ وَاجِبًا. نَقُولُ doesn't مَعَ he وَ she وَ it، وَنَقُولُ don't مَعَ الْبَاقِي.
++eg: We **don't have to** do homework at school. => لَا يَلْزَمُنَا أَنْ نَكْتُبَ الْوَظِيفَةَ فِي الْمَدْرَسَةِ.
+@q q13 G
+h: [[اسْتَبْدِلْ|اسْتَبْدِلِي]] كُلَّ اسْمٍ بِضَمِيرٍ: شَخْصٌ وَاحِدٌ مِثْلُ he وَ she يَأْخُذُ has to، وَأَمَّا الْجَمَاعَةُ مِثْلُ they وَ we فَتَأْخُذُ have to مِثْلَ I وَ you فِي الْجَدْوَلِ.
+@q q19 G
+
+@lesson u1l3
+@tell t6
+text: لِنَسْأَلَ «هَلْ يَجِبُ؟» نَبْدَأُ السُّؤَالَ بِـ Do أَوْ Does. نَقُولُ Does مَعَ he وَ she وَ it، وَنَقُولُ Do مَعَ الْبَاقِي. وَفِي الْجَوَابِ الْقَصِيرِ نُكَرِّرُ الْكَلِمَةَ نَفْسَهَا، وَيَبْقَى have to كَمَا هُوَ.
++eg: **Do** you have to follow instructions? => هَلْ يَجِبُ أَنْ [[تَتَّبِعَ|تَتَّبِعِي]] التَّعْلِيمَاتِ؟
++eg: Yes, we **do**. => نَعَمْ، يَجِبُ عَلَيْنَا.
+@q q24 G
+@q q25 G
+@q q33
+i: مَعْنَاهَا: «يَجِبُ أَنْ ___ فِي غُرْفَةِ الصَّفِّ». [[اخْتَرْ|اخْتَارِي]] فِعْلًا: listen = نُصْغِيَ، read = نَقْرَأَ، write = نَكْتُبَ، walk = نَمْشِيَ
+@q q34
+i: مَعْنَاهَا: «لَا يَلْزَمُنَا أَنْ نُحْضِرَ ___ إِلَى الْمَدْرَسَةِ». [[اخْتَرْ|اخْتَارِي]] شَيْئًا: food = طَعَامًا، toys = دُمًى، games = أَلْعَابًا، pets = حَيَوَانَاتٍ أَلِيفَةً
+
+@lesson u1l4
+@q q35 G
+@q q37 noi
+b: مَعْنَى الْجُمْلَةِ الْمَطْلُوبَةِ: «فِي سُورِيَةَ يَذْهَبُ الْأَطْفَالُ إِلَى مَدْرَسَةِ التَّعْلِيمِ الْأَسَاسِيِّ فِي سِنِّ …».
+@q q38 noi
+b: مَعْنَى الْجُمْلَةِ الْمَطْلُوبَةِ: «يَبْدَؤُونَ الْمَرْحَلَةَ الثَّانَوِيَّةَ فِي سِنِّ …».
+@q q39 noi
+b: مَعْنَى الْجُمْلَةِ الْمَطْلُوبَةِ: «فِي سُورِيَةَ يَذْهَبُ الْأَطْفَالُ إِلَى الرَّوْضَةِ فِي سِنِّ …».
+@q q40 noi
+b: مَعْنَى الْجُمْلَةِ الْمَطْلُوبَةِ: «فِي بَرِيطَانِيَا يَذْهَبُ الْأَطْفَالُ إِلَى الرَّوْضَةِ فِي سِنِّ …».
+@q q41
+b: Syria = سُورِيَةُ، وَ Britain = بَرِيطَانِيَا.
+@q q46 G

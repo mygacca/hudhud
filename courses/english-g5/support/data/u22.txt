@@ -1,0 +1,109 @@
+# english-g5s · u22 Then and Now
+
+@gloss
+moon | الْقَمَرُ | -
+children | الْأَطْفَالُ | -
+park | الْحَدِيقَةُ | -
+in the past | فِي الْمَاضِي | -
+nowadays | هَذِهِ الْأَيَّامَ | -
+market | السُّوقُ | -
+shop | يَتَسَوَّقُ، الْمَتْجَرُ | -
+online | عَبْرَ الْإِنْتِرْنِتِ | -
+tomorrow | غَدًا | -
+Eid | الْعِيدُ | -
+will get | سَأَحْصُلُ عَلَى | -
+pocket money | الْمَصْرُوفُ (الْعِيدِيَّةُ) | -
+excited | مُتَحَمِّسٌ | -
+prepared | جَهَّزَتْ | -
+everything | كُلُّ شَيْءٍ | -
+sweets | الْحَلْوَى | -
+mosque | الْمَسْجِدُ | -
+women | النِّسَاءُ | -
+gathered | اجْتَمَعَ | -
+family home | بَيْتُ الْعَائِلَةِ | -
+most people | مُعْظَمُ النَّاسِ | -
+wonderful | رَائِعَةٌ | -
+bought | اشْتَرَيْتُ | -
+sewed | خَاطَ | -
+really | حَقًّا | -
+new moon | الْهِلَالُ | -
+interesting time | وَقْتٌ مُمْتِعٌ | -
+lights | الْأَضْوَاءُ | -
+ate | أَكَلْنَا | -
+travelled/travel | سَافَرَ، يُسَافِرُ | -
+animals | الْحَيَوَانَاتُ | -
+plane | الطَّائِرَةُ | -
+Festival of Colours | مِهْرَجَانُ الْأَلْوَانِ | -
+watches | يُشَاهِدُ | -
+sent/sends | أَرْسَلَ، يُرْسِلُ | -
+letters | الرَّسَائِلُ | -
+emails | الرَّسَائِلُ الْإِلِكْتُرُونِيَّةُ | -
+helped | سَاعَدْتُ | -
+cookies | الْبَسْكَوِيتُ | -
+grandmother | الْجَدَّةُ | -
+
+@dict
+She ___ at the moon. => ___ إِلَى الْقَمَرِ.
+She pointed at the moon. => أَشَارَتْ إِلَى الْقَمَرِ.
+The children ___ in the park. => الْأَطْفَالُ ___ فِي الْحَدِيقَةِ.
+The children played in the park. => لَعِبَ الْأَطْفَالُ فِي الْحَدِيقَةِ.
+What did people do in the past? => مَاذَا كَانَ النَّاسُ يَفْعَلُونَ فِي الْمَاضِي؟
+They went to the market to shop. => كَانُوا يَذْهَبُونَ إِلَى السُّوقِ لِيَتَسَوَّقُوا.
+What do people do nowadays? => مَاذَا يَفْعَلُ النَّاسُ هَذِهِ الْأَيَّامَ؟
+They shop online nowadays. => يَتَسَوَّقُونَ عَبْرَ الْإِنْتِرْنِتِ هَذِهِ الْأَيَّامَ.
+Tomorrow is Eid! I will get pocket money. I'm excited! => غَدًا الْعِيدُ! سَأَحْصُلُ عَلَى الْعِيدِيَّةِ. أَنَا مُتَحَمِّسٌ!
+Mum prepared everything for Eid! Sweets, clothes and coffee. => جَهَّزَتْ أُمِّي كُلَّ شَيْءٍ لِلْعِيدِ: الْحَلْوَى وَالْمَلَابِسَ وَالْقَهْوَةَ!
+Nowadays, we know it's Eid from TV. In the past, people saw the moon and knew it's Eid from the mosque! => هَذِهِ الْأَيَّامَ نَعْرِفُ أَنَّهُ الْعِيدُ مِنَ التِّلْفَازِ. وَفِي الْمَاضِي كَانَ النَّاسُ يَرَوْنَ الْهِلَالَ، وَيَعْرِفُونَ أَنَّهُ الْعِيدُ مِنَ الْمَسْجِدِ!
+In the past, women gathered in the family home to make Eid sweets, but nowadays most people buy sweets from the shop. => فِي الْمَاضِي كَانَتِ النِّسَاءُ يَجْتَمِعْنَ فِي بَيْتِ الْعَائِلَةِ لِيَصْنَعْنَ حَلْوَى الْعِيدِ، أَمَّا الْيَوْمَ فَمُعْظَمُ النَّاسِ يَشْتَرُونَ الْحَلْوَى مِنَ الْمَتْجَرِ.
+My clothes are wonderful! I bought them from the shops but in the past, women sewed clothes for their children. => مَلَابِسِي رَائِعَةٌ! اشْتَرَيْتُهَا مِنَ الْمَتَاجِرِ، لَكِنْ فِي الْمَاضِي كَانَتِ النِّسَاءُ يَخِطْنَ الْمَلَابِسَ لِأَطْفَالِهِنَّ.
+I am really happy! => أَنَا سَعِيدٌ حَقًّا!
+Nowadays, we know it's Eid from TV. => هَذِهِ الْأَيَّامَ نَعْرِفُ أَنَّهُ الْعِيدُ مِنَ التِّلْفَازِ.
+In the past, people saw the moon and knew it's Eid from the mosque! => وَفِي الْمَاضِي كَانَ النَّاسُ يَرَوْنَ الْهِلَالَ، وَيَعْرِفُونَ أَنَّهُ الْعِيدُ مِنَ الْمَسْجِدِ!
+When people saw the new moon, they knew ... => عِنْدَمَا رَأَى النَّاسُ الْهِلَالَ عَرَفُوا أَنَّ …
+it is Eid => الْيَوْمَ عِيدٌ
+Mothers gathered to make sweets. => اجْتَمَعَتِ الْأُمَّهَاتُ لِيَصْنَعْنَ الْحَلْوَى.
+A lot of people ... sweets nowadays. => كَثِيرٌ مِنَ النَّاسِ … الْحَلْوَى هَذِهِ الْأَيَّامَ.
+buy => يَشْتَرُونَ
+My clothes are wonderful! => مَلَابِسِي رَائِعَةٌ!
+I bought them from the shops but in the past, women sewed clothes for their children. => اشْتَرَيْتُهَا مِنَ الْمَتَاجِرِ، لَكِنْ فِي الْمَاضِي كَانَتِ النِّسَاءُ يَخِطْنَ الْمَلَابِسَ لِأَطْفَالِهِنَّ.
+The boy ... his clothes. => الْوَلَدُ … مَلَابِسَهُ.
+likes => يُحِبُّ
+Mum prepared everything for Eid => جَهَّزَتْ أُمِّي كُلَّ شَيْءٍ لِلْعِيدِ.
+I will get pocket money. => سَأَحْصُلُ عَلَى الْعِيدِيَّةِ.
+Nowadays, we know it's Eid from the mosque. => هَذِهِ الْأَيَّامَ نَعْرِفُ أَنَّهُ الْعِيدُ مِنَ الْمَسْجِدِ.
+In the past, women sewed clothes for their children. => فِي الْمَاضِي كَانَتِ النِّسَاءُ يَخِطْنَ الْمَلَابِسَ لِأَطْفَالِهِنَّ.
+We had an interesting time. => قَضَيْنَا وَقْتًا مُمْتِعًا.
+Lights were on the water. => كَانَتِ الْأَضْوَاءُ عَلَى الْمَاءِ.
+That was wonderful. => كَانَ ذَلِكَ رَائِعًا.
+We ate delicious food. => أَكَلْنَا طَعَامًا لَذِيذًا.
+We were all ... => كُنَّا جَمِيعًا …
+happy => سُعَدَاءَ
+People ___ on animals in the past. => النَّاسُ ___ عَلَى الْحَيَوَانَاتِ فِي الْمَاضِي.
+travelled => سَافَرُوا
+Nowadays, they ___ by plane. => هَذِهِ الْأَيَّامَ ___ بِالطَّائِرَةِ.
+travel => يُسَافِرُونَ
+In the past, he went to the Festival of Colours. => فِي الْمَاضِي كَانَ يَذْهَبُ إِلَى مِهْرَجَانِ الْأَلْوَانِ.
+Nowadays, he watches it on TV. => هَذِهِ الْأَيَّامَ يُشَاهِدُهُ عَلَى التِّلْفَازِ.
+In the past, she sent letters to her friends. => فِي الْمَاضِي كَانَتْ تُرْسِلُ الرَّسَائِلَ إِلَى صَدِيقَاتِهَا.
+Nowadays, she ___ emails. => هَذِهِ الْأَيَّامَ ___ رَسَائِلَ إِلِكْتُرُونِيَّةً.
+sends => تُرْسِلُ
+I helped my mum to make cookies => سَاعَدْتُ أُمِّي فِي صُنْعِ الْبَسْكَوِيتِ.
+What do you do nowadays => مَاذَا [[تَفْعَلُ|تَفْعَلِينَ]] هَذِهِ الْأَيَّامَ؟
+In the past, women made Eid sweets together. => فِي الْمَاضِي كَانَتِ النِّسَاءُ يَصْنَعْنَ حَلْوَى الْعِيدِ مَعًا.
+Nowadays, we buy sweets from the shop. => هَذِهِ الْأَيَّامَ نَشْتَرِي الْحَلْوَى مِنَ الْمَتْجَرِ.
+In the past, my grandmother sewed clothes for her children. => فِي الْمَاضِي كَانَتْ جَدَّتِي تَخِيطُ الْمَلَابِسَ لِأَطْفَالِهَا.
+Nowadays, my mother buys clothes from the shops. => هَذِهِ الْأَيَّامَ تَشْتَرِي أُمِّي الْمَلَابِسَ مِنَ الْمَتَاجِرِ.
+In the past, people went to the market to shop. => فِي الْمَاضِي كَانَ النَّاسُ يَذْهَبُونَ إِلَى السُّوقِ لِيَتَسَوَّقُوا.
+d => -
+id => -
+t => -
+
+@lesson u22l1
+@tell t2
+text: لِنَسْأَلَ عَمَّا فَعَلَهُ النَّاسُ قَدِيمًا نَقُولُ: What did people do in the past؟ وَنُجِيبُ بِالْفِعْلِ فِي الْمَاضِي. وَلِنَسْأَلَ عَمَّا يَفْعَلُونَهُ الْآنَ نَقُولُ: What do people do nowadays؟ وَنُجِيبُ بِالْفِعْلِ فِي الْحَاضِرِ.
+
+@lesson u22l3
+@tell t5 u22lt/k1
+text: in the past تَعْنِي «فِي الْمَاضِي»، وَمَعَهَا نَكْتُبُ الْفِعْلَ فِي الْمَاضِي، مِثْلُ went «ذَهَبَ». وَ nowadays تَعْنِي «هَذِهِ الْأَيَّامَ»، وَمَعَهَا نَكْتُبُ الْفِعْلَ فِي الْحَاضِرِ، وَنُضِيفُ s مَعَ he وَ she فِي الْحَاضِرِ.
++eg: In the past, people **went** to the market to shop. => فِي الْمَاضِي كَانَ النَّاسُ يَذْهَبُونَ إِلَى السُّوقِ لِيَتَسَوَّقُوا.
++eg: Nowadays, my mother **buys** clothes from the shops. => هَذِهِ الْأَيَّامَ تَشْتَرِي أُمِّي الْمَلَابِسَ مِنَ الْمَتَاجِرِ.

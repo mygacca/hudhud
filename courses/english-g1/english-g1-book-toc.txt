@@ -1,0 +1,164 @@
+تفريغ نصي لصفحات المحتويات (Contents) من كتاب الطالب، اللغة الإنكليزية، الصف الأول
+=========================================================================
+ثلاث صفحات قبل ص ٧، بلا أرقام مطبوعة. النص منقول كما هو مطبوع، والأعمدة: Unit | Language Target | Function | Phonics | Page.
+هذا الملف ليس دفعة صفحات: لا يدخل في add_pages.py، وهو مرجع لبنية الكتاب وللأهداف اللغوية.
+المادة: english-g1
+
+=========================================================================
+Contents
+=========================================================================
+Unit 1 | Hello! | ص ٧–٩
+  Language Target: Hello, I'm Mary. How are you? / I'm fine. Thank you. / What's your name? I'm Tom. / Good morning. Goodbye.
+  Function: Greeting and responding / Introducing yourself
+  Phonics: —
+
+Unit 2 | My Classroom | ص ١٠–١٢
+  Language Target: What's this? It's a pencil.
+  Function: Asking about classroom objects
+  Phonics: —
+
+Unit 3 | In the Classroom | ص ١٣–١٥
+  Language Target: Stand up, please! Sit down. Open the book. Close the book. Come here. Listen. / Numbers (1 -5)
+  Function: Giving commands / Counting
+  Phonics: the 'l' sound
+
+Unit 4 | A Boy and a Girl | ص ١٦–١٨
+  Language Target: I'm a boy. I'm a girl. He's a boy. She's a girl. How many boys? Three
+  Function: Telling the gender / Counting
+  Phonics: the 'o' sound
+
+Unit 5 | Revision 1 | ص ١٩–٢١
+  Language Target: Revision of previous vocabulary and structures.
+  Function: Revision of previous functions
+  Phonics: —
+
+Unit 6 | Colours | ص ٢٢–٢٤
+  Language Target: What colour is this/your book? It's red. / Is this a pencil? Is it red? Yes, it is. No, it isn't. / My bag is black.
+  Function: Describing what colour something is / Asking about colours
+  Phonics: the 't' sound'
+
+Unit 7 | My Body | ص ٢٥–٢٧
+  Language Target: What is this? It's my nose. / Is it your head? Yes, it is. No, it isn't. / Days of the week.
+  Function: Asking about parts of the body / Naming the days of the week
+  Phonics: the 'c' sound
+
+Unit 8 | My Family | ص ٢٨–٣٠
+  Language Target: This is my mother. Who's this/he/she? / This/He is my father.
+  Function: Talking and asking about family members
+  Phonics: the 'a' sound
+
+Unit 9 | My Birthday | ص ٣١–٣٣
+  Language Target: How old are you? How old is he/she? / How old is Tom's sister? She's six. / Numbers (6 -10)
+  Function: Asking about how old someone is / Counting
+  Phonics: the 'd' sound
+
+Phonics Corner 1 | ص ٣٤
+  Pronunciation of words with the initial consonant (c)
+
+Unit 10 | Revision 2 | ص ٣٥–٣٧
+  Language Target: Revision of previous vocabulary and structures
+  Function: Revision of previous functions
+
+Unit 11 | My House | ص ٣٨–٤٠
+  Language Target: Where is Ted? He is/isn't in the kitchen. / The ball is in the box. The ball is on the table.
+  Function: Talking about parts of a house / Talking about location
+  Phonics: the 'f' sound
+
+Unit 12 | Clothes | ص ٤١–٤٣
+  Language Target: Who's that/she? She is Mary. / This/That is Mary. Mary has a green dress.
+  Function: Asking about people / Describing what people are wearing. Asking about possessions
+  Phonics: the 'h' sound / the 'p' sound
+
+Unit 13 | Food | ص ٤٤–٤٦
+  Language Target: Is this my sandwich? What do you like? / I like chicken. It is delicious.
+  Function: Asking about food / Expressing likes
+  Phonics: the 'i' sound / the 'k' sound
+
+Unit 14 | Seasons | ص ٤٧–٤٩
+  Language Target: What is your favourite season? It's summer. / It is cold in the winter.
+  Function: Asking about the favourite season / Describing weather
+  Phonics: the 'n' sound / the 'g' sound
+
+Phonics Corner 2 | ص ٥٠
+  Pronunciation of words with the final consonant (t)
+
+Unit 15 | Revision 3 | ص ٥١–٥٣
+  Language Target: Revision of previous vocabulary and structures.
+  Function: Revision of previous functions
+
+Unit 16 | Animals | ص ٥٤–٥٦
+  Language Target: There is/are...... .Is /Are there? / Yes, there is/are. No, there isn't/aren't. / The cat is small. / There are small rabbits.
+  Function: Asking about animals / Describing animals
+  Phonics: the 's' sound / the 'b' sound
+
+Unit 17 | Vehicles | ص ٥٧–٥٩
+  Language Target: What's this/that? It's a bus. / Is the plane fast? The bus/ It's fast.
+  Function: Asking about transportation / Describing transportation
+  Phonics: the 'm' sound / the 'j' sound
+
+Unit 18 | Jobs | ص ٦٠–٦٢
+  Language Target: He's/She's a teacher. / Is she a teacher? / Yes, she is./No, she isn't. She is a nurse.
+  Function: Talking about jobs. / Asking about jobs
+  Phonics: the 'r' sound / the 'v' sound
+
+Unit 19 | In the Park | ص ٦٣–٦٥
+  Language Target: What is that? It's a tree. / Where is the butterfly? It is on the grass. / The ball is next to/under the box.
+  Function: Asking about nature / Asking about location
+  Phonics: the 'e' sound / the 'q' sound
+
+Phonics Corner 3 | ص ٦٦
+  Pronunciation of rhyming words with the final letters (ox)
+
+Unit 20 | Revision 4 | ص ٦٧–٦٩
+  Language Target: Revision of previous vocabulary and structures
+  Function: Revision of previous functions
+
+Unit 21 | Music | ص ٧٠–٧٢
+  Language Target: What's this? It's a piano. / Is that Lama's piano? / Yes, it is /No, it isn't.
+  Function: Asking about musical instruments / Asking about possessions
+  Phonics: the 'z' sound
+
+Unit 22 | At the Beach | ص ٧٣–٧٥
+  Language Target: We can jump. Can you run? / Yes, I can. /No, I can't.
+  Function: Talking about abilities / Asking about abilities.
+  Phonics: the 'w' sound / the 'x' sound
+
+Unit 23 | Sports | ص ٧٦–٧٨
+  Language Target: I can play football. What is your favourite sport? Football. / I like /don't like football.
+  Function: Talking about abilities / Asking about sports / Expressing likes /dislikes
+  Phonics: the 'u' sound / the 'y' sound
+
+Unit 24 | Look at Me | ص ٧٩–٨١
+  Language Target: You are tall /short. They are slim. / Is she tall? No, she isn't. She is short.
+  Function: Describing people / Asking about appearance
+  Phonics: —
+
+Phonics Corner 4 | ص ٨٢
+  Pronunciation of rhyming words with the final letters (en)
+
+Unit 25 | Revision 5 | ص ٨٣–٨٥
+  Language Target: Revision of previous vocabulary and structures
+  Function: Revision of previous functions
+
+story | Bumbo | ص ٨٩–٩٤
+  Function: Reinforcing listening skills
+
+story | Little Red Riding Hood | ص ٩٥–١٠٠
+  Function: Reinforcing listening skills
+
+Picture dictionary | ص ١٠١
+  Function: Reinforcing vocabulary
+
+=========================================================================
+ملاحظات على المحتويات (من المفرِّغ، وليست من نص الكتاب)
+=========================================================================
+- الوحدة ٣: يذكر المحتوى «Open the book. Close the book. Listen.» بينما صفحات ١٣–١٥ فيها Stand up / Sit down / Come here / Close the window / Open the door / Open your book, please؛ و«Close the book.» يظهر في ص ١٩ (Revision 1) و«Listen.» لا يظهر في ص ١٣–١٥.
+- الوحدة ٤: يذكر المحتوى «How many boys? Three» ناقصة، وفي ص ١٧ المطبوع «How many boys? Two boys.» و«How many girls? Three girls.»
+- الوحدة ٦: سطر الأصوات مطبوع «the 't' sound'» بعلامة اقتباس زائدة في آخره.
+- الوحدة ٨: «Who's this/he/she?» كما هي مطبوعة؛ والوحدة ١٢: «Who's that/she?» كما هي مطبوعة.
+- ركن الأصوات ١ (ص ٣٤) يسبق المراجعة ٢ (ص ٣٥–٣٧)، وهكذا كل ركن (٥٠، ٦٦، ٨٢) يسبق المراجعة التالية.
+
+=========================================================================
+أخطاء الكتاب في هذه الصفحات
+=========================================================================
+- (لا شيء مؤكَّد في الصفحات الثلاث؛ الملاحظات أعلاه فروق بين المحتويات والوحدات وليست أخطاء طباعة)

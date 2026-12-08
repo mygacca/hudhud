@@ -1,0 +1,126 @@
+# english-g5s · u19 Food
+
+@gloss
+bread | الْخُبْزُ | -
+water | الْمَاءُ | -
+there is | يُوجَدُ (لِلْمُفْرَدِ) | -
+there are | يُوجَدُ (لِلْجَمْعِ) | -
+some | بَعْضُ | -
+any | أَيُّ شَيْءٍ | -
+honey | الْعَسَلُ | -
+bananas | الْمَوْزُ | -
+table | الطَّاوِلَةُ | -
+how many | كَمْ عَدَدُ | -
+how much | كَمْ مِقْدَارُ | -
+lemons | اللَّيْمُونُ | -
+sugar | السُّكَّرُ | -
+hungry | جَائِعٌ | -
+shall we | هَلْ (نَفْعَلُ) | -
+how about | مَا رَأْيُكَ بِـ | -
+let's | هَيَّا | -
+dough | الْعَجِينُ | -
+fridge | الثَّلَّاجَةُ | -
+roll out | نَفْرُدُ | -
+round shape | شَكْلٌ دَائِرِيٌّ | -
+spread | نَدْهُنُ | -
+tomato sauce | صَلْصَةُ الطَّمَاطِمِ | -
+grated cheese | الْجُبْنُ الْمَبْشُورُ | -
+sure | طَبْعًا | -
+add | نُضِيفُ | -
+mushrooms | الْفُطْرُ | -
+olives | الزَّيْتُونُ | -
+peppers | الْفُلْفُلُ | -
+on the top | فِي الْأَعْلَى | -
+bake | نَخْبِزُ | -
+oven | الْفُرْنُ | -
+minutes | دَقَائِقُ | -
+milk | الْحَلِيبُ | -
+coffee | الْقَهْوَةُ | -
+left | بَاقٍ | -
+butter | الزُّبْدَةُ | -
+apples | التُّفَّاحُ | -
+pie | الْفَطِيرَةُ | -
+eggs | الْبَيْضُ | -
+salt | الْمِلْحُ | -
+oil | الزَّيْتُ | -
+onion | الْبَصَلُ | -
+cucumber | الْخِيَارُ | -
+
+@dict
+I ___ the bread. => أَنَا ___ الْخُبْزَ.
+I slice the bread. => أُقَطِّعُ الْخُبْزَ شَرَائِحَ.
+I ___ the water. => أَنَا ___ الْمَاءَ.
+I boil the water. => أَغْلِي الْمَاءَ.
+There is some honey on the table. => يُوجَدُ بَعْضُ الْعَسَلِ عَلَى الطَّاوِلَةِ.
+There are some bananas on the table. => يُوجَدُ بَعْضُ الْمَوْزِ عَلَى الطَّاوِلَةِ.
+I ___ to school. => أَنَا ___ إِلَى الْمَدْرَسَةِ.
+I walk to school. => أَمْشِي إِلَى الْمَدْرَسَةِ.
+We ___ to our friends. => نَحْنُ ___ مَعَ أَصْدِقَائِنَا.
+We talk to our friends. => نَتَحَدَّثُ مَعَ أَصْدِقَائِنَا.
+Joe => جُو
+Alex => أَلِكْس
+Joe: I'm hungry. What shall we eat? => جُو: أَنَا جَائِعٌ. مَاذَا نَأْكُلُ؟
+Alex: How about pizza! Let's make it. There is some dough in the fridge. => أَلِكْس: مَا رَأْيُكَ بِالْبِيتْزَا! هَيَّا نَصْنَعُهَا. يُوجَدُ بَعْضُ الْعَجِينِ فِي الثَّلَّاجَةِ.
+Joe: Great! First we roll out the dough into a round shape. After that, we spread some tomato sauce and grated cheese. Do we have any? => جُو: رَائِعٌ! أَوَّلًا نَفْرُدُ الْعَجِينَ بِشَكْلٍ دَائِرِيٍّ، بَعْدَ ذَلِكَ نَدْهُنُ عَلَيْهِ صَلْصَةَ الطَّمَاطِمِ وَالْجُبْنَ الْمَبْشُورَ. هَلْ عِنْدَنَا مِنْهُمَا؟
+Alex: Sure. We usually use them for pasta. => أَلِكْس: طَبْعًا. نَسْتَعْمِلُهُمَا عَادَةً لِلْمَعْكَرُونَةِ.
+Joe: Good. Next, we add some mushrooms, olives and peppers on the top. => جُو: جَيِّدٌ. بَعْدَهَا نُضِيفُ فِي الْأَعْلَى بَعْضَ الْفُطْرِ وَالزَّيْتُونِ وَالْفُلْفُلِ.
+Joe: Finally, we bake it in the oven for about fifteen minutes. => جُو: أَخِيرًا نَخْبِزُهَا فِي الْفُرْنِ نَحْوَ خَمْسَ عَشْرَةَ دَقِيقَةً.
+How many lemons are there? => كَمْ لَيْمُونَةً يُوجَدُ؟
+There are three lemons. => يُوجَدُ ثَلَاثُ لَيْمُونَاتٍ.
+How much sugar is there? => كَمْ مِقْدَارُ السُّكَّرِ الْمَوْجُودِ؟
+There isn't any. => لَا يُوجَدُ شَيْءٌ.
+First, we roll out the dough. => أَوَّلًا نَفْرُدُ الْعَجِينَ.
+After that, we add some tomato sauce. => بَعْدَ ذَلِكَ نُضِيفُ بَعْضَ صَلْصَةِ الطَّمَاطِمِ.
+Next, we add some mushrooms. => بَعْدَهَا نُضِيفُ بَعْضَ الْفُطْرِ.
+I'm hungry. => أَنَا جَائِعٌ.
+What shall we eat? => مَاذَا نَأْكُلُ؟
+How about pizza! => مَا رَأْيُكَ بِالْبِيتْزَا!
+Let's make it. => هَيَّا نَصْنَعُهَا.
+Joe and Alex are making pasta. => جُو وَأَلِكْس يَصْنَعَانِ الْمَعْكَرُونَةَ.
+Joe and Alex are making pizza. => جُو وَأَلِكْس يَصْنَعَانِ الْبِيتْزَا.
+There is some dough in the fridge. => يُوجَدُ بَعْضُ الْعَجِينِ فِي الثَّلَّاجَةِ.
+There isn't any dough in the fridge. => لَا يُوجَدُ عَجِينٌ فِي الثَّلَّاجَةِ.
+Good. => جَيِّدٌ.
+Next, we add some mushrooms, olives and peppers on the top. => بَعْدَهَا نُضِيفُ فِي الْأَعْلَى بَعْضَ الْفُطْرِ وَالزَّيْتُونِ وَالْفُلْفُلِ.
+Finally, we bake it in the oven for about fifteen minutes. => أَخِيرًا نَخْبِزُهَا فِي الْفُرْنِ نَحْوَ خَمْسَ عَشْرَةَ دَقِيقَةً.
+They bake the pizza in the oven. => يَخْبِزَانِ الْبِيتْزَا فِي الْفُرْنِ.
+Do we have any? => هَلْ عِنْدَنَا مِنْهُ؟
+Finally we bake it in the oven. => أَخِيرًا نَخْبِزُهَا فِي الْفُرْنِ.
+How ___ milk do you drink? => كَمْ مِقْدَارُ الْحَلِيبِ الَّذِي [[تَشْرَبُهُ|تَشْرَبِينَهُ]]؟
+How much milk do you drink? => كَمْ مِقْدَارُ الْحَلِيبِ الَّذِي [[تَشْرَبُهُ|تَشْرَبِينَهُ]]؟
+There isn't ___ coffee left. => لَمْ يَبْقَ ___ قَهْوَةٍ.
+There isn't any coffee left. => لَمْ يَبْقَ شَيْءٌ مِنَ الْقَهْوَةِ.
+There ___ some butter in the fridge. => يُوجَدُ بَعْضُ الزُّبْدَةِ فِي الثَّلَّاجَةِ.
+There is some butter in the fridge. => يُوجَدُ بَعْضُ الزُّبْدَةِ فِي الثَّلَّاجَةِ.
+How ___ apples do you need for the pie? => كَمْ تُفَّاحَةً [[تَحْتَاجُ|تَحْتَاجِينَ]] لِلْفَطِيرَةِ؟
+How many apples do you need for the pie? => كَمْ تُفَّاحَةً [[تَحْتَاجُ|تَحْتَاجِينَ]] لِلْفَطِيرَةِ؟
+There is some sugar. => يُوجَدُ بَعْضُ السُّكَّرِ.
+How much butter is there? => كَمْ مِقْدَارُ الزُّبْدَةِ الْمَوْجُودَةِ؟
+There isn't any butter. => لَا تُوجَدُ زُبْدَةٌ.
+How many eggs are there? => كَمْ بَيْضَةً يُوجَدُ؟
+There aren't any eggs. => لَا يُوجَدُ بَيْضٌ.
+How many peppers are there => كَمْ حَبَّةَ فُلْفُلٍ يُوجَدُ؟
+How many peppers are there? => كَمْ حَبَّةَ فُلْفُلٍ يُوجَدُ؟
+There are two peppers => يُوجَدُ حَبَّتَا فُلْفُلٍ.
+There are two peppers. => يُوجَدُ حَبَّتَا فُلْفُلٍ.
+
+@lesson u19l1
+@tell t2
+text: There is وَ There are مَعْنَاهُمَا «يُوجَدُ». نَقُولُ There is مَعَ شَيْءٍ لَا نَعُدُّهُ (مِثْلُ الْعَسَلِ)، وَنَقُولُ There are مَعَ أَشْيَاءَ كَثِيرَةٍ نَعُدُّهَا (مِثْلُ الْمَوْزِ).
++eg: There **is** some honey on the table. => يُوجَدُ بَعْضُ الْعَسَلِ عَلَى الطَّاوِلَةِ.
++eg: There **are** some bananas on the table. => يُوجَدُ بَعْضُ الْمَوْزِ عَلَى الطَّاوِلَةِ.
+@q q6
+i: (silent l = الْحَرْفُ l صَامِتٌ · sounded l = الْحَرْفُ l مَلْفُوظٌ)
+
+@lesson u19l2
+@tell t4 u19lt/k2
+text: How many تَعْنِي «كَمْ عَدَدُ؟» لِلْأَشْيَاءِ الَّتِي نَعُدُّهَا، وَ How much تَعْنِي «كَمْ مِقْدَارُ؟» لِلْأَشْيَاءِ الَّتِي لَا نَعُدُّهَا. وَإِذَا لَمْ يَكُنْ عِنْدَنَا شَيْءٌ نَقُولُ: There isn't any، أَيْ «لَا يُوجَدُ شَيْءٌ».
++eg: How many lemons are there? => كَمْ لَيْمُونَةً يُوجَدُ؟
++eg: How much sugar is there? => كَمْ مِقْدَارُ السُّكَّرِ الْمَوْجُودِ؟
+
+@lesson u19l3
+@tell t6 u19lt/k1
+text: مَعَ مَا نَعُدُّهُ (eggs, peppers) نَقُولُ How many وَ are. وَمَعَ مَا لَا نَعُدُّهُ (sugar, butter) نَقُولُ How much وَ is. وَنَقُولُ some «بَعْضُ» فِي الْجُمْلَةِ الْمُثْبَتَةِ، وَ any فِي النَّفْيِ وَالسُّؤَالِ.
++eg: There aren't **any** eggs. => لَا يُوجَدُ بَيْضٌ.
+@q q24
+i: (countable = يُعَدُّ · uncountable = لَا يُعَدُّ)
