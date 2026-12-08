@@ -116,16 +116,27 @@ function backBar(title, act, extra) {
 function scrWelcome() {
   return '<main class="screen"><div class="center-col welcome">' + hoopoe(150, 'happy') +
     '<h1 class="h1">أهلًا بك في هُدهود!</h1>' +
-    '<p class="sub">دروس المنهاج المدرسي على شكل لعبة: درب ونجوم وملصقات. لنبدأ بإضافة أول طفل.</p>' +
+    '<p class="sub">دروس المنهاج المدرسي على شكل لعبة: درب ونجوم وملصقات. ' + (SITE ? 'أنشئ ملفك واختر صفّك لتبدأ.' : 'لنبدأ بإضافة أول طفل.') + '</p>' +
     '<div style="width:100%;max-width:360px;margin-top:16px"><button type="button" class="btn" data-act="add-profile" data-k="add">' +
     ico('plus', 24) + '<span>إضافة طفل</span></button></div></div></main>';
+}
+
+/* ---------- نسخة الموقع: تنزيل المواد ---------- */
+function scrLoading() {
+  var err = state.loadErr;
+  return '<main class="screen"><div class="center-col welcome">' + hoopoe(130, err ? 'sad' : 'idle') +
+    (err
+      ? '<h1 class="h1">تعذّر تنزيل المواد</h1><p class="sub">تحقّق من الاتصال بالإنترنت ثم أعد المحاولة. يكفي الاتصال مرة واحدة، فبعدها تعمل اللعبة بلا إنترنت.</p>' +
+        '<div style="width:100%;max-width:360px;margin-top:16px"><button type="button" class="btn" data-act="site-retry" data-k="site-retry">إعادة المحاولة</button></div>'
+      : '<h1 class="h1" role="status">جارٍ تنزيل المواد…</h1><p class="sub">مرة واحدة فقط، ثم تعمل اللعبة بلا إنترنت.</p>') +
+    '</div></main>';
 }
 
 /* ---------- اختيار الطفل ---------- */
 function scrProfiles() {
   var cards = store.profiles.map(function (p) {
     return '<button type="button" class="pcard" data-act="pick-profile" data-id="' + esc(p.id) + '" data-k="pp-' + esc(p.id) + '">' +
-      avatarBadge(p.avatar) + '<span class="nm">' + esc(p.name) + '</span><span class="gr">الصف ' + GRADE_NAMES[p.grade] + '</span></button>';
+      avatarBadge(p.avatar) + '<span class="nm">' + esc(p.name) + '</span><span class="gr">' + gradesText(p) + '</span></button>';
   }).join('');
   cards += '<button type="button" class="pcard add" data-act="add-profile" data-k="add"><span class="plus-ring">' + ico('plus', 30) +
     '</span><span class="nm" style="font-size:19px">إضافة طفل</span></button>';
@@ -138,8 +149,8 @@ function scrProfiles() {
 
 /* ---------- نموذج الطفل (إضافة / تعديل) ---------- */
 function newForm(p) {
-  return p ? { id: p.id, name: p.name, gender: p.gender, grade: p.grade, avatar: p.avatar }
-    : { id: null, name: '', gender: '', grade: 0, avatar: 'cat' };
+  return p ? { id: p.id, name: p.name, gender: p.gender, grade: p.grade, more: (p.more || []).slice(), avatar: p.avatar }
+    : { id: null, name: '', gender: '', grade: 0, more: [], avatar: 'cat' };
 }
 function formValid(f) {
   return !!(f && String(f.name).trim() && (f.gender === 'm' || f.gender === 'f') && f.grade >= 1 && f.grade <= 6);
@@ -152,6 +163,14 @@ function scrForm() {
   };
   var grades = '';
   for (var g = 1; g <= 6; g++) grades += seg('grade', g, GRADE_NAMES[g], f.grade === g);
+  /* صفوف أخرى (3.4): في الموقع تُعرض الصفوف التي فيها مواد فقط */
+  var avail = SITE ? catalogGrades() : [1, 2, 3, 4, 5, 6];
+  var more = avail.filter(function (gg) { return gg !== f.grade; }).map(function (gg) {
+    var on = (f.more || []).indexOf(gg) !== -1;
+    return '<button type="button" data-act="form-more" data-v="' + gg + '" data-k="fm-' + gg + '" aria-pressed="' + (on ? 'true' : 'false') + '">' + GRADE_NAMES[gg] + '</button>';
+  }).join('');
+  var availNote = SITE && avail.length
+    ? '<p class="sub" style="font-size:14px;margin-top:6px">فيها مواد الآن: ' + gradesText({ grade: avail[0], more: avail.slice(1) }) + '.</p>' : '';
   var avs = AVATAR_KEYS.map(function (k) {
     return '<button type="button" data-act="form-set" data-f="avatar" data-v="' + k + '" data-k="fs-avatar-' + k +
       '" aria-pressed="' + (f.avatar === k ? 'true' : 'false') + '" aria-label="' + AVATARS[k].label + '">' + avatarBadge(k, 'sm', 44) + '</button>';
@@ -162,9 +181,10 @@ function scrForm() {
     '<input id="f-name" class="text-in" type="text" maxlength="24" autocomplete="off" value="' + esc(f.name) + '" data-k="f-name"></div>' +
     '<div class="field"><span class="lbl" id="l-g">ولد أم بنت؟</span><div class="seg" role="group" aria-labelledby="l-g">' +
     seg('gender', 'm', 'ولد', f.gender === 'm') + seg('gender', 'f', 'بنت', f.gender === 'f') + '</div></div>' +
-    '<div class="field"><span class="lbl" id="l-gr">الصف</span><div class="seg" role="group" aria-labelledby="l-gr">' + grades + '</div></div>' +
+    '<div class="field"><span class="lbl" id="l-gr">الصف</span><div class="seg" role="group" aria-labelledby="l-gr">' + grades + '</div>' + availNote + '</div>' +
+    (more && f.grade ? '<div class="field"><span class="lbl" id="l-more">صفوف أخرى أيضًا (اختياري)</span><div class="seg wrap" role="group" aria-labelledby="l-more">' + more + '</div></div>' : '') +
     '<div class="field"><span class="lbl" id="l-a">الشخصية</span><div class="seg avatars" role="group" aria-labelledby="l-a">' + avs + '</div></div>' +
-    '<p class="sub" style="font-size:15px">تخاطب اللعبة الطفل بصيغته (أحسنتَ أو أحسنتِ)، وتعرض مواد صفّه.</p>' +
+    '<p class="sub" style="font-size:15px">تخاطب اللعبة الطفل بصيغته (أحسنتَ أو أحسنتِ)، وتعرض مواد صفّه وما اختاره من صفوف أخرى.</p>' +
     '<button type="button" class="btn" data-act="save-profile" data-k="save"' + (formValid(f) ? '' : ' disabled') + '>حفظ</button>' +
     '</div></main>';
 }
@@ -173,12 +193,28 @@ function scrForm() {
 function scrSubjects() {
   var p = activeProfile();
   var list = coursesFor(p);
-  var tiles = COURSES.length ? '' : '<div class="notice" role="status" style="grid-column:1/-1;display:flex;flex-direction:column;gap:10px;align-items:flex-start">' +
+  var gs = profileGrades(p);
+  var tiles = (COURSES.length || SITE) ? '' : '<div class="notice" role="status" style="grid-column:1/-1;display:flex;flex-direction:column;gap:10px;align-items:flex-start">' +
     '<span>لم تُضَف أي مادة بعد. يضيفها وليّ الأمر من لوحته: «المناهج» ثم «اختيار ملف».</span>' +
     '<button type="button" class="btn ghost small" data-act="parent" data-k="parent-empty">' + ico('lock', 22) + '<span>لوحة وليّ الأمر</span></button></div>';
+  var notice = '';
+  if (SITE && SITE_ERR) {
+    notice += '<div class="notice danger" role="alert" style="margin:12px 16px 0;display:flex;flex-direction:column;gap:10px;align-items:flex-start">' +
+      '<span>تعذّر تنزيل بعض المواد. تحقّق من الاتصال بالإنترنت.</span>' +
+      '<button type="button" class="btn ghost small" data-act="site-retry" data-k="site-retry">إعادة المحاولة</button></div>';
+  }
+  if (SITE && !list.length && !SITE_ERR) {
+    notice += '<div class="notice" role="status" style="margin:12px 16px 0;display:flex;flex-direction:column;gap:10px;align-items:flex-start">' +
+      '<span>' + esc(T('لا توجد مواد ل' + gradesText(p) + ' بعد. [[يمكنك|يمكنكِ]] اختيار صف آخر من «صفوفي».')) + '</span>' +
+      '<button type="button" class="btn ghost small" data-act="my-grades" data-k="my-grades-empty">صفوفي</button></div>';
+  }
+  var grid = function (g, soon) {
+  var tiles = '';
   SUBJECT_KEYS.forEach(function (sk) {
-    var cs = list.filter(function (c) { return c.subject === sk; });
+    /* المادة التجريبية (sample) من صف آخر تُعرض مع صفّ الطفل الأساسي كما في 3.3 */
+    var cs = list.filter(function (c) { return c.subject === sk && (c.grade === g || (soon && c.sample && gs.indexOf(c.grade) === -1)); });
     if (!cs.length) {
+      if (!soon) return;
       tiles += '<button type="button" class="stile soon" data-subject="' + sk + '" data-act="soon" data-k="s-' + sk + '">' +
         '<span class="sicon" aria-hidden="true">' + subjectIcon(sk, 30) + '</span>' +
         '<span class="nm">' + SUBJECTS[sk].name + '</span><span class="meta">لم تُضَف بعد</span></button>';
@@ -196,12 +232,23 @@ function scrSubjects() {
         '<span class="bar" aria-hidden="true"><span style="width:' + pct + '%"></span></span></button>';
     });
   });
+  return tiles;
+  };
+  /* صفّ الطفل أولًا ومعه «قريبًا» للمواد التي لم تُضَف، ثم كل صف أضافه بموادّه فقط */
+  var sections;
+  if (gs.length === 1) sections = '<div class="sgrid">' + tiles + grid(gs[0], true) + '</div>';
+  else {
+    sections = gs.map(function (g, i) {
+      var t = grid(g, i === 0);
+      return t ? '<h2 class="sec-title">الصف ' + GRADE_NAMES[g] + '</h2><div class="sgrid">' + t + '</div>' : '';
+    }).join('');
+  }
   return '<header class="topbar">' +
     '<button type="button" class="icon-btn" data-act="switch-profile" data-k="switch" aria-label="تبديل الطفل" style="width:auto;gap:8px;padding:0 4px">' +
     avatarBadge(p.avatar, 'sm', 42) + '</button>' +
     '<h1 class="h1" style="flex:1;font-size:22px">مواد ' + esc(p.name) + '</h1>' + statsHtml(p) + '</header>' +
     '<main class="screen"><p class="sub read" style="margin:12px 18px 6px">' + H('[[اخْتَرْ|اخْتَارِي]] مَادَّةً [[لِتَبْدَأَ|لِتَبْدَئِي]]') + '</p>' +
-    '<div class="sgrid">' + tiles + '</div>' +
+    notice + sections +
     (COURSES.length ? '<div class="center-col" style="padding:14px 16px 8px"><button type="button" class="link-btn" data-act="parent" data-k="parent-subjects">' +
       ico('lock', 22) + '<span>لوحة وليّ الأمر</span></button></div>' : '') +
     '</main>' + navHtml('path');
@@ -402,12 +449,13 @@ function scrMe() {
   return '<header class="topbar"><h1 class="h1" style="flex:1">أنا</h1>' + statsHtml(p) + '</header>' +
     '<main class="screen">' +
     '<div class="card me-card">' + avatarBadge(p.avatar) + '<div><div class="nm">' + esc(p.name) + '</div>' +
-    '<div class="sub">الصف ' + GRADE_NAMES[p.grade] + '، ' + countWord(p.stats.lessons, { zero: 'لم يكتمل أي درس بعد', one: 'درس واحد مكتمل', two: 'درسان مكتملان', few: 'دروس مكتملة', many: 'درسًا مكتملًا', hundred: 'درس مكتمل' }) + '</div></div></div>' +
+    '<div class="sub">' + gradesText(p) + '، ' + countWord(p.stats.lessons, { zero: 'لم يكتمل أي درس بعد', one: 'درس واحد مكتمل', two: 'درسان مكتملان', few: 'دروس مكتملة', many: 'درسًا مكتملًا', hundred: 'درس مكتمل' }) + '</div></div></div>' +
     '<h2 class="sec-title">هذا الأسبوع</h2><div class="card week">' + week + '</div>' +
     '<h2 class="sec-title">الإعدادات</h2><div class="card rows">' +
     sw('toggle-autoread', p.autoRead, 'قراءة الأسئلة بصوت', voiceNote) +
     sw('toggle-sound', store.sound, 'المؤثرات الصوتية', '') + '</div>' +
     '<div class="center-col" style="padding:18px 16px 26px;gap:4px">' +
+    '<button type="button" class="link-btn" data-act="my-grades" data-k="my-grades">' + ico('book', 22) + '<span>صفوفي</span></button>' +
     '<button type="button" class="link-btn" data-act="switch-profile" data-k="switch">' + ico('swap', 22) + '<span>تبديل الطفل</span></button>' +
     '<button type="button" class="link-btn" data-act="parent" data-k="parent">' + ico('lock', 22) + '<span>لوحة وليّ الأمر</span></button></div>' +
     '</main>' + navHtml('me');
@@ -474,7 +522,7 @@ function scrParent() {
     }).join('');
     return '<div class="card kid-card" style="margin:0 16px 14px;padding:14px">' +
       '<div style="display:flex;align-items:center;gap:12px">' + avatarBadge(p.avatar, 'sm', 42) +
-      '<div style="flex:1"><div class="rl" style="font-size:19px;font-weight:800">' + esc(p.name) + '</div><div class="rs">الصف ' + GRADE_NAMES[p.grade] +
+      '<div style="flex:1"><div class="rl" style="font-size:19px;font-weight:800">' + esc(p.name) + '</div><div class="rs">' + gradesText(p) +
       '، ' + num(p.stars) + ' نجمة</div></div>' +
       '<button type="button" class="btn ghost small" data-act="edit-profile" data-id="' + esc(p.id) + '" data-k="edit-' + esc(p.id) + '">تعديل</button></div>' +
       '<div style="margin-top:10px">' + (prog || '<div class="rs">لا توجد مواد لصفّه بعد.</div>') + '</div>' +
@@ -515,7 +563,7 @@ function scrParent() {
       '<textarea id="code-in" class="code-box" data-k="code-in" placeholder="HUD1:...">' + esc(pv.importText) + '</textarea>' +
       '<button type="button" class="btn ghost small" style="width:100%" data-act="import" data-k="import">استيراد</button>' +
       (pv.msg ? '<p class="sub" role="status" style="font-size:15px">' + esc(pv.msg) + '</p>' : '') +
-      '</div>' + saveCopyCard();
+      '</div>' + (SITE ? '' : saveCopyCard());
   }
   return backBar('لوحة وليّ الأمر', 'parent-back') + tabs +
     '<main class="screen" id="pt-panel" role="tabpanel" aria-labelledby="pt-' + tab + '">' +
@@ -561,21 +609,21 @@ function courseRowHtml(c, open) {
     '<span class="crow-chev" aria-hidden="true">' + ico('chev', 20) + '</span></button>';
   if (!open) return '<div class="crow-wrap" data-subject="' + esc(c.subject) + '">' + head + '</div>';
   var info = '<div class="rs">' + SUBJECTS[c.subject].name + '، الصف ' + GRADE_NAMES[c.grade] +
-    (c.fromLib ? '' : ' · مضمّنة في الملف') + (c.hasSupport ? ' · فيها وضع الدعم' : '') + '</div>' +
+    (SITE ? '' : c.fromLib ? '' : ' · مضمّنة في الملف') + (c.hasSupport ? ' · فيها وضع الدعم' : '') + '</div>' +
     (cov ? '<div class="rs">تغطية الكتاب: ' + num(cov.pct) + '٪ من ' + num(cov.total) + ' بندًا' + (cov.missing ? '، ' + num(cov.missing) + ' غير مغطّى' : '') + '</div>' : '');
   var acts = pv.confirmRemove === c.id
     ? '<div class="crow-acts"><button type="button" class="btn small danger" data-act="course-remove-yes" data-id="' + cid + '" data-k="rmy-' + cid + '">احذفها من هذا الجهاز</button>' +
       '<button type="button" class="btn ghost small" data-act="course-remove-no" data-k="rmn-' + cid + '">تراجع</button></div>'
     : '<div class="crow-acts">' +
       (cov ? '<button type="button" class="btn ghost small" data-act="coverage" data-id="' + cid + '" data-k="cov-' + cid + '">التغطية</button>' : '') +
-      '<button type="button" class="btn ghost small" data-act="course-file" data-id="' + cid + '" data-k="cf-' + cid + '">تنزيل ملفها</button>' +
-      (c.fromLib ? '<button type="button" class="btn ghost small" data-act="course-remove" data-id="' + cid + '" data-k="rm-' + cid + '">حذف</button>' : '') + '</div>';
+      (SITE ? '' : '<button type="button" class="btn ghost small" data-act="course-file" data-id="' + cid + '" data-k="cf-' + cid + '">تنزيل ملفها</button>') +
+      (c.fromLib && !SITE ? '<button type="button" class="btn ghost small" data-act="course-remove" data-id="' + cid + '" data-k="rm-' + cid + '">حذف</button>' : '') + '</div>';
   return '<div class="crow-wrap open" data-subject="' + esc(c.subject) + '">' + head +
     '<div class="crow-body" id="cd-' + cid + '">' + info + acts + '</div></div>';
 }
 function coursesListHtml() {
   var pv = state.parent;
-  if (!COURSES.length) return '<div class="card rows"><div class="row"><div class="rs">لا توجد مواد بعد. أضف أول مادة من الأعلى.</div></div></div>';
+  if (!COURSES.length) return '<div class="card rows"><div class="row"><div class="rs">' + (SITE ? 'لا توجد مواد لصفوف أطفالك بعد.' : 'لا توجد مواد بعد. أضف أول مادة من الأعلى.') + '</div></div></div>';
   var single = COURSES.length === 1;
   var byGrade = {};
   COURSES.forEach(function (c) { (byGrade[c.grade] = byGrade[c.grade] || []).push(c); });
@@ -600,6 +648,14 @@ function libSizeHtml() {
 }
 function curriculaSection() {
   var pv = state.parent;
+  if (SITE) {
+    return '<p class="sub" style="margin:0 16px 12px;font-size:15px">مواد هذا الموقع يضيفها فريق هُدهود، وتظهر للأطفال وحدها حين تُنشر. ' +
+      'وهنا مواد صفوف الأطفال على هذا الجهاز وتغطيتها للكتاب.</p>' +
+      '<h2 class="sec-title">مواد صفوف أطفالك' + (COURSES.length ? ' <span class="sec-n">' + countWord(COURSES.length, W_COURSES) + '</span>' : '') + '</h2>' +
+      coursesListHtml() +
+      (CATALOG.length ? '<p class="sub" style="margin:14px 16px 0;font-size:14px">في الموقع الآن ' + countWord(CATALOG.length, W_COURSES) + ' ل' +
+        gradesText({ grade: catalogGrades()[0], more: catalogGrades().slice(1) }) + '.</p>' : '');
+  }
   var chosen = pv.pkgName
     ? '<div class="row" style="border-bottom:none"><div><div class="rl">' + esc(pv.pkgName) + '</div><div class="rs">' +
       num(Math.max(1, Math.round(pv.pkgText.length / 1024))) + ' ك.ب</div></div>' +

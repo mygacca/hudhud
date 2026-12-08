@@ -55,7 +55,11 @@ python3 tools/add_pages.py <course> "<book title>" courses/<course>/<course>[-s<
 python3 courses/islamic-g4/islamic-g4_check.py deliver/<unit>.hudhud.json
 # full engine suite, only when engine/src changed
 python3 scripts/check.py --engine
+# the site (engine 3.4 --site): build it as GitHub Actions does, then check it in a browser
+bash scripts/build_site.sh /tmp/site && python3 scripts/site_test.py /tmp/site
 ```
+
+- **The game is the site** https://mygacca.github.io/hudhud/ (`docs/site-plan.md`). When the user merges a pull request into `main` that changes `courses/` or `engine/`, `.github/workflows/pages.yml` validates every course file, builds the site, checks it in a browser and publishes it. Courses are added only this way: the site has no adding from the parent panel. Before opening the pull request for a unit, run the two site commands above.
 
 - The tools a session needs install themselves at the start of every cloud session (`.claude/settings.json` runs `setup/install_pkgs.sh`): Python Playwright for `check.py`, and poppler for transcription. If one is still missing (the first session, before this repository is merged): `bash setup/install_pkgs.sh` with `CLAUDE_CODE_REMOTE=true`, or `pip install --break-system-packages playwright`. `check.py` uses the session's own Chrome (`$CHROME_PATH`): never run `playwright install`.
 - **The `english-g5` support layer** (`knowledge/subjects/05-subject-english-g5s.md`): its tools and translations are in `courses/english-g5/support/`, with the base file `english-g5-base.hudhud.json` beside them (the style file's `../step4.json`). The scripts still carry their old paths (`/home/claude/phaseA/support`, `/home/claude/skillwork/…`), and `need.sh` calls a `render.py` the archive does not hold. Before the first change to this layer, propose the path fixes to the user and wait.
