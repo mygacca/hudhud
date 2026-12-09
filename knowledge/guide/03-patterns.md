@@ -3,7 +3,7 @@
 > مكتبة الأنماط: لكل نشاط في الكتاب نمطٌ يقول كيف يُبنى في هُدهود، بأسطر الصيغة المختصرة.
 > إن لم تجد نمطًا فابنِ بأقربها، ثم اقترح نمطًا جديدًا (بروتوكول التوسيع في 00).
 
-**Version 2.5** · updated 12 Oct 2026
+**Version 2.6** · updated 9 Dec 2026
 
 **How to use:** for each activity in the lesson, find its pattern here and apply it. If none fits, build with the closest and propose a new pattern in the same shape (`00-readme.md`, expansion protocol). Examples come from English grade 4 (`english-g4`); `u2l1` = unit 2, lesson 1. Syntax: `references/hud-format.md`.
 
@@ -238,6 +238,31 @@
 - **Build:** about 12 hand-picked items from the units of the block (P19's forms: find the error, listen and build, listen and choose the meaning), in groups; each group opens with a copy of the revision unit's own rules or words card (add a row for a rule of the block it lacks). `cv:` points to the revision inventory line that reviews the same rule (the validator accepts only the unit's own items).
 - **Example:** `english-g5` u6lr, u12lr, u18lr, u24lr.
 
+> **P21–P30** were written for one subject and stay in its style file until a second subject needs them: P21–P24 in `subjects/05-subject-islamic-g4.md` (Quran passage, hadith, behaviour table, «ماذا تفعل لو»), P25–P29 in `subjects/05-subject-arabic-g4.md` (the Arabic text, grammar rule, spelling, expression, «ألعب وأتعلّم»), P30 in `subjects/05-subject-arabic-g2.md`.
+
+## P31 «أعرب» (parse a word)
+
+- **Where:** Arabic, any grade that parses («مثال معرب»، «أعرب ما تحته خطّ»، «أعرب كلمات الجملة»، an i'rab table). The child cannot type an i'rab, so each form becomes a choice.
+- **Build:**
+  1. The book's **«مثال معرب»** is the rule's `show`, one step per word, in the book's words and fully vowelled: `step: التَّلَامِيذُ => فَاعِلٌ مَرْفُوعٌ، وَعَلَامَةُ رَفْعِهِ الضَّمَّةُ` (only when its sentence is not asked elsewhere).
+  2. **«أعرب ما تحته خطّ»** → `mc` «مَا إِعْرَابُ (قِصَصَ) فِي الْجُمْلَةِ؟» with three i'rab lines from the same rule (فَاعِلٌ مَرْفُوعٌ… / مَفْعُولٌ بِهِ مَنْصُوبٌ… / اسْمٌ مَجْرُورٌ…); the right one in the book's words.
+  3. **The sign alone** → `fill` «وَعَلَامَةُ رَفْعِهِ ___» with three signs (الْأَلِفُ / الضَّمَّةُ / الْوَاوُ).
+  4. **«أعرب كلمات الجملة»** → `match` word ⇔ its i'rab, at most four pairs (the book's own card game form).
+  5. **A whole i'rab table** («أستخرج… وأعربه»، «أصمّم جدولاً») → `sort` by role (فَاعِلٌ / مَفْعُولٌ بِهِ / اسْمٌ مَجْرُورٌ) and a `fill` of the sign.
+- **Example:** `arabic-g5` u4-2l2 (الفاعل والمفعول به), u5-3l2 (المضاف إليه), u6-2l2 (الجارّ والمجرور).
+- **Watch:** every i'rab line fully vowelled, as the book prints it; the three lines of an `mc` come from the rule being taught, never a role the child has not met; a pronoun on a noun is مضاف إليه, on a verb مفعول به, so ask both when the unit teaches both.
+
+## P32 A speaking or writing form with a printed model
+
+- **Where:** «أتواصل شفويّاً» or «أعبّر كتابيّاً» when the book prints a model text and its elements (a report, a place description, a letter, a summary, character information, diaries). Without a printed model the activity is excluded (oral talk or open writing).
+- **Build:**
+  1. `tell` with the form's elements as rows: `row: الْمُقَدِّمَةُ => الزَّمَانُ، الْمَكَانُ، الْمُشَارِكُونَ، الْمَهَمَّةُ`.
+  2. The model text as a reading card (`kind: reading`).
+  3. `show` that finds one element in the model.
+  4. Questions on the model: `mc` / `fill` «مَا عُنْوَانُ التَّقْرِيرِ؟»; `sort` of the model's lines into its elements (صِفَاتٌ خَارِجِيَّةٌ / دَاخِلِيَّةٌ); `order` of the elements or of a summary's steps; `mc` «أَيْنَ نَكْتُبُ مُرْفَقَاتِ التَّقْرِيرِ؟».
+- **Example:** `arabic-g5` u4-2l4 (التقرير), u4-3l4 (وصف المكان), u5-1l4 (التلخيص), u5-3l4 (معلومات عن شخصيّة), u6-2l4 (اليوميّات).
+- **Watch:** the writing task itself («أكتب تقريراً عن…») is excluded with its reason; every key is read off the printed model, not from what a good report "should" contain.
+
 ---
 
 ## Index of common traps
@@ -275,3 +300,4 @@
 - **2.3** (6 Oct 2026): P18 phonics corner (one letter, two sounds, and rhyme) from `english-g2` u5l1; P06 and P07 on rebuilding "Listen and number" when the first box is filled, and splitting a long dialogue into two four-line `seq` questions; P02 on warning blocks needing `ok:` and `no:`, and on taking a revision lesson's worked example from the earlier unit's page; P09 on the "design your card" project as three personal sentences; P12 on splitting a revision unit by concept and on board games; P14 on `letters:` for a beginner reader; three new traps.
 - **2.4** (12 Oct 2026): from the `english-g5` course (Phase A): P03 puts the whole text in a `tx` card with widened passages and copy rules; P12 asks for real reference cards in revision lessons; new P19 unit test and P20 cumulative review; five traps (distractors building a second valid sentence, tile form giving the answer away, *a/an*, feeling vs event adjectives, in the past vs nowadays).
 - **2.5** (12 Oct 2026): P08 without Arabic-letter pronunciation (the user's decision; engine 3.2 speaks every touched word).
+- **2.6** (9 Dec 2026): new P31 «أعرب» and P32 a speaking or writing form with a printed model, from the `arabic-g5` course (12 units, built 9 Dec 2026), approved by the user; a note on where P21–P30 are kept.
