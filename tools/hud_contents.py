@@ -98,6 +98,7 @@ for u in d['units']:
     w('')
     w('بطاقة الدليل:')
     for g in x['guide']:
+        if isinstance(g, str): g = {'p': g}   # a plain-text guide block (e.g. a verse) shows as a paragraph
         k=list(g)[0]; v=g[k]
         if k=='h': w(f"  # {c(v)}")
         elif k=='p': w(f"    {c(v)}")

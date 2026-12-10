@@ -3,7 +3,7 @@
 > نصّ المادة يُفرَّغ أولًا في «محادثة تفريغ» خاصة: صفحات الكتاب دفعةً دفعة، بوصفٍ للصور يكفي للبناء دون رؤية الصفحة، وخريطة تدلّ على مكان كل وحدة. ثم تُبنى الوحدات في «محادثات البناء» من النص المحفوظ، بلا صور، فتتّسع المحادثة لوحدات أكثر.
 > كل شيء يُحفظ في Google Drive في ملفات مجمّعة: مجلد «هُدهود» ← مجلد لكل صف ← مجلد لكل مادة، وفيه ملف المادة الكامل وملف محتوياته وكتابها المفرّغ وخريطته. يُحدَّث الملف المجمّع بعد كل وحدة أو دفعة. يبقى في المشروع الأدلة وملفات الأسلوب وخريطة المواد فقط.
 
-**Version 5.1** · 26 Nov 2026 · Google Drive holds gathered files only: one course file, one contents file, one book text and one map per subject (or term), in «هُدهود» → grade → subject; pictures are described by their evidence only
+**Version 5.2** · 10 Dec 2026 · Google Drive holds gathered files only: one course file, one contents file, one book text and one map per subject (or term), in «هُدهود» → grade → subject; pictures are described by their evidence only
 
 Files saved in Google Drive (§7), **gathered**: each subject folder holds the whole subject's course file, its contents file, the book's text and its text map, one file each (per term for the book and the map). A new batch of pages is added to the book file, a new unit to the course file, and the file is replaced (§7). Per-unit files (the unit file, its preview and contents) are sent to the user and not kept in Drive. The project keeps only the guides, the style files and the subjects map.
 
@@ -352,6 +352,7 @@ for u in d['units']:
     w('')
     w('بطاقة الدليل:')
     for g in x['guide']:
+        if isinstance(g, str): g = {'p': g}   # a plain-text guide block (e.g. a verse) shows as a paragraph
         k=list(g)[0]; v=g[k]
         if k=='h': w(f"  # {c(v)}")
         elif k=='p': w(f"    {c(v)}")
@@ -390,6 +391,7 @@ The grade and subject folder ids are listed in `subjects/00-subjects-map.md`; us
 
 ## Change log
 
+- **5.2** (10 Dec 2026): `hud_contents.py` (§6) reads a guide block written as plain text (a verse in `islamic-g2`'s unit guides) as a paragraph; it stopped with an error before. Every other course's contents file is unchanged by it. At the user's request.
 - **5.1** (26 Nov 2026): the user's decision: Drive holds gathered files, not per-unit or per-batch files: per subject one course file, one contents file, one book text and one map (per term for the book and map), updated after each unit or batch by replacing the file; folders by grade, then subject, no subfolders. Per-unit files are sent to the user only. Reason: the user wants each subject as one file, as the game reads it.
 - **5.0** (26 Nov 2026): the user's decision: page texts, text maps, unit files and results move from the project to Google Drive («هُدهود» → `<course>` → `texts/`, `courses/`, `deliver/`); new §7 says how to find, read, write and replace files there; the gathered files and the contents file are also kept in `deliver/`. Reason: the project was at 70% of its capacity, and the user can open unit files on the phone from Drive. The guides, the style files and the subjects map stay in the project, because they are rewritten often and Drive cannot edit a file in place.
 - **4.1** (19 Oct 2026): the user's decision: pictures are described by their evidence only (the question rule, a list of what to leave out, a rough ceiling, an example, each person once per unit, a size check before saving). Reason: the first `english-g4` batch (pp. 8–10) came out four to five times longer than earlier batches, mostly decoration (socks, shoes, fonts, paper edges, unreadable map labels), costing about as much as the page images it replaces. That file stays as it is; the rule applies from the next batch.
