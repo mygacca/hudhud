@@ -4,7 +4,7 @@
 > لكل مادة نوعان من المحادثات: «محادثة تفريغ» تحوّل صفحات الكتاب كله إلى نص محفوظ في Google Drive، بوصفٍ للصور يكفي للبناء؛ ثم «محادثات بناء» تقرأ ذلك النص (من مهارة المعلّم الخاص إن أُضيف إليها) وتبني الوحدات وحدةً وحدة بلا صور، وتفحص كل وحدة بأمر واحد، وتحفظ ملف كل وحدة ونتائجها في Drive ملفًّا مستقلًّا.
 > ملف أسلوب المادة يتطوّر داخل محادثة البناء، ويُكتب في المشروع كل بضع وحدات وفي آخرها.
 
-**Version 4.3** · updated 9 Dec 2026
+**Version 4.4** · updated 10 Dec 2026
 
 ## The project
 
@@ -36,7 +36,7 @@ The knowledge is in four folders. Files keep their numbers, so `01`, `03`, `08` 
 
 | File | Contents |
 |---|---|
-| `subjects/05-subject-<course>.md` | the subject's header, lesson map, inventory marks, traps, exclusions, engine needs. Now: `arabic-g2`, `arabic-g4`, `arabic-g5`, `english-g2`, `english-g5`, `english-g5s` (the support layer inside `english-g5`: support mode per child), `islamic-g4`, `math-g2`, `math-g4`, `math-g5`, `science-g4`, `science-g5`, `social-g4`. `english-g4` has none (deleted; the user keeps a copy) |
+| `subjects/05-subject-<course>.md` | the subject's header, lesson map, inventory marks, traps, exclusions, engine needs. Now: `arabic-g2`, `arabic-g4`, `arabic-g5`, `english-g2`, `english-g5`, `english-g5s` (the support layer inside `english-g5`: support mode per child), `islamic-g2`, `islamic-g4`, `math-g2`, `math-g4`, `math-g5`, `science-g4`, `science-g5`, `social-g2`, `social-g4`. `english-g4` has none (deleted; the user keeps a copy) |
 | `subjects/06-subject-template.md` | template for a new subject's style file (first unit of a new subject) |
 
 **In Google Drive, not in the project** (`08` §7): «هُدهود» → «الصف …» → `<course>` → gathered files, no subfolders. Folder ids are in `subjects/00-subjects-map.md`.
@@ -116,6 +116,7 @@ On request, at any time: the course file, the contents file or the book text of 
 
 ## Change log
 
+- **4.4** (10 Dec 2026): `islamic-g2` and `social-g2` added to the list of style files under `subjects/` (15 subjects), at the user's request.
 - **4.3** (9 Dec 2026): `arabic-g5` added to the list of style files under `subjects/` (13 subjects), at the user's request.
 - **4.2** (8 Dec 2026): the list of style files under `subjects/` brought up to date with the files that exist (12 subjects; `english-g4` deleted), at the user's request. Reason: the list had fallen behind since 2.5.
 - **4.1** (26 Nov 2026): the user's decision: Drive holds gathered files per subject (course file, contents file, book text, map) in «هُدهود» → grade → subject (`08` 5.1); per-unit files are sent only.
