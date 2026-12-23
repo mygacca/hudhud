@@ -10,6 +10,7 @@ The user's project instructions are `knowledge/guide/project-instructions.md`, w
 - At the start of every session, read `knowledge/guide/project-instructions.md` in full and name its version in your first reply («تعليمات المشروع، الإصدار …»); then the start-of-conversation steps it lists.
 - That file and the guides change only by the protocol in `knowledge/guide/00-readme.md`, with the user's explicit go-ahead in the session (whole file, new version, change-log line). This `CLAUDE.md` follows the same rule.
 - Replies in Arabic and short. Build directly, then let the user review.
+- **Always give the game's link** in the final reply (the user's request, 23 Dec 2026): https://mygacca.github.io/hudhud/
 
 ## 2. Where everything is now
 
