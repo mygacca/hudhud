@@ -1,154 +1,143 @@
 # Subject style: Mathematics, grade 5 (`math-g5`)
 
-> أسلوب مادة الرياضيات للصف الخامس وحدها: رأس المادة، وخريطة الدروس، والجرد، والفخاخ المتوقَّعة، وحدود المحرّك.
-> ثُبّتت بنية الدرس وقواعد عرض الإحداثيات من أول درس (شبكة الإحداثيات)، وفيها خلل في المحرّك يمنع الأرقام اللاتينية حتى يُصلَح.
+> أسلوب مادة الرياضيات للصف الخامس وحدها: رأس المادة، وخريطة الدروس، والجرد، والعرض، والفخاخ، والمستبعَد، وحدود المحرّك، وأدوات البناء.
+> المصدر كتاب العام كاملاً (١٧٢ صفحة، ٥ وحدات) مفرَّغاً بالطريقة «أ» في Drive (`math-g5-book.txt`). الأرقام مشرقية في النص والصور معاً (قرار ١٥ ديسمبر)، والوحدة الأولى كلها مبنية من جديد.
 
-**Version 1.1** · updated 4 Oct 2026
+**Version 2.0** · 15 Dec 2026 (1.0–1.1 approved 4 Oct 2026; 2.0 from the rebuild of unit 1, the user's decisions of 15 Dec 2026)
 
-This file is for this subject only. General rules: `01`, `03`, `04`. Nothing is shared with the English subjects except the general rules and the picture templates.
+This file is for this subject only. General rules: `01`, `03`, `04`. The nearest precedents are `math-g4` (Eastern digits, numbers above 9999, geometry) and `math-g3` (drawn pictures, tools in the working directory).
 
 ## Course header (copied as is after `@course` in every unit)
 
 ```json
-{"id": "math-g5", "subject": "math", "grade": 5, "title": "الرياضيات", "digits": "latin", "source": "كتاب الطالب، الرياضيات، الصف الخامس: الوحدات ١–٥ (ص ٣–١٧٠)."}
+{"id": "math-g5", "subject": "math", "grade": 5, "title": "الرياضيات", "source": "كتاب التلميذ، الرياضيات، الصف الخامس (المركز الوطني لتطوير المناهج التربوية، ٢٠٢٥–٢٠٢٦): الوحدات ١–٥ (ص ٣–١٧٢)."}
 ```
 
-- `"digits": "latin"` (approved 4 Oct 2026): the book prints Latin digits, so the game should show the same digits. **Engine 3.1 drops this field from a course file added through the parent panel** (engine feature 4 below): until fixed, text and options show ١٢٣ while the drawn pictures show 123.
-- Lesson source `math-g5-<unit>.hud`; the check writes `deliver/math-g5-<unit>.hudhud.json`, e.g. `math-g5-u1-3.hudhud.json`.
+- **No `digits` field** (changed 15 Dec 2026). The book prints Latin digits, but engine 3.3.3 still drops `digits` from a course added through the parent panel (`HEAD_KEYS` in `01-core.js`), so the text would show ١٢٣ and the pictures 123. Every number is therefore written in Eastern digits in the `.hud` **and** in the pictures, as in `math-g2`…`math-g4`. If the engine is fixed and the user wants Latin digits, every unit must be rebuilt (pictures included); the generators make that one switch in `mg5.py` (`E()`).
+- Lesson source `math-g5-<unit>.hud`, written by `gen_<unit>.py`; the check writes `deliver/math-g5-<unit>.hudhud.json`.
+- One course for the whole year (the book is the whole year: units 1–5, pp. 3–172).
 
-## Lesson map (approved 4 Oct 2026)
+## Lesson map
 
-The book has five units of 5–10 lessons each (about 40 pages a unit), too large for one conversation. So **one book lesson = one Hudhud unit**, and «تمرينات الوحدة» is a Hudhud unit of its own (revision, P12). One conversation still builds one book lesson.
+**One book lesson = one Hudhud unit**; «تمرينات الوحدة» is a revision unit (`03` P12). Each Hudhud unit has 2–4 lessons (one per concept or «تعلّم» part, 9–13 independent questions each) and ends with a unit test `<uid>lt` (P19); a revision unit ends with a cumulative review `<uid>lr` (P20).
 
-- Unit id `u<book unit>-<book lesson>`; the unit exercises `u<book unit>-x`. Lesson ids `u1-3l1`, `u1-3l2`…
-- `order` = 1000 × book unit + 10 × book lesson (1030 = unit 1, lesson 3); the unit exercises 1000 × unit + 900. Gaps of 10 leave room for insertion.
+- Unit id `u<book unit>-<book lesson>`; the exercises `u<book unit>-x`. Lesson ids `u1-3l1`…, `u1-3lt`, `u1-xlr`.
+- `order` = 1000 × book unit + 10 × book lesson; the exercises 1000 × unit + 900.
 - `label` = «الوحدة الأولى: الدرس الأول» …; exercises «تمرينات الوحدة الأولى». `title` = the lesson name as printed.
-- A book lesson of 2–3 pages gives one Hudhud lesson; 6–8 pages give two or three, never splitting a concept.
-- The contents image is cut on the right: lesson numbers of units 1–2 are inferred from the row order.
 
-| Unit id | order | Book lesson | Pages |
-|---|---|---|---|
-| u1-1 | 1010 | الوحدة الأولى ١: شبكة الإحداثيات | 3–6 (built: 2 lessons) |
-| u1-2 | 1020 | ٢: التمثيلات البيانية بالخطوط | 7–9 |
-| u1-3 | 1030 | ٣: الأعداد الطبيعية | 10–14 |
-| u1-4 | 1040 | ٤: تقريب الأعداد الطبيعية | 15–18 |
-| u1-5 | 1050 | ٥: جمع الأعداد الطبيعية وطرحها | 19–22 |
-| u1-6 | 1060 | ٦: قياس الزوايا | 23–30 |
-| u1-7 | 1070 | ٧: متوازي الأضلاع | 31–35 |
-| u1-8 | 1080 | ٨: المعيّن | 36–39 |
-| u1-x | 1900 | تمرينات الوحدة الأولى | 40–43 |
-| u2-1 | 2010 | الوحدة الثانية ١: مقارنة الأعداد وترتيبها | 44–47 |
-| u2-2 | 2020 | ٢: ضرب الأعداد الطبيعية | 48–51 |
-| u2-3 | 2030 | ٣: المضاعف المشترك الأصغر | 52–53 |
-| u2-4 | 2040 | ٤: الكسور (1) | 54–57 |
-| u2-5 | 2050 | ٥: الكسور (2) | 58–61 |
-| u2-6 | 2060 | ٦: الأجزاء العشرية (1) | 62–65 |
-| u2-7 | 2070 | ٧: الأجزاء العشرية (2) | 66–71 |
-| u2-8 | 2080 | ٨: الأجزاء العشرية (3) | 72–76 |
-| u2-9 | 2090 | ٩: المستطيل | 77–80 |
-| u2-10 | 2100 | ١٠: المربع | 81–84 |
-| u2-x | 2900 | تمرينات الوحدة الثانية | 85–86 |
-| u3-1 | 3010 | الوحدة الثالثة ١: جمع الكسور وطرحها | 87–91 |
-| u3-2 | 3020 | ٢: قراءة الأعداد العشرية وكتابتها | 92–97 |
-| u3-3 | 3030 | ٣: ترتيب الأعداد العشرية | 98–103 |
-| u3-4 | 3040 | ٤: المثلث | 104–107 |
-| u3-5 | 3050 | ٥: الدائرة | 108–112 |
-| u3-6 | 3060 | ٦: المجسمات | 113–118 |
-| u3-x | 3900 | تمرينات الوحدة الثالثة | 119–121 |
-| u4-1 | 4010 | الوحدة الرابعة ١: جمع الأعداد العشرية وطرحها | 122–126 |
-| u4-2 | 4020 | ٢: ضرب عدد عشري بعدد طبيعي | 127–130 |
-| u4-3 | 4030 | ٣: مساحة المثلث | 131–135 |
-| u4-4 | 4040 | ٤: التشابه والتطابق | 136–138 |
-| u4-5 | 4050 | ٥: حركة الأشكال المتطابقة | 139–142 |
-| u4-x | 4900 | تمرينات الوحدة الرابعة | 143–145 |
-| u5-1 | 5010 | الوحدة الخامسة ١: أنماط قسمة عدد عشري | 146–147 |
-| u5-2 | 5020 | ٢: القسمة (1) | 148–149 |
-| u5-3 | 5030 | ٣: القسمة (2) | 150–152 |
-| u5-4 | 5040 | ٤: تحليل العدد | 153–154 |
-| u5-5 | 5050 | ٥: الطول | 155–158 |
-| u5-6 | 5060 | ٦: الكتلة | 159–161 |
-| u5-7 | 5070 | ٧: الحجم | 162–166 |
-| u5-8 | 5080 | ٨: الزمن | 167–169 |
-| u5-x | 5900 | تمرينات الوحدة الخامسة (numbered 9 in the contents) | 170–? |
+| Unit id | order | Book lesson | Pages | Built (15 Dec 2026): lessons, cards + questions |
+|---|---|---|---|---|
+| u1-1 | 1010 | الوحدة الأولى ١: شبكة الإحداثيات | 3–6 | 2 + test, 37 |
+| u1-2 | 1020 | ٢: التمثيلات البيانية بالخطوط | 7–9 | 2 + test, 39 |
+| u1-3 | 1030 | ٣: الأعداد الطبيعية | 10–14 | 4 + test, 61 |
+| u1-4 | 1040 | ٤: تقريب الأعداد الطبيعية | 15–18 | 3 + test, 50 |
+| u1-5 | 1050 | ٥: جمع الأعداد الطبيعية وطرحها | 19–22 | 2 + test, 43 |
+| u1-6 | 1060 | ٦: قياس الزوايا | 23–30 | 4 + test, 63 |
+| u1-7 | 1070 | ٧: متوازي الأضلاع | 31–35 | 3 + test, 50 |
+| u1-8 | 1080 | ٨: المعيّن | 36–39 | 2 + test, 37 |
+| u1-x | 1900 | تمرينات الوحدة الأولى | 40–43 | 3 + cumulative review, 50 |
+| u2-1 | 2010 | الوحدة الثانية ١: مقارنة الأعداد وترتيبها | 44–47 | |
+| u2-2 | 2020 | ٢: ضرب الأعداد الطبيعية | 48–51 | |
+| u2-3 | 2030 | ٣: المضاعف المشترك الأصغر | 52–53 | |
+| u2-4 | 2040 | ٤: الكسور (1) | 54–57 | |
+| u2-5 | 2050 | ٥: الكسور (2) | 58–61 | |
+| u2-6 | 2060 | ٦: الأجزاء العشرية (1) | 62–65 | |
+| u2-7 | 2070 | ٧: الأجزاء العشرية (2) | 66–71 | |
+| u2-8 | 2080 | ٨: الأجزاء العشرية (3) | 72–76 | |
+| u2-9 | 2090 | ٩: المستطيل | 77–80 | |
+| u2-10 | 2100 | ١٠: المربع | 81–84 | |
+| u2-x | 2900 | تمرينات الوحدة الثانية | 85–86 | |
+| u3-1 | 3010 | الوحدة الثالثة ١: جمع الكسور وطرحها | 87–91 | |
+| u3-2 | 3020 | ٢: قراءة الأعداد العشرية وكتابتها | 92–97 | |
+| u3-3 | 3030 | ٣: ترتيب الأعداد العشرية | 98–103 | |
+| u3-4 | 3040 | ٤: المثلث | 104–107 | |
+| u3-5 | 3050 | ٥: الدائرة | 108–112 | |
+| u3-6 | 3060 | ٦: المجسمات | 113–118 | |
+| u3-x | 3900 | تمرينات الوحدة الثالثة | 119–121 | |
+| u4-1 | 4010 | الوحدة الرابعة ١: جمع الأعداد العشرية وطرحها | 122–126 | |
+| u4-2 | 4020 | ٢: ضرب عدد عشري بعدد طبيعي | 127–130 | |
+| u4-3 | 4030 | ٣: مساحة المثلث | 131–135 | |
+| u4-4 | 4040 | ٤: التشابه والتطابق | 136–138 | |
+| u4-5 | 4050 | ٥: حركة الأشكال المتطابقة | 139–142 | |
+| u4-x | 4900 | تمرينات الوحدة الرابعة | 143–145 | |
+| u5-1 | 5010 | الوحدة الخامسة ١: أنماط قسمة عدد عشري | 146–147 | |
+| u5-2 | 5020 | ٢: القسمة (1) | 148–149 | |
+| u5-3 | 5030 | ٣: القسمة (2) | 150–152 | |
+| u5-4 | 5040 | ٤: تحليل العدد | 153–154 | |
+| u5-5 | 5050 | ٥: الطول | 155–158 | |
+| u5-6 | 5060 | ٦: الكتلة | 159–161 | |
+| u5-7 | 5070 | ٧: الحجم | 162–166 | |
+| u5-8 | 5080 | ٨: الزمن | 167–169 | |
+| u5-x | 5900 | تمرينات الوحدة الخامسة | 170–172 | |
 
-42 Hudhud units. **(ask)** Is this the whole year or part one of two? Where do the unit 5 exercises end?
+42 Hudhud units. Page ranges are checked against the Drive map for unit 1 only; check each later unit's range against `math-g5-map.txt` before building it. Unit 3's lessons are printed as 5, 6, 7 in the text (the contents page numbers them 4, 5, 6): ids follow the lesson name and this table.
+
+The three units built in October 2026 (u1-1 … u1-3, method «ج», never in the game, no file in Drive) were **rebuilt** from the transcription on 15 Dec 2026 at the user's request; nothing of them is kept.
 
 ## Source and inventory
 
-- The book comes as page images or PDF pages; **the printed page number** is the page id. The first lesson's images showed no page number, so pages were taken from the contents page in image order: ask the user to send pages in order, or with their numbers.
-- What an item is in this subject:
-  - a rule or definition line of the explanation box → `L.1…`;
-  - an answered example of the book → `0`, or `E1`, `E2` for several worked examples on a page (status *example*, shown in a `show`);
-  - each item of an exercise (one calculation, one figure, one comparison) → `<page>.<exercise>.<item>`;
-  - a word problem as one item; its sub-questions `a.1`, `b.2`.
-- Item id `<page>.<exercise>.<item>` (the converter adds `p`).
-- Box names as printed: «انطلاقة نشطة» (opening activity), «تعلّم» (explanation, parts ①②), «تحقّق من فهمك» (after each part), «تدرّب» (numbered exercises).
-- Item ids by box: `N` opening activity (`3.N.0` its answered example, `3.N.1`, `3.N.2a`…), `L` explanation lines, `C` check-your-understanding items, the exercise number for تدرّب (`6.1.3`, `6.2.a1`, `6.2.b`); `3.0.1` the introduction text and `3.0.2` the «سنتعلّم» objectives (status *present*, shown in the unit guide).
-- Question reference: `@src ص 3، انطلاقة نشطة 2أ`, `@src ص 4، تعلّم`, `@src ص 4، تحقّق من فهمك`, `@src ص 6، تدرّب 2ب`.
-- Every answer is computed from the book's own numbers and checked by hand (and by a quick Python calculation) before delivery: a wrong key teaches a wrong fact.
+- **The text:** `math-g5-book.txt` in the subject's Drive folder (method «أ», 11 Dec 2026), with its map `math-g5-map.txt`. **The user's decision (15 Dec 2026): build from the Drive text**, not from the older «ب+» copy still in the student-tutor skill, until the new `grade-5/math.md` is added to the skill. The notes file `grade-5/math-notes.md` in the skill checks answer keys only.
+- **Reading the text:** pages separated by 73 `=` with the printed number; operations written as printed (Latin, left to right); pictures in `[ ]`; the book's errors listed at the end of the file.
+- **Item id** `<page>.<box><exercise>.<item>` (the converter adds `p`): `0` introduction and «سنتعلّم» (status *present*, in the guide) · `N` انطلاقة نشطة · `L` تعلّم lines · `E1, E2` worked examples · `C` تحقّق من فهمك · `S` تعبير شفهي · `M` اصنع نموذجاً · `W` لنعمل معاً · `T` تدرّب · in a revision unit the exercise number alone (`40.1.a`, `41.5.3`). Examples: `12.T2.c`, `18.T8.g`, `28.T2.4`, `35.T1.f`.
+- **Question reference** (short): `@src ص ١٢، تدرّب ٢` · `@src ص ٢٥، تعلّم ٣` · `@src ص ٤١، ٥`.
+- **Every key is computed** in the generator (Python) and re-read before delivery; missing-digit columns are solved by brute force (each had exactly one solution in unit 1).
 
-## Usual unit structure (seen in u1-1)
+## Usual unit structure
 
-A book lesson: introduction and «سنتعلّم», «انطلاقة نشطة» (questions whose answers the explanation then gives), «تعلّم» in one or two parts each followed by «تحقّق من فهمك», then «تدرّب».
-1. Each «تعلّم» part is a concept: `tell` + `show` (P02); the opening activity's questions become the guided questions of the first concept (they precede the explanation in the book).
-2. «تحقّق من فهمك» and «تدرّب» items are the independent questions, in the book's order; an exercise of the first concept placed after the second gets `rc:` explicitly.
-3. One «تعلّم» part ≈ one Hudhud lesson: u1-1 (4 pages, 33 items) gave two lessons of 10 and 9 independent questions.
-
-Patterns expected to be new, to propose for `03` when their first lesson comes (Opus): **computation drill** (`fill` / `num` with the book's numbers, distractors = the common wrong results), **compare and order numbers** (`order` smallest → largest, `sort` by a criterion), **word problem** (`pas:` with the problem, a guided step, then the answer), **read a figure** (grid, graph, protractor, shape).
+1. Each «تعلّم» part is a concept: `tell` (the rule in the book's words, a picture, rows, `ok:`/`no:`) → `show` of the book's worked example (3–5 steps; its sentence is never a question's) → one guided question (`hint:`) → independent questions in the book's order (انطلاقة، تحقّق، تدرّب).
+2. «انطلاقة نشطة» items become the guided question or the first independent ones; «تعبير شفهي» becomes an `order` of the book's own steps or a `sort` of true and false statements.
+3. Measuring and drawing tasks («قس»، «ارسم»، «اصنع نموذجاً») are not dropped where a rule stands behind them: the **steps** become an `order`, the **result** becomes a question on our own drawn figure (a protractor reading, a type of angle, a length from a property). Only the drawing itself is excluded.
+4. Unit test (P19 adapted for maths, as in `math-g3`): reminder cards `k1`, `k2` («تذكرة: …»), 9 questions: two `err` (the book's own error where there is one: ص ٢١ «2216», ص ٣٨ «A، C»), `sort`, `order`, `mc`, `num`. Revision unit: one lesson per strand with a real rules card (`r1`…) and a cumulative review `<uid>lr` of ~12 items.
 
 ## Language and display
 
-- Instructions and explanations in Arabic, diacritics only where ambiguous (grade 5), addressing the child with `[[masc|fem]]`.
-- Mathematical terms exactly as in the book (المعيّن، المضاعف المشترك الأصغر، الأجزاء العشرية).
-- Digits Latin as in the book (header above). The decimal separator as printed in the book (`.` or `،`): **confirm on the first lesson**, then use it everywhere.
-- **Coordinate pairs** (P16): no space after the comma `(7,1)`; never attached to a point letter inside an Arabic sentence; a point letter never ends an Arabic line; never ordered from bare number cards (tiles of pure numbers run right to left).
-- **Pictures may carry short Arabic labels** (axis titles, place names), as the book does: anchor `middle`, or `end` for text that grows to the right of x. Axis titles only in cards and the guide; question pictures drop them to fit the screen.
-- **Expressions never inside an Arabic sentence.** `3 + 4 = 7`, `1/2`, `2.75` go alone: in a `row:` cell, an option, a `fill:` sentence, or a picture. An Arabic line must still end with an Arabic word, so a number never closes it («النَّاتِجُ 15» → «النَّاتِجُ فِي الْجَدْوَلِ»).
-- Units and symbols as in the book (سم، م، كغ، غ، لتر…).
-- Small book errors are written correctly and reported.
+- Instructions and explanations in Arabic, diacritics only where ambiguous (grade 5), the child addressed with `[[masc|fem]]`. Terms exactly as in the book (الحلقة، الخانة، الصيغة اللفظيّة، الصيغة التفصيليّة، مستقيم الأعداد، المطروح منه، نصف المستقيم، المنقلة، متوازي الأضلاع، القطر، المعيّن…).
+- **Numbers of five digits or more** are grouped in rings of three with a no-break space U+00A0 (`G(n)` in `mg5.py`): `٢ ٤١٣ ١٥٥`. Measured in Chromium: the groups stay in order (the first ring on the left) inside Arabic sentences, parentheses and expressions. The `err` type splits on spaces, so a grouped number never goes into an `err` sentence (write it ungrouped there, or rephrase).
+- **Expressions** never inside an Arabic sentence: they go in `pas:` (after the options), an option, a row, a picture. A string made only of numbers and signs starts with U+200F (RLM), so it reads from the right (`٢ ٠٠٠ ٠٠٠ + ٤٠٠ ٠٠٠ + …`, largest on the right). Comparison signs written in reading order (`٤ ٣١٥ ٠٠٠ < ٤ ٣٨٢ ٠٠٠`).
+- **Coordinate pairs** `P(x, y)` = `(٧,١)`, no space: rendered as one left-to-right run, x on the left as in the book. A point letter is never glued to a pair inside Arabic, and never ends an Arabic line.
+- **Angle and segment names inside Arabic text** get U+200E (LRM) before them, or the sign jumps to the wrong side: `ANG('BAC')` = `‎∠BAC`, `RAY('AB')` = `‎[AB)‎`, `seg('A','D')` = `‎[AD]‎`. Alone (options, sort items) they need nothing.
+- **Units:** «سم» in text and pictures (the book's «cm» next to an Eastern digit is a Latin word ending the line, and `check.py`'s lint crashes on a string of Latin letters and Eastern digits with no Arabic letter: `٤cm`, `∠C = ٦٠°`). Degrees `٣٥°`.
+- **Lint workarounds:** an Arabic line must end with an Arabic word, so bridges that end with a point letter get «في الشكل»; two names joined by «و» end in Latin, so join them with « · » (`AB ∥ DC · AD ∥ BC`) or add an Arabic word after them.
+- Sort bins: at most 3 (the validator refuses 4); 3–10 items.
+- Pictures: raw svg from `mg5.py`, `direction='ltr'`, Eastern digits, short Arabic labels allowed. Guided questions need small pictures (hint box): 150–215 px wide; a `num` with its keypad as well.
 
-## Traps specific to this subject (general maths facts; each gets a question when its unit comes, in the book's wording)
+## Traps (each gets an independent question when its unit comes)
 
-- **Rounding:** the digit 5 rounds up; rounding to the nearest ten ≠ nearest hundred.
-- **Comparing decimals:** 0.5 > 0.45 (more digits is not bigger); 0.3 = 0.30.
-- **Adding and subtracting decimals:** line up the decimal points, not the last digits.
-- **Decimal × natural number:** as many decimal places in the result as in the decimal.
-- **Dividing by 10, 100:** the point moves left.
-- **Fractions:** add or subtract only with a common denominator; never add the denominators (1/2 + 1/3 ≠ 2/5).
-- **LCM** of 4 and 6 is 12, not 4 × 6 = 24.
-- **Coordinates:** horizontal first, then vertical: (3, 5) ≠ (5, 3).
-- **Protractor:** reading the wrong scale (inner vs outer).
-- **Shapes:** every square is a rectangle and a rhombus; every rhombus is a parallelogram; not the reverse.
-- **Triangle area:** ½ × base × **height** (perpendicular), not the slanted side.
-- **Circle:** diameter = 2 × radius.
-- **Similar vs congruent:** same shape vs same shape and size.
-- **Time:** an hour has 60 minutes, not 100 (1:50 + 20 minutes = 2:10).
-- **Units:** 1 m = 100 cm, 1 kg = 1000 g, 1 L = 1000 mL; convert before comparing.
+Done in unit 1: swapped coordinates and zero on an axis; reading a value between grid lines (asked as «تقريباً» with distractors 5 apart); grouping from the right; a zero in a place (value 0, not written in the expanded form); a ring of zeros not read; «مئتا ألف» vs «مئتان»; the digit 5 rounds up; rounding across 9s (٢ ٩٩٩ ٧٠٠ → ٣ ٠٠٠ ٠٠٠); rounding when the place holds 0 (٧٠٥ ٦٠٠ → ١ ٠٠٠ ٠٠٠); carry forgotten; borrowing across zeros (٨ ٠٠٠ ٠٠٠ − ٤ ١١٧ ٥٠٠); different lengths aligned at the ones; the vertex in the middle of an angle's name; inner vs outer protractor scale; acute/obtuse by comparing with 90; opposite vs adjacent sides and angles; every rhombus is a parallelogram, not the reverse; a rhombus's angles are not all equal.
+
+Still to come: 0.5 > 0.45; 0.3 = 0.30; lining up decimal points; decimal places in a product; dividing by 10, 100; common denominators (1/2 + 1/3 ≠ 2/5); LCM of 4 and 6 is 12; every square is a rectangle and a rhombus; triangle area uses the perpendicular height; diameter = 2 × radius; similar vs congruent; 60 minutes in an hour; unit conversions before comparing.
 
 ## Fixed people and scenes
 
-None yet. Names that recur in word problems are added to `04-pictures.md` under `math-g5` by proposal, with the fingerprint `check.py` prints.
+None. Names in problems (مازن، فؤاد، مراد، عبير، كمال، طارق، خالد…) are text only.
 
-## Excluded, with reasons (starting set)
+## Excluded, with reasons (unit 1)
 
-Manual activities (cutting, folding, measuring real objects; a drawn ruler replaces measuring where possible), drawing tasks with many right answers («ارسم مثلثًا…»), writing your own problem, group or calculator activities, anything with two possible answers, inaccurate or contradictory book statements.
+- Drawing with ruler and protractor (ص ٢٧ تحقّق، ٣٥ تدرّب ٤، ٣٩ تحقّق used as steps, ٤٢ ٩–١٠), cutting a card (ص ٣٣ اصنع نموذجاً): manual; their rule is kept.
+- ص ٣٠ تدرّب ١٠ (bicycle angles): the map flags the page; the types are not in the text.
+- ص ٣١ الشكل ٤: the mark on the side facing RO is not described.
+- ص ٣٥ تدرّب ٣ ج–د: no lengths in the figure.
+- Estimated measures (ص ٢٦، ٢٩، ٣٠): the type of angle is asked, never the measure.
+- **Book errors corrected and reported:** ص ١١ «ثلاث سبعين»؛ ص ١٧ «أقرب مئة ألف» for a million; ص ٢١ «2216» (2215); ص ٣٥ ④ب incomplete data; ص ٣٨ «نصل A، C» (A وD).
 
-## Engine features needed
+## Engine features needed (told to the user 4 Oct 2026; still open in 3.3.3)
 
-Told to the user on 4 Oct 2026; engine changes happen outside this project. Until then, the substitute in brackets.
+1. **Bug: `digits` dropped from a course file** (`HEAD_KEYS` lacks `'digits'`). Substitute: Eastern digits everywhere (above).
+2. **Number input 0–9999 only, whole numbers** (`num:`). Substitute: `mc` with error-based distractors for big numbers; decimals and fractions will need `mc`/`fill`.
+3. **`num` and `fill` not counted as production** (`hud.py` `PRODUCTION`). Production comes from `sort`, `order` (steps forced by «ثمّ»، «من هناك»، whole-number tiles), `match` does not count. Unit 1 lessons: 20–44%.
+4. **No stacked fractions or fraction input.** Substitute: `٣/٤` as text alone; stacked fractions drawn.
+5. **No tap-on-grid question.** Substitute: three candidate points K, R, S + `mc` (P16).
+6. **`check.py` lint crashes** (`max()` of an empty list) on a string with Latin letters and Eastern digits but no Arabic letter. Avoid such strings (above).
+7. **`seq` requires a speaker on every line**; step sequences use `order`.
 
-1. **Number input is a whole number from 0 to 9999** (`num:`). The book will need decimals, fractions, and possibly larger numbers. (Substitute: `fill:` / `mc:` with options; `order` to build a number from digit cards where it teaches place value.)
-2. **Pure-number expressions are shown right-to-left**: a line with no letters (`3 + 4 = 7`) is laid out RTL and may appear as `7 = 3 + 4`. Proposed fix: show such lines left-to-right. (Substitute: check the first lesson's screenshots; if reversed, put the expression in a picture or ask «3 + 4» with the result as options.)
-3. **No stacked fractions or fraction input.** (Substitute: `1/2` as text, alone in its cell; fraction bars drawn in a picture.)
-4. **Bug: a course file's `digits` is dropped** (found 4 Oct 2026 in u1-1). `HEAD_KEYS` in `engine/src/js/01-core.js` lacks `'digits'`, so `"digits": "latin"` only works for embedded courses. Fix: add `'digits'` to `HEAD_KEYS`. Until then the child sees ١٢٣ in text and options and 123 in the pictures.
-5. **No "tap a point on a grid" question.** (Substitute: three candidate points K, R, S in a picture + `mc`, P16.)
-6. **`check.py` does not count `num` as production**, though guide section 7 says it counts in maths: either add `number_input` to `PRODUCTION` in `hud.py` or correct the guide. Until then production comes from `sort`, `order`, `seq`.
+## Tools (working directory; rebuild from this note if lost)
 
-**Template `grid` (proposed, u1-1):** axes with arrows, dashed unit grid, numbers, O, optional Arabic axis titles; points with a Latin label; optional red arrows (right then up), a ringed number on the axis, coloured segments, a background shape, Arabic place labels; a display width. u1-1 drew it as raw SVG from a small script (`build_u1_1.py`, kept with the lesson); adding it to `pics.py` is a skill change outside lesson conversations.
-
-Picture templates likely needed later (proposed when their lesson comes, Opus): line graph; angle with protractor; polygons with marked sides and angles (parallelogram, rhombus, rectangle, square, triangle with height); circle with radius and diameter; solids; fraction bars and the hundred square for decimals; number line; place-value table; a figure and its translation, reflection or rotation on a grid. The existing `clock:` covers time. Until a template exists: a raw `img:` shown for review.
+- `mg5.py`: `E` Eastern digits, `G` rings with U+00A0, `P` pairs, `RLM`/`LRM`, `ANG`, `RAY`, `DEG`; pictures `grid` (coordinate grid, candidate points, arrows, segments, place labels), `linegraph`, `table` (RTL), `placetable` (rings and places, values row), `numline`, `column` (vertical + / − with carry boxes and empty boxes), `angfig`, `protractor` (two scales, rays, highlighted arc), `shapefig`, `polybody` / `polyfig` / `cells` (polygons with parallel chevrons, equal ticks, right-angle squares, side and angle labels, composite figure sheets), `shrink`.
+- `common.py` (course header), `gen_<unit>.py` per unit, `deliver.sh <unit>` (adds the unit to `course/math-g5.hudhud.json`, validates, checks earlier units unchanged, builds both contents files), `tools/add_unit.py`, `tools/hud_contents.py` (`08`), `sheet.py` (screenshot contact sheet).
+- Size: 37–63 cards and questions and 45–145 KB per unit; unit 1 = 9 units, 34 lessons, 430 cards and questions, 348 inventory items (8 excluded); the course file was 782 KB.
 
 ## Change log
 
-- **1.0** (4 Oct 2026): first version, from the contents page (units 1–5, pp. 3–170); mapping, digits and page marks to confirm.
+- **2.0** (15 Dec 2026): unit 1 rebuilt and completed (9 units) from the Drive transcription, at the user's request («أعيد بناءها»، «نسخة Drive»، «الوحدة الأولى كلها دون توقف»). Eastern digits everywhere and no `digits` field; rings with U+00A0; LRM for angle and segment names; «سم»; item ids by box; unit structure with tests; measuring and drawing turned into steps and own figures; traps done; exclusions and book errors; engine features updated (lint crash, `seq` speakers); tools.
 - **1.1** (4 Oct 2026): from u1-1 (شبكة الإحداثيات): lesson structure and box names, item ids, coordinate display rules, Arabic labels in pictures, engine bug `digits`, no grid-tap question, `num` not counted as production, `grid` template proposal.
+- **1.0** (4 Oct 2026): first version, from the contents page (units 1–5, pp. 3–170); mapping, digits and page marks to confirm.
