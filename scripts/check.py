@@ -128,7 +128,10 @@ def ends_english(s):
     for variant in (GENDER.sub(r'\1', s), GENDER.sub(r'\2', s)):
         if not AR.search(variant) or last_strong(variant) != 'L':
             continue
-        idx = max(i for i, ch in enumerate(variant) if unicodedata.bidirectional(ch) in ('R', 'AL'))
+        letters = [i for i, ch in enumerate(variant) if unicodedata.bidirectional(ch) in ('R', 'AL')]
+        if not letters:
+            continue   # Latin letters joined by an Arabic comma («K، A، R»): no Arabic word, so not an Arabic line
+        idx = letters[-1]
         tail = ''.join(ch for ch in variant[idx + 1:] if unicodedata.bidirectional(ch) != 'NSM').strip()
         if tail[:1] in ('←', '→'):
             continue
